@@ -312,6 +312,144 @@
     return lines.join('\r\n') + '\r\n';
   }
 
+
+  /* ---------- unread baseline / NEW ----------
+     Baseline = snapshot of news ids known at first visit (or migration).
+     Historical items never count as unread; only items that appear after
+     the baseline (new id, date not older than baseline date) and are not
+     yet opened count. */
+  function makeReadBaseline(news, now) {
+    var ids = [], maxDate = '';
+    (news || []).forEach(function (n) {
+      ids.push(String(n.id));
+      var k = dateKey(n.date);
+      if (k > maxDate) maxDate = k;
+    });
+    return { at: (now || new Date()).toISOString(), date: maxDate, ids: ids };
+  }
+  function isUnreadItem(item, readIds, baseline) {
+    if (!item || !baseline || !Array.isArray(baseline.ids)) return false;
+    var id = String(item.id);
+    if ((readIds || []).map(String).indexOf(id) >= 0) return false;
+    if (baseline.ids.map(String).indexOf(id) >= 0) return false;
+    var k = dateKey(item.date);
+    if (baseline.date && k && k < baseline.date) return false;
+    return true;
+  }
+  function countUnread(news, readIds, baseline) {
+    return (news || []).filter(function (n) {
+      return isUnreadItem(n, readIds, baseline);
+    }).length;
+  }
+  function badgeText(n) { return n > 99 ? '99+' : String(n); }
+  /* NEW tag only within 72 hours of the item date. */
+  function isNewItem(item, now) {
+    if (!item) return false;
+    var d = parseDateTime(item.date);
+    if (!d) return false;
+    var diff = (now || new Date()).getTime() - d.getTime();
+    return diff >= -86400000 && diff <= 72 * 3600000;
+  }
+
+  /* ---------- trip (远征计划) ---------- */
+  var LOTTERY_STATUSES = ['未开始', '准备抽票', '已申请', '等待结果',
+    '已中选', '已付款', '未中选', '已出票'];
+  var EXPENSE_CATEGORIES = ['门票', '机票', '酒店', '交通', '餐饮', '周边', '其他'];
+  var TRIP_TODO_TEMPLATE = ['护照（有效期确认）', '签证 / 入境手续', '兑换日元',
+    '流量卡 / eSIM', '应援棒电池', '充电宝与转换插头', '电子票 App 登录确认'];
+  function uid(prefix) {
+    return (prefix || 'id') + '-' + Date.now().toString(36) + '-' +
+      Math.random().toString(36).slice(2, 8);
+  }
+  function emptyTrip(prefill) {
+    var t = {
+      id: uid('trip'), name: '', eventName: '', eventDate: '', city: '',
+      venue: '', sourceType: '', sourceId: '',
+      lottery: { status: '未开始', applyDeadline: '', resultAt: '',
+        paymentDeadline: '', platform: '', note: '' },
+      flights: {
+        out: { datetime: '', flightNo: '', airport: '', price: '', orderNote: '' },
+        back: { datetime: '', flightNo: '', airport: '', price: '', orderNote: '' }
+      },
+      hotel: { name: '', checkin: '', checkout: '', price: '', addressNote: '' },
+      transports: [], expenses: [],
+      todos: TRIP_TODO_TEMPLATE.map(function (x) { return { text: x, done: false }; }),
+      note: '', createdAt: new Date().toISOString(), updatedAt: ''
+    };
+    if (prefill) {
+      ['name', 'eventName', 'eventDate', 'city', 'venue', 'sourceType', 'sourceId']
+        .forEach(function (k) { if (prefill[k]) t[k] = prefill[k]; });
+      if (prefill.lottery) Object.assign(t.lottery, prefill.lottery);
+    }
+    return t;
+  }
+  function normalizeTrip(raw) {
+    var base = emptyTrip();
+    if (!raw || typeof raw !== 'object') return base;
+    var t = Object.assign(base, raw);
+    t.id = String(raw.id || base.id);
+    t.lottery = Object.assign(base.lottery, raw.lottery || {});
+    if (LOTTERY_STATUSES.indexOf(t.lottery.status) < 0) t.lottery.status = '未开始';
+    t.flights = {
+      out: Object.assign(base.flights.out, (raw.flights || {}).out || {}),
+      back: Object.assign(base.flights.back, (raw.flights || {}).back || {})
+    };
+    t.hotel = Object.assign(base.hotel, raw.hotel || {});
+    t.transports = Array.isArray(raw.transports) ? raw.transports : [];
+    t.expenses = Array.isArray(raw.expenses) ? raw.expenses : [];
+    t.todos = Array.isArray(raw.todos) ? raw.todos : base.todos;
+    return t;
+  }
+  /* Budget summary split by currency, paid vs unpaid. Amounts may be
+     strings from form inputs; invalid amounts count as 0. */
+  function budgetSummary(expenses) {
+    var out = {
+      CNY: { total: 0, paid: 0, unpaid: 0 },
+      JPY: { total: 0, paid: 0, unpaid: 0 }
+    };
+    (expenses || []).forEach(function (e) {
+      var cur = e && e.currency === 'JPY' ? 'JPY' : 'CNY';
+      var amt = parseFloat(String((e && e.amount) || '').replace(/[^0-9.\-]/g, ''));
+      if (isNaN(amt)) amt = 0;
+      out[cur].total += amt;
+      if (e && (e.paid === true || e.paid === 'paid' || e.paid === '已付')) out[cur].paid += amt;
+      else out[cur].unpaid += amt;
+    });
+    ['CNY', 'JPY'].forEach(function (c) {
+      ['total', 'paid', 'unpaid'].forEach(function (k) {
+        out[c][k] = Math.round(out[c][k] * 100) / 100;
+      });
+    });
+    return out;
+  }
+  function tripCountdownText(eventDate, now) {
+    var d = daysUntil(eventDate, now);
+    if (d === null) return '日期未定';
+    if (d > 0) return '还有 ' + d + ' 天';
+    if (d === 0) return '就是今天';
+    return '已结束 ' + (-d) + ' 天';
+  }
+
+  /* ---------- backup export/import (backward compatible) ---------- */
+  function normalizeBackup(data) {
+    data = (data && typeof data === 'object') ? data : {};
+    var favs = (data.favs && typeof data.favs === 'object') ? data.favs : {};
+    ['news', 'schedule', 'tickets'].forEach(function (k) {
+      if (!Array.isArray(favs[k])) favs[k] = [];
+    });
+    return {
+      favs: favs,
+      notes: (data.notes && typeof data.notes === 'object') ? data.notes : {},
+      read: Array.isArray(data.read) ? data.read.map(String) : [],
+      settings: (data.settings && typeof data.settings === 'object')
+        ? data.settings : { inAppUnread: true, types: {} },
+      watch: Array.isArray(data.watch) ? data.watch : [],
+      trips: Array.isArray(data.trips) ? data.trips.map(normalizeTrip) : [],
+      readBaseline: (data.readBaseline && Array.isArray(data.readBaseline.ids))
+        ? data.readBaseline : null
+    };
+  }
+
   return {
     MEMBERS: MEMBERS, NEWS_CATEGORIES: NEWS_CATEGORIES, SCHEDULE_CATS: SCHEDULE_CATS,
     STATUS_LABELS: STATUS_LABELS,
@@ -326,6 +464,12 @@
     newsCategoryZh: newsCategoryZh, scheduleCat: scheduleCat,
     stageKind: stageKind, stageStatus: stageStatus, ticketStatus: ticketStatus,
     nextDeadline: nextDeadline, isOpenForApply: isOpenForApply,
-    buildICS: buildICS, icsEscape: icsEscape
+    buildICS: buildICS, icsEscape: icsEscape,
+    makeReadBaseline: makeReadBaseline, isUnreadItem: isUnreadItem,
+    countUnread: countUnread, badgeText: badgeText, isNewItem: isNewItem,
+    LOTTERY_STATUSES: LOTTERY_STATUSES, EXPENSE_CATEGORIES: EXPENSE_CATEGORIES,
+    TRIP_TODO_TEMPLATE: TRIP_TODO_TEMPLATE, emptyTrip: emptyTrip,
+    normalizeTrip: normalizeTrip, budgetSummary: budgetSummary,
+    tripCountdownText: tripCountdownText, normalizeBackup: normalizeBackup
   };
 });

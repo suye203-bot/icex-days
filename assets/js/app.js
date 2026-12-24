@@ -8,7 +8,8 @@
   /* ---------------- storage ---------------- */
   var LS = {
     read: 'icex_read_news', favs: 'icex_favs', notes: 'icex_ticket_notes',
-    settings: 'icex_settings', watch: 'icex_watchlist_local'
+    settings: 'icex_settings', watch: 'icex_watchlist_local',
+    trips: 'icex_trips', baseline: 'icex_read_baseline'
   };
   function lsGet(key, fallback) {
     try {
@@ -24,7 +25,9 @@
     favs: lsGet(LS.favs, { news: [], schedule: [], tickets: [] }),
     notes: lsGet(LS.notes, {}),
     settings: lsGet(LS.settings, { inAppUnread: true, types: {} }),
-    watch: lsGet(LS.watch, [])
+    watch: lsGet(LS.watch, []),
+    trips: lsGet(LS.trips, []),
+    baseline: lsGet(LS.baseline, null)
   };
   ['news', 'schedule', 'tickets'].forEach(function (k) {
     if (!Array.isArray(store.favs[k])) store.favs[k] = [];
@@ -32,6 +35,10 @@
   if (!store.settings || typeof store.settings !== 'object') store.settings = { inAppUnread: true, types: {} };
   if (!store.settings.types) store.settings.types = {};
   if (!store.notes || typeof store.notes !== 'object') store.notes = {};
+  if (!Array.isArray(store.trips)) store.trips = [];
+  store.trips = store.trips.map(function (x) { return L.normalizeTrip(x); });
+  if (!store.baseline || !Array.isArray(store.baseline.ids)) store.baseline = null;
+  function saveTrips() { lsSet(LS.trips, store.trips); }
   function isFav(kind, id) { return store.favs[kind].indexOf(String(id)) >= 0; }
   function toggleFav(kind, id) {
     id = String(id);
@@ -72,6 +79,11 @@
       DATA.status = r[3]; DATA.meta = r[4];
       var w = r[5];
       DATA.watchlist = Array.isArray(w) ? w : itemsOf(w);
+      /* First visit / migration: historical news is not unread. */
+      if (!store.baseline) {
+        store.baseline = L.makeReadBaseline(DATA.news);
+        lsSet(LS.baseline, store.baseline);
+      }
       loaded = true;
     });
   }
@@ -80,11 +92,26 @@
     return null;
   }
   function titleOf(it) { return it.title_zh || it.title_ja || '（无标题）'; }
+  var MEMBER_COLORS = {
+    '志賀李玖': '#7fb8d8', '中村旺太郎': '#f2c94c', '阿久根温世': '#a8c686',
+    '千田波空斗': '#e8a2bf', '筒井俊旭': '#b8b4cc', '山本龍人': '#f0a868',
+    '竹野世梛': '#8fd0c5', '八神遼介': '#9db2e8'
+  };
   function membersHtml(members) {
     if (!members || !members.length) return '';
     return '<div class="member-chips">' + members.map(function (m) {
-      return '<span>' + esc(m) + '</span>';
+      return '<span><i class="mdot" style="background:' +
+        (MEMBER_COLORS[m] || '#c9d6de') + '"></i>' + esc(m) + '</span>';
     }).join('') + '</div>';
+  }
+  /* EBiDAN-style date block: year / M.D / weekday stacked */
+  function dateBlock(dateVal) {
+    var k = L.dateKey(dateVal);
+    if (!k) return '<div class="date-block tbd"><span class="db-md">--</span></div>';
+    var p = k.split('-');
+    return '<div class="date-block"><span class="db-y">' + p[0] + '</span>' +
+      '<span class="db-md">' + (+p[1]) + '.' + (+p[2]) + '</span>' +
+      '<span class="db-w">' + L.weekdayZh(k) + '曜日</span></div>';
   }
   function extLink(url, text, cls) {
     var u = L.safeUrl(url);
@@ -121,7 +148,7 @@
 
   /* ---------------- unread badge ---------------- */
   function unreadCount() {
-    return DATA.news.filter(function (n) { return !isRead(n.id); }).length;
+    return L.countUnread(DATA.news, store.read, store.baseline);
   }
   function updateBadges() {
     var n = store.settings.inAppUnread === false ? 0 : unreadCount();
@@ -129,7 +156,7 @@
       var el = document.getElementById(id);
       if (!el) return;
       el.hidden = n === 0;
-      el.textContent = n > 99 ? '99+' : String(n);
+      el.textContent = L.badgeText(n);
     });
   }
 
@@ -147,7 +174,7 @@
       var end = ev.end_jst ? L.parseWithDate(ev.date, ev.end_jst) : null;
       if (end) when += ' – ' + L.formatCST(end, false) + ' 北京时间';
     }
-    return '<div class="row"><div class="row-main">' +
+    return '<div class="row">' + dateBlock(ev.date) + '<div class="row-main">' +
       '<div class="row-title"><span class="dot" style="background:' + cat.color + '"></span>' +
       esc(titleOf(ev)) + '</div>' +
       (ev.title_ja && ev.title_zh ? '<div class="row-ja">' + esc(ev.title_ja) + '</div>' : '') +
@@ -158,7 +185,9 @@
       '<div class="btn-row">' +
       (ev.url ? extLink(ev.url, '查看原文 ↗', 'btn small') : '') +
       '<button type="button" class="btn small ghost" data-action="ics" data-id="' +
-      esc(ev.id) + '">下载 ICS</button></div>' +
+      esc(ev.id) + '">下载 ICS</button>' +
+      '<button type="button" class="btn small" data-action="join-trip" data-kind="schedule" data-id="' +
+      esc(ev.id) + '">加入远征计划</button></div>' +
       '</div>' + favBtn('schedule', ev.id) + '</div>';
   }
   function statusPill(st) {
@@ -183,7 +212,8 @@
     var dl = L.nextDeadline(t, now);
     var dates = (t.event_dates && t.event_dates.length ? t.event_dates :
       (t.event_date ? [t.event_date] : [])).map(L.formatDateZh).join('、');
-    return '<div class="row"><div class="row-main">' +
+    var firstDate = (t.event_dates && t.event_dates[0]) || t.event_date;
+    return '<div class="row">' + dateBlock(firstDate) + '<div class="row-main">' +
       '<div class="row-title"><a href="#/tickets/' + encodeURIComponent(t.id) + '">' +
       esc(titleOf(t)) + '</a> ' + statusPill(st) + '</div>' +
       (t.title_ja && t.title_zh ? '<div class="row-ja">' + esc(t.title_ja) + '</div>' : '') +
@@ -196,7 +226,7 @@
   function newsRow(n, expandable) {
     var cat = L.newsCategoryZh(n);
     var badges = '';
-    if (n.is_new) badges += '<span class="tag new">NEW</span>';
+    if (L.isNewItem(n)) badges += '<span class="tag new">NEW</span>';
     if (n.is_update) badges += '<span class="tag update">UPDATE</span>';
     var changed = (n.is_update && n.changed_fields && n.changed_fields.length)
       ? '<div class="changed">更新字段：' + esc(n.changed_fields.join('、')) + '</div>' : '';
@@ -217,7 +247,9 @@
         (links ? '<div class="source-links">' + links + '</div>' : '') +
         '</div>';
     }
-    return '<div class="row' + (isRead(n.id) ? ' is-read' : '') + '" data-news-row="' + esc(n.id) + '">' +
+    var unread = L.isUnreadItem(n, store.read, store.baseline);
+    return '<div class="row' + (isRead(n.id) || !unread ? ' is-read' : ' is-unread') +
+      '" data-news-row="' + esc(n.id) + '">' + dateBlock(n.date) +
       '<div class="row-main">' +
       '<div class="row-title">' + badges + '<span class="tag">' + esc(cat) + '</span>' +
       esc(titleOf(n)) + '</div>' +
@@ -297,7 +329,7 @@
 
     if (cards.length) {
       html += '<section class="section"><div class="section-head"><h2>重点活动</h2>' +
-        '<span class="en">highlight</span><span class="rule"></span></div>' +
+        '<span class="en">PiCK UP</span><span class="rule"></span></div>' +
         '<div class="carousel">' + cards.map(function (c) {
           return '<article class="carousel-card"><div class="cc-kind">' + esc(c.kind) + '</div>' +
             '<h3><a href="' + esc(c.href) + '" style="color:var(--ink)">' + esc(c.title) + '</a></h3>' +
@@ -309,7 +341,7 @@
     }
 
     html += '<div class="two-col"><section class="section"><div class="section-head">' +
-      '<h2>今日行程</h2><span class="en">today</span><span class="rule"></span>' +
+      '<h2>今日行程</h2><span class="en">ToDAY</span><span class="rule"></span>' +
       '<a class="more" href="#/schedule">全部行程 →</a></div>' +
       (todayEvents.length
         ? '<div class="rows">' + todayEvents.map(function (ev) { return scheduleRow(ev); }).join('') + '</div>'
@@ -317,7 +349,7 @@
       '</section>';
 
     html += '<section class="section"><div class="section-head"><h2>最新消息</h2>' +
-      '<span class="en">news</span><span class="rule"></span>' +
+      '<span class="en">NeWS</span><span class="rule"></span>' +
       '<a class="more" href="#/news">全部消息 →</a></div>' +
       (latest.length
         ? '<div class="rows">' + latest.map(function (n) { return newsRow(n, false); }).join('') + '</div>'
@@ -325,7 +357,7 @@
       '</section></div>';
 
     html += '<div class="two-col"><section class="section"><div class="section-head">' +
-      '<h2>正在受付</h2><span class="en">on sale / lottery</span><span class="rule"></span>' +
+      '<h2>正在受付</h2><span class="en">TiCKET</span><span class="rule"></span>' +
       '<a class="more" href="#/tickets">票务 →</a></div>' +
       (openTickets.length
         ? '<div class="rows">' + openTickets.map(ticketRow).join('') + '</div>'
@@ -333,7 +365,7 @@
       '</section>';
 
     html += '<section class="section"><div class="section-head"><h2>即将截止</h2>' +
-      '<span class="en">closing soon</span><span class="rule"></span></div>' +
+      '<span class="en">DEADLiNE</span><span class="rule"></span></div>' +
       (closing.length
         ? '<div class="rows">' + closing.map(function (x) { return ticketRow(x.t); }).join('') + '</div>'
         : emptyBox('all clear', '未来 7 天内没有票务截止节点。')) +
@@ -364,7 +396,7 @@
     }).sort(function (a, b) { return String(b.date || '').localeCompare(String(a.date || '')); });
 
     var cats = ['全部'].concat(L.NEWS_CATEGORIES);
-    var html = pageHead('News', '消息', '官方消息的中文整理，点开可看日文原文与多来源链接。未读 ' + unreadCount() + ' 条。') +
+    var html = pageHead('NeWS', '消息', '官方消息的中文整理，点开可看日文原文与多来源链接。未读 ' + unreadCount() + ' 条。') +
       '<div class="filters">' +
       '<input class="searchbox" type="search" id="news-q" placeholder="搜索标题 / 摘要 / 来源…" value="' + esc(newsState.q) + '">' +
       '<div class="chips">' + cats.map(function (c) {
@@ -496,7 +528,7 @@
       }
       body = (upcoming.length ? tl(upcoming) : emptyBox('coming soon', '暂无即将到来的行程。')) +
         (past.length ? '<div class="section"><div class="section-head"><h2>已结束</h2>' +
-          '<span class="en">past</span><span class="rule"></span></div>' + tl(past) + '</div>' : '');
+          '<span class="en">ARCHiVE</span><span class="rule"></span></div>' + tl(past) + '</div>' : '');
     }
 
     var legend = Object.keys(L.SCHEDULE_CATS).map(function (k) {
@@ -504,7 +536,7 @@
       return '<span><span class="dot" style="background:' + c.color + '"></span>' + esc(c.zh) + '</span>';
     }).join('');
 
-    app.innerHTML = pageHead('Schedule', '行程', '时间默认显示北京时间（CST），并标注日本时间（JST）。') +
+    app.innerHTML = pageHead('SCHEDULE', '行程', '时间默认显示北京时间（CST），并标注日本时间（JST）。') +
       '<div class="cal-toolbar">' +
       ['month|月', 'week|周', 'timeline|时间线'].map(function (s) {
         var p = s.split('|');
@@ -537,7 +569,7 @@
     var evs = eventsOn(key, list);
     return '<section class="section"><div class="section-head"><h2>' +
       esc(L.formatDateZh(key)) + '（周' + L.weekdayZh(key) + '）</h2>' +
-      '<span class="en">day detail</span><span class="rule"></span></div>' +
+      '<span class="en">SCHEDULE</span><span class="rule"></span></div>' +
       (evs.length
         ? '<div class="rows">' + evs.map(function (ev) { return scheduleRow(ev); }).join('') + '</div>'
         : emptyBox('a quiet day', '这一天没有公开行程。')) + '</section>';
@@ -555,7 +587,7 @@
       var da = L.nextDeadline(a, now), db = L.nextDeadline(b, now);
       return (da ? da.at : 8e15) - (db ? db.at : 8e15);
     });
-    app.innerHTML = pageHead('Tickets', '票务', '抽选、付款、取票节点一目了然；72 小时内的截止会精确倒计时。') +
+    app.innerHTML = pageHead('TiCKET', '票务', '抽选、付款、取票节点一目了然；72 小时内的截止会精确倒计时。') +
       (list.length
         ? '<div class="rows">' + list.map(ticketRow).join('') + '</div>'
         : emptyBox('no tickets yet', '暂无票务信息，官方公布受付后会出现在这里。'));
@@ -581,7 +613,7 @@
   function viewTicketDetail(id) {
     var t = byId(DATA.tickets, id);
     if (!t) {
-      app.innerHTML = pageHead('Tickets', '票务', '') +
+      app.innerHTML = pageHead('TiCKET', '票务', '') +
         emptyBox('not found', '没有找到这条票务，可能已被更新移除。') +
         '<p><a href="#/tickets">← 返回票务列表</a></p>';
       return;
@@ -628,7 +660,7 @@
 
     app.innerHTML =
       '<p style="margin:4px 0"><a href="#/tickets">← 返回票务列表</a></p>' +
-      '<div class="page-head"><div class="kicker">Ticket Detail</div>' +
+      '<div class="page-head"><div class="kicker">TiCKET</div>' +
       '<h1>' + esc(titleOf(t)) + ' ' + statusPill(st) + '</h1>' +
       (t.title_ja && t.title_zh ? '<div class="sub">' + esc(t.title_ja) + '</div>' : '') +
       squiggle() + '</div>' +
@@ -637,7 +669,9 @@
       '<div class="btn-row">' +
       '<button type="button" class="btn small" data-action="fav" data-kind="tickets" data-id="' +
       esc(t.id) + '">' + (isFav('tickets', t.id) ? '♥ 已收藏' : '♡ 收藏') + '</button>' +
-      (t.url ? extLink(t.url, '官方页面 ↗', 'btn small solid') : '') + '</div>' +
+      '<button type="button" class="btn small solid" data-action="join-trip" data-kind="tickets" data-id="' +
+      esc(t.id) + '">加入远征计划</button>' +
+      (t.url ? extLink(t.url, '官方页面 ↗', 'btn small') : '') + '</div>' +
       '<dl class="kv">' +
       kvRow('活动日期', dates.length ? esc(dates.map(function (d) {
         return L.formatDateZh(d) + '（周' + L.weekdayZh(L.dateKey(d)) + '）';
@@ -656,12 +690,12 @@
       kvRow('信息来源', t.source ? esc(t.source) : '') +
       '</dl>' +
       '<section class="section"><div class="section-head"><h2>受付阶段</h2>' +
-      '<span class="en">stages</span><span class="rule"></span></div>' +
+      '<span class="en">STAGE</span><span class="rule"></span></div>' +
       (stages ? '<div class="stage-timeline">' + stages + '</div>'
         : emptyBox('to be announced', '受付阶段暂未公布，官方公布后会自动更新。')) +
       '</section>' +
       '<section class="section"><div class="section-head"><h2>申请要求</h2>' +
-      '<span class="en">requirements</span><span class="rule"></span></div>' +
+      '<span class="en">RULE</span><span class="rule"></span></div>' +
       '<dl class="kv">' +
       kvRow('会员资格', reqVal(req.membership)) +
       kvRow('日本手机号', reqVal(req.phone_jp)) +
@@ -673,10 +707,287 @@
       (t.notes_ja ? '<div class="news-detail"><h4>官方备注（日文）</h4>' + esc(t.notes_ja) + '</div>' : '') +
       '</section>' +
       '<section class="section"><div class="section-head"><h2>往年参考</h2>' +
-      '<span class="en">past editions</span><span class="rule"></span></div>' +
+      '<span class="en">ARCHiVE</span><span class="rule"></span></div>' +
       emptyBox('no reference yet',
         '暂无往年同活动参考数据。本站只展示官方公布信息，不编造往年价格与中选率；有可靠来源后会在这里补充。') +
       '</section>' + noteBox(t);
+  }
+
+
+  /* ---------------- TRIP （我的远征计划） ----------------
+     All trip data lives in localStorage only, never in the repo. */
+  var tripDraft = null;
+  var tripPrefill = null;
+  function money(n, cur) {
+    var v = Math.round(n * 100) / 100;
+    return (cur === 'JPY' ? '¥' : '￥') + v.toLocaleString('zh-CN');
+  }
+  function budgetLines(expenses) {
+    var s = L.budgetSummary(expenses);
+    return ['CNY', 'JPY'].filter(function (c) { return s[c].total !== 0; })
+      .map(function (c) {
+        return '<span>预算 ' + money(s[c].total, c) + '（已付 ' + money(s[c].paid, c) +
+          ' · 待付 ' + money(s[c].unpaid, c) + '）</span>';
+      }).join('');
+  }
+  function viewTrip() {
+    var trips = store.trips.slice().sort(function (a, b) {
+      return String(a.eventDate || '9999').localeCompare(String(b.eventDate || '9999'));
+    });
+    var cards = trips.map(function (t) {
+      var d = L.daysUntil(t.eventDate);
+      var todosDone = t.todos.filter(function (x) { return x.done; }).length;
+      return '<article class="trip-card">' + dateBlock(t.eventDate) +
+        '<div class="row-main">' +
+        '<div class="row-title"><a href="#/trip/' + encodeURIComponent(t.id) + '">' +
+        esc(t.name || t.eventName || '未命名远征') + '</a>' +
+        '<span class="tag lav">' + esc(t.lottery.status) + '</span></div>' +
+        (t.eventName && t.name ? '<div class="row-ja">' + esc(t.eventName) + '</div>' : '') +
+        '<div class="row-meta">' +
+        (t.eventDate ? '<span>' + esc(L.formatDateZh(t.eventDate)) + '（周' +
+          L.weekdayZh(L.dateKey(t.eventDate)) + '）</span>' : '<span class="tbd">演出日期未定</span>') +
+        ((t.city || t.venue) ? '<span>' + esc([t.city, t.venue].filter(Boolean).join(' · ')) + '</span>' : '') +
+        budgetLines(t.expenses) +
+        (t.todos.length ? '<span>待办 ' + todosDone + '/' + t.todos.length + '</span>' : '') +
+        '</div>' +
+        '<div class="btn-row"><a class="btn small solid" href="#/trip/' +
+        encodeURIComponent(t.id) + '">打开计划</a>' +
+        '<button type="button" class="btn small ghost" data-action="trip-del" data-id="' +
+        esc(t.id) + '">删除</button></div>' +
+        '</div>' +
+        '<div class="trip-count"><span class="num">' +
+        (d === null ? '—' : d === 0 ? '今' : Math.abs(d)) + '</span>' +
+        '<span class="unit">' + esc(L.tripCountdownText(t.eventDate)) + '</span></div>' +
+        '</article>';
+    }).join('');
+    app.innerHTML = pageHead('My TRiP', '我的远征计划',
+      '演出、抽票、机票、酒店、交通、预算放在一起。数据只保存在这台设备上。') +
+      '<div class="btn-row" style="margin-bottom:14px">' +
+      '<a class="btn solid" href="#/trip/new">＋ 新建远征计划</a></div>' +
+      (trips.length ? '<div class="trip-list">' + cards + '</div>'
+        : '<div class="empty"><span class="en">My TRiP</span>' +
+          '还没有远征计划。下次去日本看 ICEx 时，把抽票进度、机票酒店和预算都记在这里，' +
+          '出发前打开这一页就够了。<br><br>' +
+          '<a class="btn solid" href="#/trip/new">＋ 新建第一个计划</a></div>');
+  }
+  function field(label, bind, value, type, placeholder) {
+    return '<label class="tf"><span>' + esc(label) + '</span>' +
+      '<input type="' + (type || 'text') + '" data-bind="' + bind + '" value="' +
+      esc(value || '') + '"' + (placeholder ? ' placeholder="' + esc(placeholder) + '"' : '') +
+      '></label>';
+  }
+  function selectField(label, bind, value, options) {
+    return '<label class="tf"><span>' + esc(label) + '</span>' +
+      '<select data-bind="' + bind + '">' + options.map(function (o) {
+        var v = Array.isArray(o) ? o[0] : o, txt = Array.isArray(o) ? o[1] : o;
+        return '<option value="' + esc(v) + '"' + (String(value) === String(v) ? ' selected' : '') +
+          '>' + esc(txt) + '</option>';
+      }).join('') + '</select></label>';
+  }
+  function tripSourceOptions(t) {
+    var opts = [['', '手动填写（不关联）']];
+    DATA.tickets.forEach(function (x) {
+      opts.push(['tickets:' + x.id, '票务 · ' + titleOf(x)]);
+    });
+    DATA.schedule.filter(function (ev) {
+      var d = L.daysUntil(ev.date);
+      return d !== null && d >= 0 && ['concert', 'event'].indexOf(ev.category) >= 0;
+    }).slice(0, 40).forEach(function (ev) {
+      opts.push(['schedule:' + ev.id,
+        '行程 · ' + L.formatDateZh(ev.date) + ' ' + titleOf(ev)]);
+    });
+    return opts;
+  }
+  function viewTripEdit(id) {
+    var isNew = id === 'new';
+    if (!tripDraft || tripDraft.id !== id) {
+      if (isNew) {
+        tripDraft = L.emptyTrip(tripPrefill || {});
+        tripDraft.id = 'new';
+        tripPrefill = null;
+      } else {
+        var found = null;
+        store.trips.forEach(function (x) { if (x.id === id) found = x; });
+        if (!found) {
+          app.innerHTML = pageHead('My TRiP', '我的远征计划', '') +
+            emptyBox('not found', '没有找到这个远征计划，可能已被删除。') +
+            '<p><a href="#/trip">← 返回远征列表</a></p>';
+          return;
+        }
+        tripDraft = L.normalizeTrip(JSON.parse(JSON.stringify(found)));
+      }
+    }
+    var t = tripDraft;
+    var sourceVal = t.sourceType && t.sourceId ? t.sourceType + ':' + t.sourceId : '';
+    function flightFields(which, title) {
+      var f = t.flights[which];
+      return '<h4>' + title + '</h4><div class="tf-grid">' +
+        field('日期时间', 'flights.' + which + '.datetime', f.datetime, 'datetime-local') +
+        field('航班号', 'flights.' + which + '.flightNo', f.flightNo, 'text', '例如 NH968') +
+        field('机场', 'flights.' + which + '.airport', f.airport, 'text', '例如 上海浦东 → 羽田') +
+        field('价格', 'flights.' + which + '.price', f.price, 'text', '例如 ￥2,800') +
+        field('订单号 / 备注', 'flights.' + which + '.orderNote', f.orderNote) +
+        '</div>';
+    }
+    var transportRows = t.transports.map(function (r, i) {
+      return '<div class="dyn-row">' +
+        '<input type="date" data-row="transports" data-i="' + i + '" data-field="date" value="' + esc(r.date || '') + '">' +
+        '<input type="text" data-row="transports" data-i="' + i + '" data-field="route" placeholder="路线（机场→酒店）" value="' + esc(r.route || '') + '">' +
+        '<input type="text" data-row="transports" data-i="' + i + '" data-field="mode" placeholder="方式（电车/巴士）" value="' + esc(r.mode || '') + '">' +
+        '<input type="text" inputmode="decimal" data-row="transports" data-i="' + i + '" data-field="cost" placeholder="费用" value="' + esc(r.cost || '') + '">' +
+        '<input type="text" data-row="transports" data-i="' + i + '" data-field="note" placeholder="备注" value="' + esc(r.note || '') + '">' +
+        '<button type="button" class="btn small ghost" data-action="trip-row-del" data-row="transports" data-i="' + i + '">删</button></div>';
+    }).join('');
+    var expenseRows = t.expenses.map(function (r, i) {
+      return '<div class="dyn-row expense-row">' +
+        '<select data-row="expenses" data-i="' + i + '" data-field="category">' +
+        L.EXPENSE_CATEGORIES.map(function (c) {
+          return '<option' + (r.category === c ? ' selected' : '') + '>' + esc(c) + '</option>';
+        }).join('') + '</select>' +
+        '<input type="text" inputmode="decimal" data-row="expenses" data-i="' + i + '" data-field="amount" placeholder="金额" value="' + esc(r.amount || '') + '">' +
+        '<select data-row="expenses" data-i="' + i + '" data-field="currency">' +
+        ['CNY', 'JPY'].map(function (c) {
+          return '<option' + ((r.currency || 'CNY') === c ? ' selected' : '') + '>' + c + '</option>';
+        }).join('') + '</select>' +
+        '<select data-row="expenses" data-i="' + i + '" data-field="paid">' +
+        [['', '待付'], ['paid', '已付']].map(function (o) {
+          var on = (r.paid === true || r.paid === 'paid') ? o[0] === 'paid' : o[0] === '';
+          return '<option value="' + o[0] + '"' + (on ? ' selected' : '') + '>' + o[1] + '</option>';
+        }).join('') + '</select>' +
+        '<button type="button" class="btn small ghost" data-action="trip-row-del" data-row="expenses" data-i="' + i + '">删</button></div>';
+    }).join('');
+    var todoRows = t.todos.map(function (r, i) {
+      return '<div class="todo-row">' +
+        '<input type="checkbox" data-todo-i="' + i + '"' + (r.done ? ' checked' : '') + '>' +
+        '<input type="text" data-row="todos" data-i="' + i + '" data-field="text" value="' + esc(r.text || '') + '">' +
+        '<button type="button" class="btn small ghost" data-action="trip-row-del" data-row="todos" data-i="' + i + '">删</button></div>';
+    }).join('');
+
+    app.innerHTML =
+      '<p style="margin:4px 0"><a href="#/trip">← 返回远征列表</a></p>' +
+      pageHead('My TRiP', isNew ? '新建远征计划' : '远征计划',
+        '距演出：' + L.tripCountdownText(t.eventDate) + '。填多少算多少，随时回来补。') +
+      '<div id="trip-form">' +
+      '<section class="panel trip-panel"><h3>演出</h3>' +
+      '<label class="tf"><span>关联演出（从票务/行程带入）</span>' +
+      '<select id="trip-source">' + tripSourceOptions(t).map(function (o) {
+        return '<option value="' + esc(o[0]) + '"' + (sourceVal === o[0] ? ' selected' : '') +
+          '>' + esc(o[1]) + '</option>';
+      }).join('') + '</select></label>' +
+      '<div class="tf-grid">' +
+      field('计划名', 'name', t.name, 'text', '例如：2027 东京远征') +
+      field('演出名称', 'eventName', t.eventName) +
+      field('演出日期', 'eventDate', t.eventDate, 'date') +
+      field('城市', 'city', t.city, 'text', '例如：东京') +
+      field('场馆', 'venue', t.venue) +
+      '</div></section>' +
+      '<section class="panel trip-panel"><h3>抽票进度</h3><div class="tf-grid">' +
+      selectField('状态', 'lottery.status', t.lottery.status, L.LOTTERY_STATUSES) +
+      field('申请截止', 'lottery.applyDeadline', t.lottery.applyDeadline, 'date') +
+      field('结果公布', 'lottery.resultAt', t.lottery.resultAt, 'date') +
+      field('付款截止', 'lottery.paymentDeadline', t.lottery.paymentDeadline, 'date') +
+      field('申请平台', 'lottery.platform', t.lottery.platform, 'text', 'eplus / Lawson / FC…') +
+      field('账号 / 申请备注', 'lottery.note', t.lottery.note) +
+      '</div></section>' +
+      '<section class="panel trip-panel"><h3>机票</h3>' +
+      flightFields('out', '去程') + flightFields('back', '返程') + '</section>' +
+      '<section class="panel trip-panel"><h3>酒店</h3><div class="tf-grid">' +
+      field('酒店名称', 'hotel.name', t.hotel.name) +
+      field('入住', 'hotel.checkin', t.hotel.checkin, 'date') +
+      field('退房', 'hotel.checkout', t.hotel.checkout, 'date') +
+      field('价格', 'hotel.price', t.hotel.price) +
+      field('地址 / 备注', 'hotel.addressNote', t.hotel.addressNote) +
+      '</div></section>' +
+      '<section class="panel trip-panel"><h3>当地交通</h3>' +
+      (transportRows || '<p>还没有交通安排。</p>') +
+      '<div class="btn-row"><button type="button" class="btn small" data-action="trip-row-add" data-row="transports">＋ 添加交通</button></div></section>' +
+      '<section class="panel trip-panel"><h3>预算</h3>' +
+      (expenseRows || '<p>还没有支出记录。</p>') +
+      '<div id="budget-summary" class="budget-summary">' +
+      (budgetLines(t.expenses) || '<span>暂无预算汇总</span>') + '</div>' +
+      '<div class="btn-row"><button type="button" class="btn small" data-action="trip-row-add" data-row="expenses">＋ 添加支出</button></div></section>' +
+      '<section class="panel trip-panel"><h3>待办清单</h3>' + todoRows +
+      '<div class="btn-row"><button type="button" class="btn small" data-action="trip-row-add" data-row="todos">＋ 添加待办</button></div></section>' +
+      '<section class="panel trip-panel"><h3>自由备注</h3>' +
+      '<textarea data-bind="note" placeholder="同行人、想吃的店、应援计划…">' + esc(t.note || '') + '</textarea></section>' +
+      '<div class="btn-row trip-actions">' +
+      '<button type="button" class="btn solid" data-action="trip-save">保存计划</button>' +
+      (isNew ? '' : '<button type="button" class="btn ghost" data-action="trip-del" data-id="' +
+        esc(t.id) + '">删除计划</button>') +
+      '</div></div>';
+
+    document.getElementById('trip-source').addEventListener('change', function (e) {
+      syncTripDraft();
+      var v = e.target.value;
+      if (!v) { tripDraft.sourceType = ''; tripDraft.sourceId = ''; return; }
+      var kind = v.split(':')[0], sid = v.slice(kind.length + 1);
+      var item = byId(kind === 'tickets' ? DATA.tickets : DATA.schedule, sid);
+      if (!item) return;
+      tripDraft.sourceType = kind; tripDraft.sourceId = sid;
+      tripDraft.eventName = titleOf(item);
+      if (!tripDraft.name) tripDraft.name = titleOf(item) + ' 远征';
+      if (kind === 'tickets') {
+        tripDraft.eventDate = L.dateKey((item.icex_dates && item.icex_dates[0]) ||
+          (item.event_dates && item.event_dates[0]) || item.event_date);
+        tripDraft.city = item.city || tripDraft.city;
+        tripDraft.venue = item.venue || tripDraft.venue;
+        var dl = L.nextDeadline(item);
+        if (dl && dl.label === '受付截止') tripDraft.lottery.applyDeadline = L.dateKey(dl.at.toISOString());
+      } else {
+        tripDraft.eventDate = L.dateKey(item.date);
+        tripDraft.venue = item.venue || tripDraft.venue;
+      }
+      var keepId = tripDraft.id;
+      var draft = tripDraft; tripDraft = null;
+      tripDraft = draft; tripDraft.id = keepId;
+      viewTripEdit(keepId);
+    });
+    document.getElementById('trip-form').addEventListener('change', function () {
+      syncTripDraft();
+      var el = document.getElementById('budget-summary');
+      if (el) el.innerHTML = budgetLines(tripDraft.expenses) || '<span>暂无预算汇总</span>';
+    });
+  }
+  function setPath(obj, path, value) {
+    var parts = path.split('.'), cur = obj;
+    for (var i = 0; i < parts.length - 1; i++) cur = cur[parts[i]];
+    cur[parts[parts.length - 1]] = value;
+  }
+  function syncTripDraft() {
+    if (!tripDraft) return;
+    app.querySelectorAll('[data-bind]').forEach(function (el) {
+      setPath(tripDraft, el.getAttribute('data-bind'), el.value);
+    });
+    app.querySelectorAll('[data-row]').forEach(function (el) {
+      var row = el.getAttribute('data-row'), i = +el.getAttribute('data-i');
+      if (tripDraft[row] && tripDraft[row][i]) {
+        tripDraft[row][i][el.getAttribute('data-field')] = el.value;
+      }
+    });
+    app.querySelectorAll('[data-todo-i]').forEach(function (el) {
+      var i = +el.getAttribute('data-todo-i');
+      if (tripDraft.todos[i]) tripDraft.todos[i].done = el.checked;
+    });
+  }
+  function prefillFromItem(kind, item) {
+    var pre = { sourceType: kind, sourceId: String(item.id),
+      eventName: titleOf(item), name: titleOf(item) + ' 远征' };
+    if (kind === 'tickets') {
+      pre.eventDate = L.dateKey((item.icex_dates && item.icex_dates[0]) ||
+        (item.event_dates && item.event_dates[0]) || item.event_date);
+      pre.city = item.city || ''; pre.venue = item.venue || '';
+      var st = L.ticketStatus(item);
+      pre.lottery = { status: st.key === 'waiting_result' ? '等待结果' : '准备抽票',
+        platform: Array.isArray(item.platforms)
+          ? item.platforms.map(function (p) { return typeof p === 'string' ? p : p.name; })
+              .filter(Boolean).join(' / ') : '' };
+      var dl = L.nextDeadline(item);
+      if (dl && dl.label === '受付截止') pre.lottery.applyDeadline = L.dateKey(dl.at.toISOString());
+    } else {
+      pre.eventDate = L.dateKey(item.date);
+      pre.venue = item.venue || '';
+    }
+    return pre;
   }
 
 
@@ -708,7 +1019,7 @@
       ? Object.keys(DATA.meta.counts).map(function (k) {
           return k + ' ' + DATA.meta.counts[k];
         }).join(' · ') : '';
-    app.innerHTML = pageHead('Source Status', '来源状态',
+    app.innerHTML = pageHead('SOURCE', '来源状态',
       '最后更新：' + updated + (counts ? '；数据量：' + counts : '')) + statusListHtml();
   }
 
@@ -773,14 +1084,14 @@
       '<button type="button" class="btn small solid" data-action="watch-add">添加</button></div></div>';
 
     var backup = '<div class="panel"><h3>收藏与备注备份</h3>' +
-      '<p>收藏、已读、票务备注与设置都只保存在本机浏览器（localStorage）。换设备前请导出 JSON，再在新设备导入。</p>' +
+      '<p>收藏、已读、票务备注、远征计划与设置都只保存在本机浏览器（localStorage）。换设备前请导出 JSON，再在新设备导入。</p>' +
       '<div class="btn-row"><button type="button" class="btn small solid" data-action="export">导出 JSON</button>' +
       '<label class="btn small" for="import-file">导入 JSON</label>' +
       '<input type="file" id="import-file" accept="application/json,.json" hidden></div></div>';
 
-    app.innerHTML = pageHead('My Page', '我的', '收藏、票务备注与提醒设置，都只保存在这台设备上。') +
-      favSection('收藏的票务', 'tickets', favTickets.map(ticketRow).join(''), '还没有收藏票务，去票务页点 ♡ 收藏。') +
-      favSection('票务备注状态', 'my notes', notedTickets.map(function (t) {
+    app.innerHTML = pageHead('My PaGE', '我的', '收藏、票务备注与提醒设置，都只保存在这台设备上。') +
+      favSection('收藏的票务', 'TiCKET', favTickets.map(ticketRow).join(''), '还没有收藏票务，去票务页点 ♡ 收藏。') +
+      favSection('票务备注状态', 'My NOTE', notedTickets.map(function (t) {
         var n = store.notes[String(t.id)];
         return '<div class="row"><div class="row-main"><div class="row-title">' +
           '<a href="#/tickets/' + encodeURIComponent(t.id) + '">' + esc(titleOf(t)) + '</a>' +
@@ -788,13 +1099,21 @@
           (n.note ? '<div class="row-summary">' + esc(n.note) + '</div>' : '') +
           '</div></div>';
       }).join(''), '还没有票务备注，在票务详情页可以设置状态与备注。') +
-      favSection('收藏的行程', 'schedule', favSched.map(function (ev) { return scheduleRow(ev); }).join(''), '还没有收藏行程。') +
-      favSection('收藏的消息', 'news', favNews.map(function (n) { return newsRow(n, false); }).join(''), '还没有收藏消息。') +
+      favSection('收藏的行程', 'SCHEDULE', favSched.map(function (ev) { return scheduleRow(ev); }).join(''), '还没有收藏行程。') +
+      favSection('收藏的消息', 'NeWS', favNews.map(function (n) { return newsRow(n, false); }).join(''), '还没有收藏消息。') +
+      '<section class="section"><div class="section-head"><h2>我的远征计划</h2>' +
+      '<span class="en">My TRiP</span><span class="rule"></span>' +
+      '<a class="more" href="#/trip">打开 →</a></div>' +
+      '<div class="panel"><p>' + (store.trips.length
+        ? '已有 ' + store.trips.length + ' 个远征计划，抽票、机票、酒店、预算都在那里管理。'
+        : '还没有远征计划，去日本看 ICEx 前把抽票、机票、酒店和预算记在一起。') +
+      '</p><div class="btn-row"><a class="btn small solid" href="#/trip">我的远征计划</a>' +
+      '<a class="btn small" href="#/trip/new">＋ 新建计划</a></div></div></section>' +
       '<section class="section"><div class="section-head"><h2>设置</h2>' +
-      '<span class="en">settings</span><span class="rule"></span></div>' +
+      '<span class="en">SETTiNG</span><span class="rule"></span></div>' +
       remind + watch + backup + '</section>' +
       '<section class="section"><div class="section-head"><h2>来源状态</h2>' +
-      '<span class="en">sources</span><span class="rule"></span>' +
+      '<span class="en">SOURCE</span><span class="rule"></span>' +
       '<a class="more" href="#/status">详情 →</a></div>' + statusListHtml() + '</section>';
 
     document.getElementById('set-unread').addEventListener('change', function (e) {
@@ -811,15 +1130,16 @@
       var file = e.target.files[0];
       if (!file) return;
       file.text().then(function (text) {
-        var data = JSON.parse(text);
-        if (data.favs) { store.favs = data.favs; lsSet(LS.favs, store.favs); }
-        if (data.notes) { store.notes = data.notes; lsSet(LS.notes, store.notes); }
-        if (data.read) { store.read = data.read; lsSet(LS.read, store.read); }
-        if (data.settings) { store.settings = data.settings; lsSet(LS.settings, store.settings); }
-        if (data.watch) { store.watch = data.watch; lsSet(LS.watch, store.watch); }
-        ['news', 'schedule', 'tickets'].forEach(function (k) {
-          if (!Array.isArray(store.favs[k])) store.favs[k] = [];
-        });
+        var data = L.normalizeBackup(JSON.parse(text));
+        store.favs = data.favs; lsSet(LS.favs, store.favs);
+        store.notes = data.notes; lsSet(LS.notes, store.notes);
+        store.read = data.read; lsSet(LS.read, store.read);
+        store.settings = data.settings; lsSet(LS.settings, store.settings);
+        store.watch = data.watch; lsSet(LS.watch, store.watch);
+        store.trips = data.trips; saveTrips();
+        if (data.readBaseline) {
+          store.baseline = data.readBaseline; lsSet(LS.baseline, store.baseline);
+        }
         toast('导入成功');
         updateBadges(); viewMe();
       }).catch(function () { toast('导入失败：文件不是有效的备份 JSON'); });
@@ -851,6 +1171,8 @@
     else if (page === 'schedule') viewSchedule();
     else if (page === 'tickets' && parts[1]) viewTicketDetail(decodeURIComponent(parts[1]));
     else if (page === 'tickets') viewTickets();
+    else if (page === 'trip' && parts[1]) viewTripEdit(decodeURIComponent(parts[1]));
+    else if (page === 'trip') { tripDraft = null; viewTrip(); }
     else if (page === 'me') viewMe();
     else if (page === 'status') viewStatus();
     else viewHome();
@@ -889,6 +1211,8 @@
       DATA.news.forEach(function (n) {
         if (!isRead(n.id)) store.read.push(String(n.id));
       });
+      store.baseline = L.makeReadBaseline(DATA.news);
+      lsSet(LS.baseline, store.baseline);
       lsSet(LS.read, store.read); updateBadges(); viewNews();
       toast('已全部标为已读');
     } else if (action === 'news-cat') {
@@ -960,11 +1284,62 @@
     } else if (action === 'watch-del') {
       store.watch.splice(+el.getAttribute('data-i'), 1);
       lsSet(LS.watch, store.watch); viewMe();
+    } else if (action === 'join-trip') {
+      var kind = el.getAttribute('data-kind');
+      var item = byId(kind === 'tickets' ? DATA.tickets : DATA.schedule, id);
+      if (!item) return;
+      tripDraft = null;
+      tripPrefill = prefillFromItem(kind, item);
+      location.hash = '#/trip/new';
+      if (currentRoute()[0] === 'trip') render(false);
+    } else if (action === 'trip-row-add') {
+      syncTripDraft();
+      var rowName = el.getAttribute('data-row');
+      if (rowName === 'transports') tripDraft.transports.push({ date: '', route: '', mode: '', cost: '', note: '' });
+      else if (rowName === 'expenses') tripDraft.expenses.push({ category: '门票', amount: '', currency: 'CNY', paid: '' });
+      else if (rowName === 'todos') tripDraft.todos.push({ text: '', done: false });
+      viewTripEdit(tripDraft.id);
+    } else if (action === 'trip-row-del') {
+      syncTripDraft();
+      tripDraft[el.getAttribute('data-row')].splice(+el.getAttribute('data-i'), 1);
+      viewTripEdit(tripDraft.id);
+    } else if (action === 'trip-save') {
+      syncTripDraft();
+      var saving = L.normalizeTrip(tripDraft);
+      if (!saving.name && !saving.eventName) { toast('先填计划名或演出名称吧'); return; }
+      saving.updatedAt = new Date().toISOString();
+      if (saving.id === 'new') {
+        saving.id = L.emptyTrip().id;
+        store.trips.push(saving);
+      } else {
+        var replaced = false;
+        store.trips = store.trips.map(function (x) {
+          if (x.id === saving.id) { replaced = true; return saving; }
+          return x;
+        });
+        if (!replaced) store.trips.push(saving);
+      }
+      saveTrips();
+      tripDraft = null;
+      toast('远征计划已保存到本机');
+      location.hash = '#/trip';
+    } else if (action === 'trip-del') {
+      var target = null;
+      store.trips.forEach(function (x) { if (x.id === String(id)) target = x; });
+      var label = target ? (target.name || target.eventName || '这个计划') : '这个计划';
+      if (!window.confirm('确定删除「' + label + '」吗？删除后无法恢复（除非有导出的备份）。')) return;
+      store.trips = store.trips.filter(function (x) { return x.id !== String(id); });
+      saveTrips();
+      tripDraft = null;
+      toast('已删除远征计划');
+      location.hash = '#/trip';
+      if (currentRoute()[0] === 'trip' && !currentRoute()[1]) render(false);
     } else if (action === 'export') {
       var payload = JSON.stringify({
-        app: 'icex-days', version: 1, exported_at: new Date().toISOString(),
+        app: 'icex-days', version: 2, exported_at: new Date().toISOString(),
         favs: store.favs, notes: store.notes, read: store.read,
-        settings: store.settings, watch: store.watch
+        settings: store.settings, watch: store.watch,
+        trips: store.trips, readBaseline: store.baseline
       }, null, 2);
       var blob2 = new Blob([payload], { type: 'application/json' });
       var a2 = document.createElement('a');
