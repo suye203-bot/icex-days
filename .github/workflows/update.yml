@@ -1,0 +1,64 @@
+name: Update ICEx data
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-icex-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch official sources and update data
+        env:
+          PYTHONUNBUFFERED: "1"
+          TRANSLATE_PROVIDER: ${{ secrets.TRANSLATE_PROVIDER }}
+          TRANSLATE_API_KEY: ${{ secrets.TRANSLATE_API_KEY }}
+          TRANSLATE_BASE_URL: ${{ secrets.TRANSLATE_BASE_URL }}
+          TRANSLATE_MODEL: ${{ secrets.TRANSLATE_MODEL }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+        run: python scripts/update.py
+
+      - name: Commit and push if data changed
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -z "$(git status --porcelain -- data config)" ]; then
+            echo "data/ 与 config/ 无变化，跳过提交。"
+            exit 0
+          fi
+          for d in data config; do
+            if [ -e "$d" ]; then git add -- "$d"; fi
+          done
+          git commit -m "chore(data): auto update $(date -u +'%Y-%m-%d %H:%M UTC')"
+          for attempt in 1 2 3; do
+            if git push origin "HEAD:${BRANCH}"; then
+              echo "已推送到 ${BRANCH}。"
+              exit 0
+            fi
+            echo "push 失败（第 ${attempt} 次），拉取远端后重试……"
+            git pull --rebase origin "${BRANCH}"
+            sleep 5
+          done
+          echo "::error::连续 3 次 push 失败，本轮数据未提交。"
+          exit 1
