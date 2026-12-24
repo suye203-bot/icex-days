@@ -1,5 +1,5 @@
 /* きょうのICEx service worker: static shell cache-first, data/*.json network-first. */
-var CACHE = 'icex-days-v2';
+var CACHE = 'icex-days-v3';
 var SHELL = [
   './',
   'index.html',

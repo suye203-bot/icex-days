@@ -322,6 +322,10 @@
       '<div class="hero-en">きょうの<em>ICEx</em></div>' +
       '<div class="hero-ja">きみと過ごす、毎日。</div>' +
       '<p class="hero-note">和 ICEx 一起度过的每一天——官方消息、行程与票务抽选，整理成中文陪你追。</p>' +
+      '<div class="hero-members" aria-hidden="true">' +
+      L.MEMBERS.map(function (m) {
+        return '<i style="background:' + (MEMBER_COLORS[m] || '#fff') + '"></i>';
+      }).join('') + '<span>MEMBER</span></div>' +
       '<div class="hero-meta"><span>最后更新：' + esc(updated) + '</span>' +
       '<a href="#/status">来源状态</a>' +
       '<a href="#/news">未读消息 ' + unread + ' 条</a></div>' +
