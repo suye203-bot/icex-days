@@ -488,3 +488,6 @@ textarea{width:100%; min-height:64px; resize:vertical}
 @media (min-width:860px){ .toast{bottom:26px} }
 .two-col{display:grid; gap:0 28px}
 @media (min-width:860px){ .two-col{grid-template-columns:1fr 1fr} }
+
+/* hidden 属性必须真正隐藏（徽标为 0 时不显示红点） */
+[hidden]{display:none !important;}
