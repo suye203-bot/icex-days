@@ -174,13 +174,13 @@
     return item.category_zh || '其他';
   }
   var SCHEDULE_CATS = {
-    concert: { zh: '演出', color: '#5b9bc4' },
+    concert: { zh: '演出', color: '#4a9fd8' },
     event: { zh: '活动', color: '#8a86b8' },
     tv_radio: { zh: '电视广播', color: '#7fb069' },
     magazine: { zh: '杂志', color: '#d9a05b' },
     release: { zh: '发行', color: '#c47ba0' },
     video: { zh: '视频', color: '#6bb3a7' },
-    ticket: { zh: '票务', color: '#c45b5b' },
+    ticket: { zh: '票务', color: '#c24e5d' },
     other: { zh: '其他', color: '#9aa5ad' }
   };
   function scheduleCat(cat) {

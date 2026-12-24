@@ -92,10 +92,13 @@
     return null;
   }
   function titleOf(it) { return it.title_zh || it.title_ja || '（无标题）'; }
+  /* 官方担当色: 志賀李玖=青 / 中村旺太郎=黄 / 阿久根温世=赤 /
+     千田波空斗=緑 / 筒井俊旭=オレンジ / 山本龍人=ピンク /
+     竹野世梛=紫 / 八神遼介=白 (白点靠 CSS 细描边显形) */
   var MEMBER_COLORS = {
-    '志賀李玖': '#7fb8d8', '中村旺太郎': '#f2c94c', '阿久根温世': '#a8c686',
-    '千田波空斗': '#e8a2bf', '筒井俊旭': '#b8b4cc', '山本龍人': '#f0a868',
-    '竹野世梛': '#8fd0c5', '八神遼介': '#9db2e8'
+    '志賀李玖': '#2f7fd0', '中村旺太郎': '#f2c230', '阿久根温世': '#e04a4a',
+    '千田波空斗': '#3aa655', '筒井俊旭': '#f28c28', '山本龍人': '#f27fb0',
+    '竹野世梛': '#8a5fc0', '八神遼介': '#ffffff'
   };
   function membersHtml(members) {
     if (!members || !members.length) return '';
