@@ -318,8 +318,12 @@ def members_for(title, body="", extra_tags=None):
         return list(MEMBER_NAMES)
     return []
 
+def clean_title(title):
+    """去掉官网标题偶尔带出的「タイトル:」前缀。"""
+    return re.sub(r"^\s*タイトル\s*[:：]\s*", "", title or "")
+
 def glossary_zh(title_ja):
-    out = title_ja or ""
+    out = clean_title(title_ja)
     for ja, zh in GLOSSARY:
         out = out.replace(ja, zh)
     return out
@@ -468,7 +472,7 @@ def parse_news_list(page_html):
             continue
         tag_m = re.search(r'<span class="tag">([^<]+)</span>', block)
         tag = clean_text(tag_m.group(1)) if tag_m else ""
-        title = clean_text(re.sub(r"<[^>]+>", " ", h.group(1)))
+        title = clean_title(clean_text(re.sub(r"<[^>]+>", " ", h.group(1))))
         items.append({
             "content_id": m.group(2),
             "url": "https://icex.jp/contents/" + m.group(2) + "?tag=all",
@@ -675,7 +679,7 @@ def parse_schedule_month(page_html, year, month):
         d = date.fromisoformat(dt_m.group(1))
         if d.year != year or d.month != month:
             continue
-        title = clean_text(re.sub(r"<[^>]+>", " ", h_m.group(1)))
+        title = clean_title(clean_text(re.sub(r"<[^>]+>", " ", h_m.group(1))))
         tags = [clean_text(t) for t in re.findall(r'schedule-list-tag theme-tag">([^<]+)<', chunk)]
         artist_tags = [clean_text(t) for t in re.findall(r'theme-artist-tag[^"]*">([^<]+)<', chunk)]
         tags = tags + [t for t in artist_tags if t]
@@ -1020,7 +1024,7 @@ def ticket_from_news(it):
     body = it.get("body_ja") or ""
     if not body:
         return None
-    title = it["title_ja"]
+    title = clean_title(it["title_ja"])
     is_ticketish = it["category"] in ("ticket", "oneman") or \
         any(k in title for k in ("チケット", "先行受付", "抽選先行", "一般発売", "SOLD OUT")) or \
         ("受付期間" in body and ("チケット" in body or "席種" in body))
@@ -1505,6 +1509,7 @@ def finalize_news(items, old_items, translations):
     first_run = not old_items
     out = []
     for it in items:
+        it["title_ja"] = clean_title(it.get("title_ja"))
         old = old_by_id.get(it["id"])
         cat_zh = CATEGORY_ZH.get(it["category"], "其他")
         translated = translations.get(it["title_ja"])

@@ -197,6 +197,11 @@
     if (/presale|pre-sale|first|先着|先行|fc|ファンクラブ/i.test(t)) return 'presale';
     return 'apply';
   }
+  /* 标题清洗: 去掉官网偶尔带出的「タイトル:」前缀 */
+  function cleanTitle(s) {
+    return String(s === null || s === undefined ? '' : s)
+      .replace(/^\s*タイトル\s*[:：]\s*/, '');
+  }
   var STATUS_LABELS = {
     upcoming: '即将开始', lottery_open: '正在抽选', presale_open: '先行受付中',
     apply_open: '正在受付', waiting_result: '等待结果', payment: '正在付款',
@@ -223,7 +228,14 @@
       return { key: key, label: STATUS_LABELS[key], nextAt: end, nextLabel: '受付截止' };
     }
     if (!end && start && now >= start && !result && !pay) {
-      var k2 = kind === 'general' ? 'onsale' : kind === 'lottery' ? 'lottery_open' : 'apply_open';
+      /* 无截止/结果/付款节点的抽选·先行: 开始超过 90 天视为已结束,
+         避免永远「正在抽选」; 一般发售不受此限 (演出已过由 ticketStatus 兜底) */
+      if (kind !== 'general' && now.getTime() - start.getTime() > 90 * 86400000) {
+        return { key: 'ended', label: STATUS_LABELS.ended, nextAt: null, nextLabel: '' };
+      }
+      var k2 = kind === 'general' ? 'onsale'
+        : kind === 'lottery' ? 'lottery_open'
+        : kind === 'presale' ? 'presale_open' : 'apply_open';
       return { key: k2, label: STATUS_LABELS[k2], nextAt: null, nextLabel: '' };
     }
     if (result && now < result) {
@@ -234,9 +246,28 @@
     }
     return { key: 'ended', label: STATUS_LABELS.ended, nextAt: null, nextLabel: '' };
   }
-  /* Overall: first stage that is not ended decides; else ended / tbd. */
+  /* 演出日期 (YYYY-MM-DD, JST 日历日): event_dates / event_date / icex_dates */
+  function ticketEventDates(ticket) {
+    var out = [];
+    if (!ticket) return out;
+    [ticket.event_dates, ticket.icex_dates].forEach(function (arr) {
+      (Array.isArray(arr) ? arr : []).forEach(function (d) {
+        var k = dateKey(d);
+        if (k && out.indexOf(k) < 0) out.push(k);
+      });
+    });
+    var single = dateKey(ticket.event_date);
+    if (single && out.indexOf(single) < 0) out.push(single);
+    return out.sort();
+  }
+  /* Overall: 演出已过 (最晚演出日早于今天 JST) 一律已结束;
+     否则 first stage that is not ended decides; else ended / tbd. */
   function ticketStatus(ticket, now) {
     now = now || new Date();
+    var dates = ticketEventDates(ticket);
+    if (dates.length && dates[dates.length - 1] < jstDateKey(now)) {
+      return { key: 'ended', label: '已结束', nextAt: null, nextLabel: '', stage: null };
+    }
     var stages = (ticket && ticket.stages) || [];
     if (!stages.length) return { key: 'tbd', label: STATUS_LABELS.tbd, nextAt: null, nextLabel: '', stage: null };
     var firstUpcoming = null, anyDated = false;
@@ -255,6 +286,7 @@
   }
   function nextDeadline(ticket, now) {
     now = now || new Date();
+    if (ticketStatus(ticket, now).key === 'ended') return null;
     var best = null;
     var fields = [['apply_start', '受付开始'], ['apply_end', '受付截止'],
       ['result_at', '结果公布'], ['payment_deadline', '付款截止'],
@@ -268,6 +300,29 @@
       });
     });
     return best;
+  }
+  /* 票务列表排序: 未结束在前 (演出日期升序, 无日期靠后但在已结束之前),
+     已结束沉底 (演出日期降序)。 */
+  function sortTickets(tickets, now) {
+    now = now || new Date();
+    function firstDate(t) { var d = ticketEventDates(t); return d.length ? d[0] : ''; }
+    function lastDate(t) { var d = ticketEventDates(t); return d.length ? d[d.length - 1] : ''; }
+    return (tickets || []).slice().sort(function (a, b) {
+      var ea = ticketStatus(a, now).label === '已结束' ? 1 : 0; /* only sink shows already held; 受付结束 future shows stay in date order */
+      var eb = ticketStatus(b, now).label === '已结束' ? 1 : 0;
+      if (ea !== eb) return ea - eb;
+      if (!ea) {
+        var fa = firstDate(a), fb = firstDate(b);
+        if (!!fa !== !!fb) return fa ? -1 : 1;
+        if (fa !== fb) return fa < fb ? -1 : 1;
+        var da = nextDeadline(a, now), db = nextDeadline(b, now);
+        return (da ? da.at.getTime() : 8e15) - (db ? db.at.getTime() : 8e15);
+      }
+      var la = lastDate(a), lb = lastDate(b);
+      if (!!la !== !!lb) return la ? -1 : 1;
+      if (la !== lb) return la > lb ? -1 : 1;
+      return 0;
+    });
   }
   function isOpenForApply(ticket, now) {
     var k = ticketStatus(ticket, now).key;
@@ -462,8 +517,9 @@
     countdownTo: countdownTo, formatCountdown: formatCountdown,
     daysUntil: daysUntil, isWithin72h: isWithin72h,
     newsCategoryZh: newsCategoryZh, scheduleCat: scheduleCat,
+    cleanTitle: cleanTitle, ticketEventDates: ticketEventDates,
     stageKind: stageKind, stageStatus: stageStatus, ticketStatus: ticketStatus,
-    nextDeadline: nextDeadline, isOpenForApply: isOpenForApply,
+    nextDeadline: nextDeadline, isOpenForApply: isOpenForApply, sortTickets: sortTickets,
     buildICS: buildICS, icsEscape: icsEscape,
     makeReadBaseline: makeReadBaseline, isUnreadItem: isUnreadItem,
     countUnread: countUnread, badgeText: badgeText, isNewItem: isNewItem,

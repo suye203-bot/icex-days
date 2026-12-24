@@ -91,7 +91,8 @@
     for (var i = 0; i < list.length; i++) if (String(list[i].id) === String(id)) return list[i];
     return null;
   }
-  function titleOf(it) { return it.title_zh || it.title_ja || '（无标题）'; }
+  function titleOf(it) { return L.cleanTitle(it.title_zh || it.title_ja) || '（无标题）'; }
+  function jaTitleOf(it) { return L.cleanTitle(it.title_ja); }
   /* 官方担当色: 志賀李玖=青 / 中村旺太郎=黄 / 阿久根温世=赤 /
      千田波空斗=緑 / 筒井俊旭=オレンジ / 山本龍人=ピンク /
      竹野世梛=紫 / 八神遼介=白 (白点靠 CSS 细描边显形) */
@@ -210,7 +211,7 @@
     return '<div class="row">' + dateBlock(ev.date) + '<div class="row-main">' +
       '<div class="row-title"><span class="dot" style="background:' + cat.color + '"></span>' +
       esc(titleOf(ev)) + '</div>' +
-      (ev.title_ja && ev.title_zh ? '<div class="row-ja">' + esc(ev.title_ja) + '</div>' : '') +
+      (ev.title_ja && ev.title_zh ? '<div class="row-ja">' + esc(jaTitleOf(ev)) + '</div>' : '') +
       '<div class="row-meta"><span>' + esc(when) + '</span>' +
       '<span>' + esc(ev.type_zh || cat.zh) + '</span>' +
       (ev.venue ? '<span>' + esc(ev.venue) + '</span>' : '') + '</div>' +
@@ -246,10 +247,11 @@
     var dates = (t.event_dates && t.event_dates.length ? t.event_dates :
       (t.event_date ? [t.event_date] : [])).map(L.formatDateZh).join('、');
     var firstDate = (t.event_dates && t.event_dates[0]) || t.event_date;
-    return '<div class="row">' + dateBlock(firstDate) + '<div class="row-main">' +
+    return '<div class="row' + (st.label === '已结束' ? ' ended-row' : '') + '">' +
+      dateBlock(firstDate) + '<div class="row-main">' +
       '<div class="row-title"><a href="#/tickets/' + encodeURIComponent(t.id) + '">' +
       esc(titleOf(t)) + '</a> ' + statusPill(st) + '</div>' +
-      (t.title_ja && t.title_zh ? '<div class="row-ja">' + esc(t.title_ja) + '</div>' : '') +
+      (t.title_ja && t.title_zh ? '<div class="row-ja">' + esc(jaTitleOf(t)) + '</div>' : '') +
       '<div class="row-meta">' +
       (dates ? '<span>' + esc(dates) + '</span>' : '<span class="tbd">日期暂未公布</span>') +
       (t.venue ? '<span>' + esc((t.city ? t.city + ' · ' : '') + t.venue) + '</span>' : '') +
@@ -286,7 +288,7 @@
       '<div class="row-main">' +
       '<div class="row-title">' + badges + '<span class="tag">' + esc(cat) + '</span>' +
       esc(titleOf(n)) + '</div>' +
-      (n.title_ja && n.title_zh ? '<div class="row-ja">' + esc(n.title_ja) + '</div>' : '') +
+      (n.title_ja && n.title_zh ? '<div class="row-ja">' + esc(jaTitleOf(n)) + '</div>' : '') +
       '<div class="row-meta"><span>' + esc(L.formatDateZh(n.date) || '日期待确认') + '</span>' +
       (n.source_name || n.source ? '<span>来源：' + esc(n.source_name || n.source) + '</span>' : '') +
       (n.translation_status && n.translation_status !== 'done'
@@ -320,7 +322,8 @@
     var closing = DATA.tickets.map(function (t) {
       return { t: t, dl: L.nextDeadline(t, now) };
     }).filter(function (x) {
-      return x.dl && x.dl.at.getTime() - now.getTime() <= 7 * 86400000;
+      return x.dl && L.ticketStatus(x.t, now).key !== 'ended' &&
+        x.dl.at.getTime() - now.getTime() <= 7 * 86400000;
     }).sort(function (a, b) { return a.dl.at - b.dl.at; });
 
     /* carousel: future important schedule + ticket deadlines */
@@ -331,14 +334,14 @@
     }).sort(function (a, b) { return String(a.date).localeCompare(String(b.date)); })
       .slice(0, 6).forEach(function (ev) {
         cards.push({ kind: 'SCHEDULE · ' + (ev.type_zh || L.scheduleCat(ev.category).zh),
-          title: titleOf(ev), ja: ev.title_ja, date: L.formatDateZh(ev.date),
+          title: titleOf(ev), ja: jaTitleOf(ev), date: L.formatDateZh(ev.date),
           days: L.daysUntil(ev.date, now), href: '#/schedule' });
       });
     DATA.tickets.forEach(function (t) {
       var dl = L.nextDeadline(t, now);
       var st = L.ticketStatus(t, now);
       if (dl && st.key !== 'ended') {
-        cards.push({ kind: 'TICKET · ' + st.label, title: titleOf(t), ja: t.title_ja,
+        cards.push({ kind: 'TICKET · ' + st.label, title: titleOf(t), ja: jaTitleOf(t),
           date: dl.label + ' ' + L.formatCST(dl.at), days: Math.ceil((dl.at - now) / 86400000),
           href: '#/tickets/' + encodeURIComponent(t.id) });
       }
@@ -354,7 +357,6 @@
       '<span class="fc-tag">TODAY</span>' +
       '<div class="hero-en">きょうの<em>ICEx</em></div>' +
       '<div class="hero-ja">きみと過ごす、毎日。</div>' +
-      '<p class="hero-note">和 ICEx 一起度过的每一天——官方消息、行程与票务抽选，整理成中文陪你追。</p>' +
       '<div class="hero-members" aria-hidden="true">' +
       L.MEMBERS.map(function (m, i) {
         return cube(MEMBER_COLORS[m] || '#fff', 30, i % 2 ? 5 : -6);
@@ -607,14 +609,7 @@
   var NOTE_STATUSES = ['准备抽票', '已申请', '等待结果', '已中选', '已付款', '未中选'];
   function viewTickets() {
     var now = new Date();
-    var order = { lottery_open: 0, presale_open: 0, apply_open: 0, onsale: 0, payment: 1,
-      waiting_result: 2, upcoming: 3, tbd: 4, ended: 5 };
-    var list = DATA.tickets.slice().sort(function (a, b) {
-      var sa = order[L.ticketStatus(a, now).key], sb = order[L.ticketStatus(b, now).key];
-      if (sa !== sb) return sa - sb;
-      var da = L.nextDeadline(a, now), db = L.nextDeadline(b, now);
-      return (da ? da.at : 8e15) - (db ? db.at : 8e15);
-    });
+    var list = L.sortTickets(DATA.tickets, now);
     app.innerHTML = pageHead('TICKET', '票务', '抽选、付款、取票节点一目了然；72 小时内的截止会精确倒计时。') +
       (list.length
         ? '<div class="rows">' + list.map(ticketRow).join('') + '</div>'
@@ -633,7 +628,7 @@
           '" data-action="note-status" data-id="' + esc(t.id) + '" data-status="' + esc(s) +
           '">' + esc(s) + '</button>';
       }).join('') + '</div>' +
-      '<textarea id="note-text" placeholder="自由备注：申请邮箱、枚数、同行人、付款方式…（只保存在本机浏览器）">' +
+      '<textarea id="note-text" placeholder="自由备注：申请邮箱、枚数、同行人、付款方式…">' +
       esc(note.note || '') + '</textarea>' +
       '<div class="btn-row"><button type="button" class="btn small solid" data-action="note-save" data-id="' +
       esc(t.id) + '">保存备注</button></div></div>';
@@ -691,7 +686,7 @@
       '<div class="page-head"><div class="page-head-row">' + cube(secColor('TICKET'), 34, -6) +
       '<div><div class="kicker">TICKET</div>' +
       '<h1>' + esc(titleOf(t)) + ' ' + statusPill(st) + '</h1></div></div>' +
-      (t.title_ja && t.title_zh ? '<div class="sub">' + esc(t.title_ja) + '</div>' : '') +
+      (t.title_ja && t.title_zh ? '<div class="sub">' + esc(jaTitleOf(t)) + '</div>' : '') +
       '</div>' +
       (dl ? '<p>下一个节点：<strong>' + esc(dl.label) + '</strong> ' +
         countdownHtml(dl.at, '') + '（' + esc(L.formatDual(dl.at)) + '）</p>' : '') +
@@ -787,7 +782,7 @@
         '</article>';
     }).join('');
     app.innerHTML = pageHead('TRIP', '我的远征计划',
-      '演出、抽票、机票、酒店、交通、预算放在一起。数据只保存在这台设备上。') +
+      '演出、抽票、机票、酒店、交通、预算放在一起。') +
       '<div class="btn-row" style="margin-bottom:14px">' +
       '<a class="btn solid" href="#/trip/new">＋ 新建远征计划</a></div>' +
       (trips.length ? '<div class="trip-list">' + cards + '</div>'
@@ -1109,12 +1104,12 @@
       '<button type="button" class="btn small solid" data-action="watch-add">添加</button></div></div>';
 
     var backup = '<div class="panel"><h3>收藏与备注备份</h3>' +
-      '<p>收藏、已读、票务备注、远征计划与设置都只保存在本机浏览器（localStorage）。换设备前请导出 JSON，再在新设备导入。</p>' +
+      '<p>数据保存在本机，换设备前记得导出。</p>' +
       '<div class="btn-row"><button type="button" class="btn small solid" data-action="export">导出 JSON</button>' +
       '<label class="btn small" for="import-file">导入 JSON</label>' +
       '<input type="file" id="import-file" accept="application/json,.json" hidden></div></div>';
 
-    app.innerHTML = pageHead('MY PAGE', '我的', '收藏、票务备注与提醒设置，都只保存在这台设备上。') +
+    app.innerHTML = pageHead('MY PAGE', '我的', '收藏、票务备注与提醒设置。') +
       favSection('收藏的票务', 'TiCKET', favTickets.map(ticketRow).join(''), '还没有收藏票务，去票务页点 ♡ 收藏。') +
       favSection('票务备注状态', 'My NOTE', notedTickets.map(function (t) {
         var n = store.notes[String(t.id)];
@@ -1294,7 +1289,7 @@
       store.notes[k2] = store.notes[k2] || {};
       store.notes[k2].note = document.getElementById('note-text').value;
       lsSet(LS.notes, store.notes);
-      toast('备注已保存到本机');
+      toast('备注已保存');
     } else if (action === 'watch-add') {
       var input = document.getElementById('watch-input');
       var v = input.value.trim();
@@ -1341,7 +1336,7 @@
       }
       saveTrips();
       tripDraft = null;
-      toast('远征计划已保存到本机');
+      toast('远征计划已保存');
       location.hash = '#/trip';
     } else if (action === 'trip-del') {
       var target = null;
