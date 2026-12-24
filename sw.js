@@ -1,4 +1,4 @@
-/* ICEx Days service worker: static shell cache-first, data/*.json network-first. */
+/* きょうのICEx service worker: static shell cache-first, data/*.json network-first. */
 var CACHE = 'icex-days-v1';
 var SHELL = [
   './',

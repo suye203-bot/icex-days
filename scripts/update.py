@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-ICEx Days 数据抓取脚本（仅 Python 标准库）。
+きょうのICEx 数据抓取脚本（仅 Python 标准库）。
 
 抓取来源：
   - ICEx 官网 NEWS（分页，最近 NEWS_DAYS 天；重要新闻抓详情并结构化票务）
@@ -1494,8 +1494,8 @@ def build_ics(schedule, tickets):
                 add(f"{t['id']}-event-{dstr}", f"[ICEx演出] {title}", d, None,
                     t.get("notes_ja", ""), t["url"], t.get("venue"), all_day=True)
 
-    header = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//ICEx Days//Schedule//ZH",
-              "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "X-WR-CALNAME:ICEx Days 日程与票务",
+    header = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//きょうのICEx//Schedule//ZH",
+              "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "X-WR-CALNAME:きょうのICEx 日程与票务",
               "X-WR-TIMEZONE:Asia/Tokyo"]
     return "\r\n".join(header + events + ["END:VCALENDAR"]) + "\r\n", len(events)
 
@@ -1562,7 +1562,7 @@ def norm_title(t):
     return re.sub(r"[\s　「」『』【】\[\]!！?？・:：/／\-－]", "", t or "").lower()
 
 def main():
-    parser = argparse.ArgumentParser(description="ICEx Days 数据抓取")
+    parser = argparse.ArgumentParser(description="きょうのICEx 数据抓取")
     parser.add_argument("--dry-run", action="store_true", help="只抓取解析并打印统计，不写文件")
     args = parser.parse_args()
     started = time.monotonic()

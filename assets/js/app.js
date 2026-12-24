@@ -1,4 +1,4 @@
-/* ICEx Days — front end app. Hash routing, relative data/*.json, localStorage only. */
+/* きょうのICEx — front end app. Hash routing, relative data/*.json, localStorage only. */
 (function () {
   'use strict';
   var L = window.ICExDaysLogic;
@@ -287,7 +287,7 @@
 
     var html = '<section class="hero">' +
       '<svg class="hero-flake" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="0.9" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M20.7 7L3.3 17"/><path d="M12 2l-2.4 2.6M12 2l2.4 2.6M12 22l-2.4-2.6M12 22l2.4-2.6M3.3 7l3.5.4M3.3 7l.7 3.4M20.7 17l-3.5-.4M20.7 17l-.7-3.4M20.7 7l-3.5.4M20.7 7l-.7 3.4M3.3 17l3.5-.4M3.3 17l.7-3.4"/></g></svg>' +
-      '<div class="hero-en">ICEx <em>Days</em></div>' +
+      '<div class="hero-en">きょうの<em>ICEx</em></div>' +
       '<div class="hero-ja">きみと過ごす、毎日。</div>' +
       '<p class="hero-note">和 ICEx 一起度过的每一天——官方消息、行程与票务抽选，整理成中文陪你追。</p>' +
       '<div class="hero-meta"><span>最后更新：' + esc(updated) + '</span>' +

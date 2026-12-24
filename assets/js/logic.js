@@ -1,4 +1,4 @@
-/* ICEx Days — pure logic: ticket status, countdown, timezone, ICS.
+/* きょうのICEx — pure logic: ticket status, countdown, timezone, ICS.
    Works in browser (window.ICExDaysLogic) and Node (module.exports). */
 (function (root, factory) {
   var api = factory();
@@ -285,7 +285,7 @@
   }
   function buildICS(ev) {
     ev = ev || {};
-    var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//ICEx Days//CN Fan Site//ZH',
+    var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//きょうのICEx//CN Fan Site//ZH',
       'BEGIN:VEVENT'];
     lines.push('UID:' + icsEscape(ev.id || ('icex-' + Date.now())) + '@icex-days');
     lines.push('DTSTAMP:' + icsUtc(new Date()));
