@@ -1,5 +1,5 @@
 /* きょうのICEx service worker: network-first, cache is offline fallback only. */
-var CACHE = 'icex-days-v6';
+var CACHE = 'icex-days-v7';
 var SHELL = [
   './',
   'index.html',

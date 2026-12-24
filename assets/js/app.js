@@ -100,6 +100,37 @@
     '千田波空斗': '#3aa655', '筒井俊旭': '#f28c28', '山本龍人': '#f27fb0',
     '竹野世梛': '#8a5fc0', '八神遼介': '#ffffff'
   };
+  /* 笑脸冰块: 纯内联 SVG 装饰 (无图片文件)。color 填充, size px, rot 度 */
+  function cube(color, size, rot) {
+    var s = size || 30, r = rot == null ? -6 : rot;
+    var stroke = color === '#ffffff' || color === '#fff' ? '#c7d8e2' : 'none';
+    return '<svg class="cube" width="' + s + '" height="' + s + '" viewBox="0 0 48 48" ' +
+      'style="transform:rotate(' + r + 'deg)" aria-hidden="true">' +
+      '<rect x="3" y="3" width="42" height="42" rx="10" fill="' + color + '"' +
+      (stroke !== 'none' ? ' stroke="' + stroke + '" stroke-width="1.6"' : '') + '/>' +
+      '<rect x="3" y="3" width="42" height="42" rx="10" fill="rgba(255,255,255,.14)"/>' +
+      '<path d="M8 15 L20 6.5 L26 6.5 L14 15 Z" fill="rgba(255,255,255,.55)"/>' +
+      '<circle cx="18" cy="25" r="2.6" fill="#14202e"/>' +
+      '<circle cx="30" cy="25" r="2.6" fill="#14202e"/>' +
+      '<path d="M18.5 31.5 Q24 36 29.5 31.5" fill="none" stroke="#14202e" ' +
+      'stroke-width="2.4" stroke-linecap="round"/></svg>';
+  }
+  /* 栏目冰块色 (学日语同款糖果色) */
+  var SEC_COLORS = {
+    'PICK UP': '#ff5da2', 'TODAY': '#ff5da2', 'NEWS': '#00a3e0',
+    'SCHEDULE': '#ff8a00', 'TICKET': '#8b5cf6', 'DEADLINE': '#ff2e88',
+    'TRIP': '#00b8a9', 'MY PAGE': '#58b368', 'STAGE': '#8b5cf6',
+    'RULE': '#00a3e0', 'ARCHIVE': '#7fb3cc', 'SETTING': '#58b368',
+    'SOURCE': '#00b8a9'
+  };
+  function en_norm_local(en) { var e = String(en).toUpperCase(); return e === 'MY TRIP' ? 'TRIP' : e; }
+  function secColor(en) { return SEC_COLORS[String(en).toUpperCase()] || '#00a3e0'; }
+  /* 栏目头公式: 冰块 + 像素英文 + 粗体中文 (+ 可选 more 链接 html) */
+  function secHead(en, zhHtml, moreHtml) {
+    return '<div class="section-head">' + cube(secColor(en), 30, -6) +
+      '<span class="en">' + esc(en) + '</span><h2>' + zhHtml + '</h2>' +
+      (moreHtml || '') + '</div>';
+  }
   function membersHtml(members) {
     if (!members || !members.length) return '';
     return '<div class="member-chips">' + members.map(function (m) {
@@ -129,18 +160,17 @@
       '" aria-label="' + (on ? '取消收藏' : '收藏') + '" title="' +
       (on ? '取消收藏' : '收藏') + '">' + (on ? '♥' : '♡') + '</button>';
   }
-  function squiggle() {
-    return '<svg class="squiggle" viewBox="0 0 118 7" aria-hidden="true">' +
-      '<path d="M1 4 Q 10 1, 19 4 T 37 4 T 55 4 T 73 4 T 91 4 T 109 4" fill="none" ' +
-      'stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>';
-  }
   function pageHead(kicker, title, sub) {
-    return '<div class="page-head"><div class="kicker">' + esc(kicker) + '</div>' +
-      '<h1>' + esc(title) + '</h1>' + (sub ? '<div class="sub">' + esc(sub) + '</div>' : '') +
-      squiggle() + '</div>';
+    var en = String(kicker).toUpperCase().replace('MY TRIP', 'TRIP');
+    return '<div class="page-head"><div class="page-head-row">' +
+      cube(secColor(en), 34, -6) +
+      '<div><div class="kicker">' + esc(en) + '</div>' +
+      '<h1>' + esc(title) + '</h1></div></div>' +
+      (sub ? '<div class="sub">' + esc(sub) + '</div>' : '') + '</div>';
   }
   function emptyBox(en, zh) {
-    return '<div class="empty"><span class="en">' + esc(en) + '</span>' + esc(zh) + '</div>';
+    return '<div class="empty">' + cube('#b9e0f4', 34, -6) +
+      '<span class="en">' + esc(String(en).toUpperCase()) + '</span>' + esc(zh) + '</div>';
   }
   function toast(msg) {
     var t = document.getElementById('toast');
@@ -321,24 +351,24 @@
     var unread = unreadCount();
 
     var html = '<section class="hero">' +
-      '<svg class="hero-flake" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="0.9" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M20.7 7L3.3 17"/><path d="M12 2l-2.4 2.6M12 2l2.4 2.6M12 22l-2.4-2.6M12 22l2.4-2.6M3.3 7l3.5.4M3.3 7l.7 3.4M20.7 17l-3.5-.4M20.7 17l-.7-3.4M20.7 7l-3.5.4M20.7 7l-.7 3.4M3.3 17l3.5-.4M3.3 17l.7-3.4"/></g></svg>' +
+      '<span class="fc-tag">TODAY</span>' +
       '<div class="hero-en">きょうの<em>ICEx</em></div>' +
       '<div class="hero-ja">きみと過ごす、毎日。</div>' +
       '<p class="hero-note">和 ICEx 一起度过的每一天——官方消息、行程与票务抽选，整理成中文陪你追。</p>' +
       '<div class="hero-members" aria-hidden="true">' +
-      L.MEMBERS.map(function (m) {
-        return '<i style="background:' + (MEMBER_COLORS[m] || '#fff') + '"></i>';
-      }).join('') + '<span>MEMBER</span></div>' +
-      '<div class="hero-meta"><span>最后更新：' + esc(updated) + '</span>' +
-      '<a href="#/status">来源状态</a>' +
-      '<a href="#/news">未读消息 ' + unread + ' 条</a></div>' +
+      L.MEMBERS.map(function (m, i) {
+        return cube(MEMBER_COLORS[m] || '#fff', 30, i % 2 ? 5 : -6);
+      }).join('') + '</div>' +
+      '<div class="hero-meta"><span class="hero-pill">最后更新：' + esc(updated) + '</span>' +
+      '<a class="hero-pill" href="#/status">来源状态</a>' +
+      '<a class="hero-pill" href="#/news">未读消息 <b>' + unread + '</b> 条</a></div>' +
       '</section>';
 
     if (cards.length) {
-      html += '<section class="section"><div class="section-head"><h2>重点活动</h2>' +
-        '<span class="en">PiCK UP</span><span class="rule"></span></div>' +
+      html += '<section class="section">' + secHead('PICK UP', '重点活动') +
         '<div class="carousel">' + cards.map(function (c) {
-          return '<article class="carousel-card"><div class="cc-kind">' + esc(c.kind) + '</div>' +
+          return '<article class="carousel-card"><div class="cc-top">' + cube('#ff5da2', 24, -6) +
+            '<span class="fc-tag cc-kind">' + esc(c.kind) + '</span></div>' +
             '<h3><a href="' + esc(c.href) + '" style="color:var(--ink)">' + esc(c.title) + '</a></h3>' +
             (c.ja ? '<div class="cc-ja">' + esc(c.ja) + '</div>' : '') +
             '<div class="cc-date">' + esc(c.date) + '</div>' +
@@ -347,32 +377,25 @@
         }).join('') + '</div></section>';
     }
 
-    html += '<div class="two-col"><section class="section"><div class="section-head">' +
-      '<h2>今日行程</h2><span class="en">ToDAY</span><span class="rule"></span>' +
-      '<a class="more" href="#/schedule">全部行程 →</a></div>' +
+    html += '<div class="two-col"><section class="section">' + secHead('TODAY', '今日行程', '<a class="more" href="#/schedule">全部行程 →</a>') +
       (todayEvents.length
         ? '<div class="rows">' + todayEvents.map(function (ev) { return scheduleRow(ev); }).join('') + '</div>'
         : emptyBox('a quiet day', '今天没有公开行程，轻松休息一下，听听歌吧。')) +
       '</section>';
 
-    html += '<section class="section"><div class="section-head"><h2>最新消息</h2>' +
-      '<span class="en">NeWS</span><span class="rule"></span>' +
-      '<a class="more" href="#/news">全部消息 →</a></div>' +
+    html += '<section class="section">' + secHead('NEWS', '最新消息', '<a class="more" href="#/news">全部消息 →</a>') +
       (latest.length
         ? '<div class="rows">' + latest.map(function (n) { return newsRow(n, false); }).join('') + '</div>'
         : emptyBox('no news yet', '暂无消息，数据更新后会出现在这里。')) +
       '</section></div>';
 
-    html += '<div class="two-col"><section class="section"><div class="section-head">' +
-      '<h2>正在受付</h2><span class="en">TiCKET</span><span class="rule"></span>' +
-      '<a class="more" href="#/tickets">票务 →</a></div>' +
+    html += '<div class="two-col"><section class="section">' + secHead('TICKET', '正在受付', '<a class="more" href="#/tickets">票务 →</a>') +
       (openTickets.length
         ? '<div class="rows">' + openTickets.map(ticketRow).join('') + '</div>'
         : emptyBox('nothing open', '目前没有正在受付的票务。')) +
       '</section>';
 
-    html += '<section class="section"><div class="section-head"><h2>即将截止</h2>' +
-      '<span class="en">DEADLiNE</span><span class="rule"></span></div>' +
+    html += '<section class="section">' + secHead('DEADLINE', '即将截止') +
       (closing.length
         ? '<div class="rows">' + closing.map(function (x) { return ticketRow(x.t); }).join('') + '</div>'
         : emptyBox('all clear', '未来 7 天内没有票务截止节点。')) +
@@ -403,7 +426,7 @@
     }).sort(function (a, b) { return String(b.date || '').localeCompare(String(a.date || '')); });
 
     var cats = ['全部'].concat(L.NEWS_CATEGORIES);
-    var html = pageHead('NeWS', '消息', '官方消息的中文整理，点开可看日文原文与多来源链接。未读 ' + unreadCount() + ' 条。') +
+    var html = pageHead('NEWS', '消息', '官方消息的中文整理，点开可看日文原文与多来源链接。未读 ' + unreadCount() + ' 条。') +
       '<div class="filters">' +
       '<input class="searchbox" type="search" id="news-q" placeholder="搜索标题 / 摘要 / 来源…" value="' + esc(newsState.q) + '">' +
       '<div class="chips">' + cats.map(function (c) {
@@ -534,8 +557,7 @@
         }).join('') + '</div>';
       }
       body = (upcoming.length ? tl(upcoming) : emptyBox('coming soon', '暂无即将到来的行程。')) +
-        (past.length ? '<div class="section"><div class="section-head"><h2>已结束</h2>' +
-          '<span class="en">ARCHiVE</span><span class="rule"></span></div>' + tl(past) + '</div>' : '');
+        (past.length ? '<div class="section">' + secHead('ARCHIVE', '已结束') + tl(past) + '</div>' : '');
     }
 
     var legend = Object.keys(L.SCHEDULE_CATS).map(function (k) {
@@ -574,9 +596,8 @@
     var key = schedState.selected;
     if (!key) return '';
     var evs = eventsOn(key, list);
-    return '<section class="section"><div class="section-head"><h2>' +
-      esc(L.formatDateZh(key)) + '（周' + L.weekdayZh(key) + '）</h2>' +
-      '<span class="en">SCHEDULE</span><span class="rule"></span></div>' +
+    return '<section class="section">' +
+      secHead('SCHEDULE', esc(L.formatDateZh(key)) + '（周' + L.weekdayZh(key) + '）') +
       (evs.length
         ? '<div class="rows">' + evs.map(function (ev) { return scheduleRow(ev); }).join('') + '</div>'
         : emptyBox('a quiet day', '这一天没有公开行程。')) + '</section>';
@@ -594,7 +615,7 @@
       var da = L.nextDeadline(a, now), db = L.nextDeadline(b, now);
       return (da ? da.at : 8e15) - (db ? db.at : 8e15);
     });
-    app.innerHTML = pageHead('TiCKET', '票务', '抽选、付款、取票节点一目了然；72 小时内的截止会精确倒计时。') +
+    app.innerHTML = pageHead('TICKET', '票务', '抽选、付款、取票节点一目了然；72 小时内的截止会精确倒计时。') +
       (list.length
         ? '<div class="rows">' + list.map(ticketRow).join('') + '</div>'
         : emptyBox('no tickets yet', '暂无票务信息，官方公布受付后会出现在这里。'));
@@ -620,7 +641,7 @@
   function viewTicketDetail(id) {
     var t = byId(DATA.tickets, id);
     if (!t) {
-      app.innerHTML = pageHead('TiCKET', '票务', '') +
+      app.innerHTML = pageHead('TICKET', '票务', '') +
         emptyBox('not found', '没有找到这条票务，可能已被更新移除。') +
         '<p><a href="#/tickets">← 返回票务列表</a></p>';
       return;
@@ -667,10 +688,11 @@
 
     app.innerHTML =
       '<p style="margin:4px 0"><a href="#/tickets">← 返回票务列表</a></p>' +
-      '<div class="page-head"><div class="kicker">TiCKET</div>' +
-      '<h1>' + esc(titleOf(t)) + ' ' + statusPill(st) + '</h1>' +
+      '<div class="page-head"><div class="page-head-row">' + cube(secColor('TICKET'), 34, -6) +
+      '<div><div class="kicker">TICKET</div>' +
+      '<h1>' + esc(titleOf(t)) + ' ' + statusPill(st) + '</h1></div></div>' +
       (t.title_ja && t.title_zh ? '<div class="sub">' + esc(t.title_ja) + '</div>' : '') +
-      squiggle() + '</div>' +
+      '</div>' +
       (dl ? '<p>下一个节点：<strong>' + esc(dl.label) + '</strong> ' +
         countdownHtml(dl.at, '') + '（' + esc(L.formatDual(dl.at)) + '）</p>' : '') +
       '<div class="btn-row">' +
@@ -696,13 +718,11 @@
       kvRow('售票平台', platforms) +
       kvRow('信息来源', t.source ? esc(t.source) : '') +
       '</dl>' +
-      '<section class="section"><div class="section-head"><h2>受付阶段</h2>' +
-      '<span class="en">STAGE</span><span class="rule"></span></div>' +
+      '<section class="section">' + secHead('STAGE', '受付阶段') +
       (stages ? '<div class="stage-timeline">' + stages + '</div>'
         : emptyBox('to be announced', '受付阶段暂未公布，官方公布后会自动更新。')) +
       '</section>' +
-      '<section class="section"><div class="section-head"><h2>申请要求</h2>' +
-      '<span class="en">RULE</span><span class="rule"></span></div>' +
+      '<section class="section">' + secHead('RULE', '申请要求') +
       '<dl class="kv">' +
       kvRow('会员资格', reqVal(req.membership)) +
       kvRow('日本手机号', reqVal(req.phone_jp)) +
@@ -713,8 +733,7 @@
       '</dl>' +
       (t.notes_ja ? '<div class="news-detail"><h4>官方备注（日文）</h4>' + esc(t.notes_ja) + '</div>' : '') +
       '</section>' +
-      '<section class="section"><div class="section-head"><h2>往年参考</h2>' +
-      '<span class="en">ARCHiVE</span><span class="rule"></span></div>' +
+      '<section class="section">' + secHead('ARCHIVE', '往年参考') +
       emptyBox('no reference yet',
         '暂无往年同活动参考数据。本站只展示官方公布信息，不编造往年价格与中选率；有可靠来源后会在这里补充。') +
       '</section>' + noteBox(t);
@@ -767,7 +786,7 @@
         '<span class="unit">' + esc(L.tripCountdownText(t.eventDate)) + '</span></div>' +
         '</article>';
     }).join('');
-    app.innerHTML = pageHead('My TRiP', '我的远征计划',
+    app.innerHTML = pageHead('TRIP', '我的远征计划',
       '演出、抽票、机票、酒店、交通、预算放在一起。数据只保存在这台设备上。') +
       '<div class="btn-row" style="margin-bottom:14px">' +
       '<a class="btn solid" href="#/trip/new">＋ 新建远征计划</a></div>' +
@@ -816,7 +835,7 @@
         var found = null;
         store.trips.forEach(function (x) { if (x.id === id) found = x; });
         if (!found) {
-          app.innerHTML = pageHead('My TRiP', '我的远征计划', '') +
+          app.innerHTML = pageHead('TRIP', '我的远征计划', '') +
             emptyBox('not found', '没有找到这个远征计划，可能已被删除。') +
             '<p><a href="#/trip">← 返回远征列表</a></p>';
           return;
@@ -872,7 +891,7 @@
 
     app.innerHTML =
       '<p style="margin:4px 0"><a href="#/trip">← 返回远征列表</a></p>' +
-      pageHead('My TRiP', isNew ? '新建远征计划' : '远征计划',
+      pageHead('TRIP', isNew ? '新建远征计划' : '远征计划',
         '距演出：' + L.tripCountdownText(t.eventDate) + '。填多少算多少，随时回来补。') +
       '<div id="trip-form">' +
       '<section class="panel trip-panel"><h3>演出</h3>' +
@@ -1051,8 +1070,7 @@
     });
 
     function favSection(title, en, rowsHtml, emptyZh) {
-      return '<section class="section"><div class="section-head"><h2>' + esc(title) + '</h2>' +
-        '<span class="en">' + esc(en) + '</span><span class="rule"></span></div>' +
+      return '<section class="section">' + secHead(en_norm_local(en), esc(title)) +
         (rowsHtml ? '<div class="rows">' + rowsHtml + '</div>' : emptyBox('empty', emptyZh)) +
         '</section>';
     }
@@ -1096,7 +1114,7 @@
       '<label class="btn small" for="import-file">导入 JSON</label>' +
       '<input type="file" id="import-file" accept="application/json,.json" hidden></div></div>';
 
-    app.innerHTML = pageHead('My PaGE', '我的', '收藏、票务备注与提醒设置，都只保存在这台设备上。') +
+    app.innerHTML = pageHead('MY PAGE', '我的', '收藏、票务备注与提醒设置，都只保存在这台设备上。') +
       favSection('收藏的票务', 'TiCKET', favTickets.map(ticketRow).join(''), '还没有收藏票务，去票务页点 ♡ 收藏。') +
       favSection('票务备注状态', 'My NOTE', notedTickets.map(function (t) {
         var n = store.notes[String(t.id)];
@@ -1108,20 +1126,15 @@
       }).join(''), '还没有票务备注，在票务详情页可以设置状态与备注。') +
       favSection('收藏的行程', 'SCHEDULE', favSched.map(function (ev) { return scheduleRow(ev); }).join(''), '还没有收藏行程。') +
       favSection('收藏的消息', 'NeWS', favNews.map(function (n) { return newsRow(n, false); }).join(''), '还没有收藏消息。') +
-      '<section class="section"><div class="section-head"><h2>我的远征计划</h2>' +
-      '<span class="en">My TRiP</span><span class="rule"></span>' +
-      '<a class="more" href="#/trip">打开 →</a></div>' +
+      '<section class="section">' + secHead('TRIP', '我的远征计划', '<a class="more" href="#/trip">打开 →</a>') +
       '<div class="panel"><p>' + (store.trips.length
         ? '已有 ' + store.trips.length + ' 个远征计划，抽票、机票、酒店、预算都在那里管理。'
         : '还没有远征计划，去日本看 ICEx 前把抽票、机票、酒店和预算记在一起。') +
       '</p><div class="btn-row"><a class="btn small solid" href="#/trip">我的远征计划</a>' +
       '<a class="btn small" href="#/trip/new">＋ 新建计划</a></div></div></section>' +
-      '<section class="section"><div class="section-head"><h2>设置</h2>' +
-      '<span class="en">SETTiNG</span><span class="rule"></span></div>' +
+      '<section class="section">' + secHead('SETTING', '设置') +
       remind + watch + backup + '</section>' +
-      '<section class="section"><div class="section-head"><h2>来源状态</h2>' +
-      '<span class="en">SOURCE</span><span class="rule"></span>' +
-      '<a class="more" href="#/status">详情 →</a></div>' + statusListHtml() + '</section>';
+      '<section class="section">' + secHead('SOURCE', '来源状态', '<a class="more" href="#/status">详情 →</a>') + statusListHtml() + '</section>';
 
     document.getElementById('set-unread').addEventListener('change', function (e) {
       store.settings.inAppUnread = e.target.checked;
