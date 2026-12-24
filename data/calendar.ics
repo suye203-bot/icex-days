@@ -1,0 +1,3084 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ICEx Days//Schedule//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ICEx Days 日程与票务
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:d845b054ec53b314ea978192@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20261224T160000Z
+DTEND:20261224T163000Z
+SUMMARY:[ICEx][电视/广播] テレビ東京「DAN! DAN! EBiDAN」
+DESCRIPTION:テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00
+ 分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/\nhttps:
+ //icex.jp/contents/1002305
+URL:https://icex.jp/contents/1002305
+END:VEVENT
+BEGIN:VEVENT
+UID:d5a547d697e301d65964cfa8@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20261224T163000Z
+DTEND:20261224T170000Z
+SUMMARY:[ICEx][电视/广播] 文化放送「ICExの愛すべきラジオ
+ 」
+DESCRIPTION:文化放送「ICExの愛すべきラジオ」\n毎週木曜
+ 日25時30分〜26時00分放送\nhttps://www.joqr.co.jp/qr/program/icex
+ /\n【公式SNS】\nX：ht\nhttps://icex.jp/contents/1137558
+URL:https://icex.jp/contents/1137558
+END:VEVENT
+BEGIN:VEVENT
+UID:4e54d29ace9177fa6c50dd9b@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:[ICEx][活动] 【阿久根温世】MARITHÉ + FRANÇOIS GIRBAUD
+ 「1日店長イベント」
+LOCATION:MARITHÉ+FRANÇOIS
+DESCRIPTION:MARITHÉ + FRANÇOIS GIRBAUD「1日店長イベント」\n202
+ 6年12月25日(金)\n会場：MARITHÉ + FRANÇOIS GIRBAUD 原宿旗艦
+ 店\nhttps://icex.jp/contents/1137554\n（时间待公布）\nhttps://ic
+ ex.jp/contents/1137945
+URL:https://icex.jp/contents/1137945
+END:VEVENT
+BEGIN:VEVENT
+UID:2f2d6db28e9d65eea702ea2a@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20261226T060000Z
+DTEND:20261226T073000Z
+SUMMARY:[ICEx][电视/广播] 【筒井俊旭】フジテレビ「クイ
+ ズ！行った人しかわからない」
+DESCRIPTION:フジテレビ「クイズ！行った人しかわからな
+ い」\n2026年12月26日(土)15時00分〜16時30分放送\nhttps://www
+ .fujitv.co.jp/b_hp/quiz_ittahit\nhttps://icex.jp/contents/1140953
+URL:https://icex.jp/contents/1140953
+END:VEVENT
+BEGIN:VEVENT
+UID:501d7f7afde6acda8e9a50b8@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20261230T083000Z
+DTEND:20261230T093000Z
+SUMMARY:[ICEx][电视/广播] TBS系「第68回 輝く！日本レコー
+ ド大賞」
+DESCRIPTION:TBS系「第68回輝く！日本レコード大賞」\n2026
+ 年12月30日(水)17時30分～放送\nhttps://www.tbs.co.jp/recordaward
+ /\nEBiDANが【特別賞】\nhttps://icex.jp/contents/1137566
+URL:https://icex.jp/contents/1137566
+END:VEVENT
+BEGIN:VEVENT
+UID:cb9fc6249e48634b90e7de7c@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20261231T102000Z
+DTEND:20261231T144500Z
+SUMMARY:[ICEx][电视/广播] NHK「第77回NHK紅白歌合戦」
+DESCRIPTION:NHK「第77回NHK紅白歌合戦」\n2026年12月31日(木)19
+ 時20分～23時45分放送\nhttps://www.nhk.or.jp/kouhaku/index.html\nE
+ BiD\nhttps://icex.jp/contents/1135602
+URL:https://icex.jp/contents/1135602
+END:VEVENT
+BEGIN:VEVENT
+UID:158732cc9aed1e3cc01fc675@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20261231T144500Z
+DTEND:20261231T154500Z
+SUMMARY:[ICEx][电视/广播] TBS系「CDTVライブ！ライブ！年越
+ しカウントダウンFes. 2026→2027」
+DESCRIPTION:TBS系「CDTVライブ！ライブ！年越しカウントダ
+ ウンFes.2026→2027」\n2026年12月31日(水)23時45分〜生放送\n
+ https://www.tbs.co.jp/c\nhttps://icex.jp/contents/1140954
+URL:https://icex.jp/contents/1140954
+END:VEVENT
+BEGIN:VEVENT
+UID:66919198799c86e0f4805c1d@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20261231T160000Z
+DTEND:20261231T163000Z
+SUMMARY:[ICEx][电视/广播] テレビ東京「DAN! DAN! EBiDAN」
+DESCRIPTION:テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00
+ 分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/\nhttps:
+ //icex.jp/contents/1002305
+URL:https://icex.jp/contents/1002305
+END:VEVENT
+BEGIN:VEVENT
+UID:e70e64ac6887e958b5a1a547@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20261231T163000Z
+DTEND:20261231T170000Z
+SUMMARY:[ICEx][电视/广播] 文化放送「ICExの愛すべきラジオ
+ 」
+DESCRIPTION:文化放送「ICExの愛すべきラジオ」\n毎週木曜
+ 日25時30分〜26時00分放送\nhttps://www.joqr.co.jp/qr/program/icex
+ /\n【公式SNS】\nX：ht\nhttps://icex.jp/contents/1137558
+URL:https://icex.jp/contents/1137558
+END:VEVENT
+BEGIN:VEVENT
+UID:e46804c11769fdda05f05134@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270105T060000Z
+DTEND:20270105T070000Z
+SUMMARY:[ICEx][演唱会] 【東京】「ICEx COOLer WORLD Vol.3」
+LOCATION:EXTHEATERROPPONGI
+DESCRIPTION:『ICEx COOLer WORLD Vol.3 』\n【東京】EX THEATER ROPPON
+ GI\n2027年5日(火)\n≪1部≫開場14:00／開演15:00 ※追加公
+ 演\n≪2部≫開場17:30／開演18:30\n公演に関するお問い合
+ わせ：Live Nation H.I.P. 03-3475-9999（月曜〜金曜日 11:00〜13
+ :00 / 15:00〜18:00（土・日・祝祭日休み））\n＜席種・料
+ 金・年齢制限＞\n全席指定席 7\,500円 (税込)\n※3歳以上
+ はチケットが必要です。\n※3歳未満のお子様は必ず大
+ 人1名につき1名まで膝上に限り無料。ただし、お席が
+ 必要な場合はチケットが必要です。\n＜チケット情報
+ ＞\n『ICEx COOLer BOX』会員限定先行〈抽選〉【会員＋会
+ 員】\n受付期間：2026年8月20日(木)20:00～8月26日(水)23:59\
+ n当落・入金期間：2026年9月3日(木)14:00～9月6日(日)23:59\
+ n『ICEx COOLer BOX』会員限定2次先行〈抽選〉【会員＋会
+ 員】\n受付期間：2026年9月3日(木)18:00～9月10日(木)23:59\n
+ 当落・入金期間：2026年9月17日(木)14:00～9月20日(日)23:59
+ \nICEx『＋KIRARI』会員限定先行〈抽選〉【会員＋会員】
+ \n受付期間：2026年9月17日(木)18:00～9月27日(日)23:59\n当
+ 落・入金期間：2026年10月2日(金)14:00～10月5日(月)23:59\n
+ ★追加公演\n『ICEx COOLer BOX』会員限定先行〈抽選〉【
+ 会員＋会員】\n受付期間：2026年10月14日(水)18:00～10月18
+ 日(日)23:59\n当落・入金期間：2026年10月24日(土)14:00～10
+ 月27日(火)23:59\nICEx『＋KIRARI』会員限定先行〈抽選〉【
+ 会員＋会員
+URL:https://icex.jp/contents/1122012
+END:VEVENT
+BEGIN:VEVENT
+UID:0b7d6ba31953cfc1fee90e63@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270106T060000Z
+DTEND:20270106T070000Z
+SUMMARY:[ICEx][演唱会] 【東京】「ICEx COOLer WORLD Vol.3」
+LOCATION:EXTHEATERROPPONGI
+DESCRIPTION:『ICEx COOLer WORLD Vol.3 』\n【東京】EX THEATER ROPPON
+ GI\n2027年1月6日(水)\n≪1部≫開場14:00／開演15:00\n≪2部
+ ≫開場17:30／開演18:30\n公演に関するお問い合わせ：Liv
+ e Nation H.I.P. 03-3475-9999（月曜〜金曜日 11:00〜13:00 / 15:00
+ 〜18:00（土・日・祝祭日休み））\n＜席種・料金・年
+ 齢制限＞\n全席指定席 7\,500円 (税込)\n※3歳以上はチケ
+ ットが必要です。\n※3歳未満のお子様は必ず大人1名
+ につき1名まで膝上に限り無料。ただし、お席が必要
+ な場合はチケットが必要です。\n＜チケット情報＞\n
+ 『ICEx COOLer BOX』会員限定先行〈抽選〉【会員＋会員】
+ \n受付期間：2026年8月20日(木)20:00～8月26日(水)23:59\n当
+ 落・入金期間：2026年9月3日(木)14:00～9月6日(日)23:59\n『
+ ICEx COOLer BOX』会員限定2次先行〈抽選〉【会員＋会員
+ 】\n受付期間：2026年9月3日(木)18:00～9月10日(木)23:59\n当
+ 落・入金期間：2026年9月17日(木)14:00～9月20日(日)23:59\nI
+ CEx『＋KIRARI』会員限定先行〈抽選〉【会員＋会員】\n
+ 受付期間：2026年9月17日(木)18:00～9月27日(日)23:59\n当落
+ ・入金期間：2026年10月2日(金)14:00～10月5日(月)23:59\n＜
+ 注意事項＞\n※チケットの譲渡や転売を含む不正行為
+ は、いかなる場合も禁止いたします。正規販売以外で
+ のチケットのご購入や、ご購入されたチケットの不正
+ な譲渡および転売等は固くお断りいたします。\n※出
+ 演メンバーは都合により変更・キャンセルとなる場合
+ がございます。変更に伴う払い戻し受付はございませ
+ んので、あらかじめご了承
+URL:https://icex.jp/contents/1122009
+END:VEVENT
+BEGIN:VEVENT
+UID:a65e0157ce8c2694e8004434@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270107T160000Z
+DTEND:20270107T163000Z
+SUMMARY:[ICEx][电视/广播] テレビ東京「DAN! DAN! EBiDAN」
+DESCRIPTION:テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00
+ 分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/\nhttps:
+ //icex.jp/contents/1002305
+URL:https://icex.jp/contents/1002305
+END:VEVENT
+BEGIN:VEVENT
+UID:59a2839c1cfad9a84930b386@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270107T163000Z
+DTEND:20270107T170000Z
+SUMMARY:[ICEx][电视/广播] 文化放送「ICExの愛すべきラジオ
+ 」
+DESCRIPTION:文化放送「ICExの愛すべきラジオ」\n毎週木曜
+ 日25時30分〜26時00分放送\nhttps://www.joqr.co.jp/qr/program/icex
+ /\n【公式SNS】\nX：ht\nhttps://icex.jp/contents/1137558
+URL:https://icex.jp/contents/1137558
+END:VEVENT
+BEGIN:VEVENT
+UID:ef29fd0d748e0699627d2c1d@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270109T050000Z
+DTEND:20270109T060000Z
+SUMMARY:[ICEx][活动] 【福岡】ICEx 8th单曲「ニコニコニコイ
+ チ」发行纪念活动「ニコイチコンテスト」
+LOCATION:ららぽーと福岡4Fスポーツパーク（屋外)
+DESCRIPTION:ICEx 8thシングル「ニコニコニコイチ」発売記
+ 念リリースイベント「ニコイチコンテスト」\n【福岡
+ 】ららぽーと福岡 4Fスポーツパーク（屋外)\n2027年1月9
+ 日(土) ミニライブ開演14:00\nhttps://icex.jp/contents/1129242\n
+ ※詳細は後日発表\nhttps://icex.jp/contents/1135392
+URL:https://icex.jp/contents/1135392
+END:VEVENT
+BEGIN:VEVENT
+UID:b7b3745985aaacd12a08b9f7@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270109T144000Z
+DTEND:20270109T154000Z
+SUMMARY:[ICEx][电视/广播] 【阿久根温世】東海テレビ・フ
+ ジテレビ系全国ネット土ドラ「いま「余⽣」って⾔い
+ ました？」
+DESCRIPTION:東海テレビ・フジテレビ系全国ネット土ドラ
+ 『いま「余⽣」って⾔いました？』\n2027年1⽉9⽇(土)
+ より毎週土曜23時40分～放送\n主人公玲奈の高校2年生
+ の息子・藤野修 役\n出演\nhttps://icex.jp/contents/1136189
+URL:https://icex.jp/contents/1136189
+END:VEVENT
+BEGIN:VEVENT
+UID:852574921ee296afb4e152da@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270110T050000Z
+DTEND:20270110T060000Z
+SUMMARY:[ICEx][活动] 【広島】ICEx 8th单曲「ニコニコニコイ
+ チ」发行纪念活动「ニコイチコンテスト」
+LOCATION:ひろしまスタジアムパーク芝生ひろば
+DESCRIPTION:ICEx 8thシングル「ニコニコニコイチ」発売記
+ 念リリースイベント「ニコイチコンテスト」\n【広島
+ 】ひろしまスタジアムパーク 芝生ひろば\n2027年1月10
+ 日(日) ミニライブ開演14:00\nhttps://icex.jp/contents/1129242\n
+ ※詳細は後日発表\nhttps://icex.jp/contents/1135393
+URL:https://icex.jp/contents/1135393
+END:VEVENT
+BEGIN:VEVENT
+UID:b64e83382a1dcfcf96e13560@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270111T050000Z
+DTEND:20270111T060000Z
+SUMMARY:[ICEx][活动] 【愛知】ICEx 8th单曲「ニコニコニコイ
+ チ」发行纪念活动「ニコイチコンテスト」
+LOCATION:イオンモール常滑平面駐車場
+DESCRIPTION:ICEx 8thシングル「ニコニコニコイチ」発売記
+ 念リリースイベント「ニコイチコンテスト」\n【愛知
+ 】イオンモール常滑 平面駐車場\n2027年1月11日(月祝) 
+ ミニライブ開演14:00\nhttps://icex.jp/contents/1129242\n※詳細
+ は後日発表\nhttps://icex.jp/contents/1135394
+URL:https://icex.jp/contents/1135394
+END:VEVENT
+BEGIN:VEVENT
+UID:cdb0ab734fbe03b47154ded6@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:[ICEx][视频] 【中村旺太郎】ショートドラマ「
+ アゲコミNOTE〜受験直前編〜」
+DESCRIPTION:SPRIX受験応援プロジェクトショートドラマ
+ 「アゲコミNOTE〜受験直前編〜」\n2026年12月23日(水)よ
+ り、SPRIX受験応援公式TikTok、Instagram、YouTubeにて順\n（
+ 时间待公布）\nhttps://icex.jp/contents/1140352
+URL:https://icex.jp/contents/1140352
+END:VEVENT
+BEGIN:VEVENT
+UID:63d1ac4ec1f26f16f7cf934f@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270114T160000Z
+DTEND:20270114T163000Z
+SUMMARY:[ICEx][电视/广播] テレビ東京「DAN! DAN! EBiDAN」
+DESCRIPTION:テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00
+ 分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/\nhttps:
+ //icex.jp/contents/1002305
+URL:https://icex.jp/contents/1002305
+END:VEVENT
+BEGIN:VEVENT
+UID:f9a30a6b1b63048cb17b1274@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270114T163000Z
+DTEND:20270114T170000Z
+SUMMARY:[ICEx][电视/广播] 文化放送「ICExの愛すべきラジオ
+ 」
+DESCRIPTION:文化放送「ICExの愛すべきラジオ」\n毎週木曜
+ 日25時30分〜26時00分放送\nhttps://www.joqr.co.jp/qr/program/icex
+ /\n【公式SNS】\nX：ht\nhttps://icex.jp/contents/1137558
+URL:https://icex.jp/contents/1137558
+END:VEVENT
+BEGIN:VEVENT
+UID:d6d31c3ce4c085470065f89c@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270116T050000Z
+DTEND:20270116T060000Z
+SUMMARY:[ICEx][活动] 【大阪】ICEx 8th单曲「ニコニコニコイ
+ チ」发行纪念活动「ニコイチコンテスト」
+LOCATION:セブンパーク天美平面駐車場
+DESCRIPTION:ICEx 8thシングル「ニコニコニコイチ」発売記
+ 念リリースイベント「ニコイチコンテスト」\n【大阪
+ 】セブンパーク天美 平面駐車場\n2027年1月16日(土) ミ
+ ニライブ開演14:00\nhttps://icex.jp/contents/1129242\n※詳細は
+ 後日発表\nhttps://icex.jp/contents/1135395
+URL:https://icex.jp/contents/1135395
+END:VEVENT
+BEGIN:VEVENT
+UID:7b5b209df02b9ed9b199617b@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270116T144000Z
+DTEND:20270116T154000Z
+SUMMARY:[ICEx][电视/广播] 【阿久根温世】東海テレビ・フ
+ ジテレビ系全国ネット土ドラ「いま「余⽣」って⾔い
+ ました？」
+DESCRIPTION:東海テレビ・フジテレビ系全国ネット土ドラ
+ 『いま「余⽣」って⾔いました？』\n2027年1⽉9⽇(土)
+ より毎週土曜23時40分～放送\n主人公玲奈の高校2年生
+ の息子・藤野修 役\n出演\nhttps://icex.jp/contents/1136189
+URL:https://icex.jp/contents/1136189
+END:VEVENT
+BEGIN:VEVENT
+UID:4224e36e6661468a1e77d149@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270117T050000Z
+DTEND:20270117T060000Z
+SUMMARY:[ICEx][活动] 【大阪】ICEx 8th单曲「ニコニコニコイ
+ チ」发行纪念活动「ニコイチコンテスト」
+LOCATION:ATCピロティ広場
+DESCRIPTION:ICEx 8thシングル「ニコニコニコイチ」発売記
+ 念リリースイベント「ニコイチコンテスト」\n【大阪
+ 】ATCピロティ広場\n2027年1月17日(日) ミニライブ開演14:
+ 00\nhttps://icex.jp/contents/1129242\n※詳細は後日発表\nhttps://
+ icex.jp/contents/1135397
+URL:https://icex.jp/contents/1135397
+END:VEVENT
+BEGIN:VEVENT
+UID:2f55c930bedfb0b412783380@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270120T093000Z
+DTEND:20270120T103000Z
+SUMMARY:[ICEx][活动] 【東京】ICEx 8th单曲「ニコニコニコイ
+ チ」发行纪念スペシャルフリーライブ
+LOCATION:青海臨時駐車場（Ｐ区画）
+DESCRIPTION:ICEx 8thシングル「ニコニコニコイチ」発売記
+ 念スペシャルフリーライブ\n【東京】青海臨時駐車場
+ （Ｐ区画）\n2027年1月20日(水)開場17:00/開演18:30\nhttps://i
+ cex.jp/contents/1138559\nhttps://icex.jp/contents/1138689
+URL:https://icex.jp/contents/1138689
+END:VEVENT
+BEGIN:VEVENT
+UID:c5fefd1618421e2f6d5b4d85@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270121T160000Z
+DTEND:20270121T163000Z
+SUMMARY:[ICEx][电视/广播] テレビ東京「DAN! DAN! EBiDAN」
+DESCRIPTION:テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00
+ 分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/\nhttps:
+ //icex.jp/contents/1002305
+URL:https://icex.jp/contents/1002305
+END:VEVENT
+BEGIN:VEVENT
+UID:ff7cea251e3cadb71f6b06dd@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270121T163000Z
+DTEND:20270121T170000Z
+SUMMARY:[ICEx][电视/广播] 文化放送「ICExの愛すべきラジオ
+ 」
+DESCRIPTION:文化放送「ICExの愛すべきラジオ」\n毎週木曜
+ 日25時30分〜26時00分放送\nhttps://www.joqr.co.jp/qr/program/icex
+ /\n【公式SNS】\nX：ht\nhttps://icex.jp/contents/1137558
+URL:https://icex.jp/contents/1137558
+END:VEVENT
+BEGIN:VEVENT
+UID:a8e8776489458e5273b37bb9@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270123T050000Z
+DTEND:20270123T060000Z
+SUMMARY:[ICEx][活动] 【千葉】ICEx 8th单曲「ニコニコニコイ
+ チ」发行纪念活动「ニコイチコンテスト」
+LOCATION:豊砂公園屋外特設ステージ（イオンモール幕張
+ 新都心・横）
+DESCRIPTION:ICEx 8thシングル「ニコニコニコイチ」発売記
+ 念リリースイベント「ニコイチコンテスト」\n【千葉
+ 】豊砂公園 屋外特設ステージ（イオンモール幕張新
+ 都心・横）\n2027年1月23日(土) ミニライブ開演14:00\nhttps
+ ://icex.jp/contents/1129242\n※詳細は後日発表\nhttps://icex.jp/c
+ ontents/1135398
+URL:https://icex.jp/contents/1135398
+END:VEVENT
+BEGIN:VEVENT
+UID:5cdac14b03b7e765b71fe671@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270122T160000Z
+DTEND:20270122T170000Z
+SUMMARY:[ICEx][电视/广播] 【八神遼介】ABCテレビ(関西ロー
+ カル) ドラマ「睨めば恋」
+DESCRIPTION:ABCテレビ(関西ローカル)・ドラマ「睨めば恋
+ 」\n2027年1⽉23⽇(土)より毎週土曜深夜1時00分～放送\n
+ ド直球チワワ系男子・志摩 役\n出演：\n八神遼介（ICEx
+ ）＆ 原田旺\nhttps://icex.jp/contents/1137941
+URL:https://icex.jp/contents/1137941
+END:VEVENT
+BEGIN:VEVENT
+UID:631932e9aaadd77d89b8412a@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270123T144000Z
+DTEND:20270123T154000Z
+SUMMARY:[ICEx][电视/广播] 【阿久根温世】東海テレビ・フ
+ ジテレビ系全国ネット土ドラ「いま「余⽣」って⾔い
+ ました？」
+DESCRIPTION:東海テレビ・フジテレビ系全国ネット土ドラ
+ 『いま「余⽣」って⾔いました？』\n2027年1⽉9⽇(土)
+ より毎週土曜23時40分～放送\n主人公玲奈の高校2年生
+ の息子・藤野修 役\n出演\nhttps://icex.jp/contents/1136189
+URL:https://icex.jp/contents/1136189
+END:VEVENT
+BEGIN:VEVENT
+UID:01047732890a260415d8940d@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270123T151000Z
+DTEND:20270123T161000Z
+SUMMARY:[ICEx][电视/广播] 【山本龍人】ABCテレビ(関西ロー
+ カル) ドラマL「ノイジールームメイト」
+DESCRIPTION:ABCテレビ(関西ローカル)・ドラマL「ノイジー
+ ルームメイト」\n2027年1⽉24⽇(⽇)より毎週日曜深夜0時
+ 10分～放送\n純粋で愛おしい家ナシ青年・黒江旺介 役\
+ n出演：\n山本龍\nhttps://icex.jp/contents/1135857
+URL:https://icex.jp/contents/1135857
+END:VEVENT
+BEGIN:VEVENT
+UID:c432ab63fb5766455f312287@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270124T050000Z
+DTEND:20270124T060000Z
+SUMMARY:[ICEx][活动] 【関東】ICEx 8th单曲「ニコニコニコイ
+ チ」发行纪念活动「ニコイチコンテスト」
+LOCATION:関東某所
+DESCRIPTION:ICEx 8thシングル「ニコニコニコイチ」発売記
+ 念リリースイベント「ニコイチコンテスト」\n【関東
+ 】関東某所\n2027年1月24日(日) ミニライブ開演14:00\nhttps
+ ://icex.jp/contents/1129242\n※詳細は後日発表\nhttps://icex.jp/c
+ ontents/1135399
+URL:https://icex.jp/contents/1135399
+END:VEVENT
+BEGIN:VEVENT
+UID:2652e0fd93fe7051f162ce7c@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270128T160000Z
+DTEND:20270128T163000Z
+SUMMARY:[ICEx][电视/广播] テレビ東京「DAN! DAN! EBiDAN」
+DESCRIPTION:テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00
+ 分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/\nhttps:
+ //icex.jp/contents/1002305
+URL:https://icex.jp/contents/1002305
+END:VEVENT
+BEGIN:VEVENT
+UID:e1c51d11f1f3962f30fb463f@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270128T163000Z
+DTEND:20270128T170000Z
+SUMMARY:[ICEx][电视/广播] 文化放送「ICExの愛すべきラジオ
+ 」
+DESCRIPTION:文化放送「ICExの愛すべきラジオ」\n毎週木曜
+ 日25時30分〜26時00分放送\nhttps://www.joqr.co.jp/qr/program/icex
+ /\n【公式SNS】\nX：ht\nhttps://icex.jp/contents/1137558
+URL:https://icex.jp/contents/1137558
+END:VEVENT
+BEGIN:VEVENT
+UID:02716d75a764bfb1cb771507@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270129T160000Z
+DTEND:20270129T170000Z
+SUMMARY:[ICEx][电视/广播] 【八神遼介】ABCテレビ(関西ロー
+ カル) ドラマ「睨めば恋」
+DESCRIPTION:ABCテレビ(関西ローカル)・ドラマ「睨めば恋
+ 」\n2027年1⽉23⽇(土)より毎週土曜深夜1時00分～放送\n
+ ド直球チワワ系男子・志摩 役\n出演：\n八神遼介（ICEx
+ ）＆ 原田旺\nhttps://icex.jp/contents/1137941
+URL:https://icex.jp/contents/1137941
+END:VEVENT
+BEGIN:VEVENT
+UID:7f9e8757c0f114aa200d49db@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270130T144000Z
+DTEND:20270130T154000Z
+SUMMARY:[ICEx][电视/广播] 【阿久根温世】東海テレビ・フ
+ ジテレビ系全国ネット土ドラ「いま「余⽣」って⾔い
+ ました？」
+DESCRIPTION:東海テレビ・フジテレビ系全国ネット土ドラ
+ 『いま「余⽣」って⾔いました？』\n2027年1⽉9⽇(土)
+ より毎週土曜23時40分～放送\n主人公玲奈の高校2年生
+ の息子・藤野修 役\n出演\nhttps://icex.jp/contents/1136189
+URL:https://icex.jp/contents/1136189
+END:VEVENT
+BEGIN:VEVENT
+UID:47b0a0dd5d177ef86e9ba0e2@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270130T151000Z
+DTEND:20270130T161000Z
+SUMMARY:[ICEx][电视/广播] 【山本龍人】ABCテレビ(関西ロー
+ カル) ドラマL「ノイジールームメイト」
+DESCRIPTION:ABCテレビ(関西ローカル)・ドラマL「ノイジー
+ ルームメイト」\n2027年1⽉24⽇(⽇)より毎週日曜深夜0時
+ 10分～放送\n純粋で愛おしい家ナシ青年・黒江旺介 役\
+ n出演：\n山本龍\nhttps://icex.jp/contents/1135857
+URL:https://icex.jp/contents/1135857
+END:VEVENT
+BEGIN:VEVENT
+UID:e4046614baf952386281bcfd@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270204T160000Z
+DTEND:20270204T163000Z
+SUMMARY:[ICEx][电视/广播] テレビ東京「DAN! DAN! EBiDAN」
+DESCRIPTION:テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00
+ 分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/\nhttps:
+ //icex.jp/contents/1002305
+URL:https://icex.jp/contents/1002305
+END:VEVENT
+BEGIN:VEVENT
+UID:d1ad7cd50c99255a6a920d2c@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270204T163000Z
+DTEND:20270204T170000Z
+SUMMARY:[ICEx][电视/广播] 文化放送「ICExの愛すべきラジオ
+ 」
+DESCRIPTION:文化放送「ICExの愛すべきラジオ」\n毎週木曜
+ 日25時30分〜26時00分放送\nhttps://www.joqr.co.jp/qr/program/icex
+ /\n【公式SNS】\nX：ht\nhttps://icex.jp/contents/1137558
+URL:https://icex.jp/contents/1137558
+END:VEVENT
+BEGIN:VEVENT
+UID:add109a5c35787c84ee5d200@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270205T160000Z
+DTEND:20270205T170000Z
+SUMMARY:[ICEx][电视/广播] 【八神遼介】ABCテレビ(関西ロー
+ カル) ドラマ「睨めば恋」
+DESCRIPTION:ABCテレビ(関西ローカル)・ドラマ「睨めば恋
+ 」\n2027年1⽉23⽇(土)より毎週土曜深夜1時00分～放送\n
+ ド直球チワワ系男子・志摩 役\n出演：\n八神遼介（ICEx
+ ）＆ 原田旺\nhttps://icex.jp/contents/1137941
+URL:https://icex.jp/contents/1137941
+END:VEVENT
+BEGIN:VEVENT
+UID:3c7006d04ea229b5e5c58399@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270206T144000Z
+DTEND:20270206T154000Z
+SUMMARY:[ICEx][电视/广播] 【阿久根温世】東海テレビ・フ
+ ジテレビ系全国ネット土ドラ「いま「余⽣」って⾔い
+ ました？」
+DESCRIPTION:東海テレビ・フジテレビ系全国ネット土ドラ
+ 『いま「余⽣」って⾔いました？』\n2027年1⽉9⽇(土)
+ より毎週土曜23時40分～放送\n主人公玲奈の高校2年生
+ の息子・藤野修 役\n出演\nhttps://icex.jp/contents/1136189
+URL:https://icex.jp/contents/1136189
+END:VEVENT
+BEGIN:VEVENT
+UID:5aa2bd56fd7153a43b751be7@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270206T151000Z
+DTEND:20270206T161000Z
+SUMMARY:[ICEx][电视/广播] 【山本龍人】ABCテレビ(関西ロー
+ カル) ドラマL「ノイジールームメイト」
+DESCRIPTION:ABCテレビ(関西ローカル)・ドラマL「ノイジー
+ ルームメイト」\n2027年1⽉24⽇(⽇)より毎週日曜深夜0時
+ 10分～放送\n純粋で愛おしい家ナシ青年・黒江旺介 役\
+ n出演：\n山本龍\nhttps://icex.jp/contents/1135857
+URL:https://icex.jp/contents/1135857
+END:VEVENT
+BEGIN:VEVENT
+UID:0b2a01735ca9b5163d7c49b8@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270211T090000Z
+DTEND:20270211T100000Z
+SUMMARY:[ICEx][演唱会] 【愛知】「ICEx Fifth Concert Tour 2027 ''N
+ ICOx LAND''」
+LOCATION:一宮市民会館
+DESCRIPTION:『ICEx Fifth Concert Tour 2027 ''NICOx LAND''』\n【愛知
+ 】一宮市民会館\n2027年2月11日(木祝) 開場17:00／開演18:0
+ 0\n公演に関するお問い合わせ：サンデーフォークプロ
+ モーション / 052-320-9100（12:00～18:00）\n＜席種・料金・
+ 年齢制限＞\n全席指定席 9\,800円 (税込)\n※3歳以上はチ
+ ケットが必要です。\n※3歳未満のお子様は必ず大人1
+ 名につき1名まで膝上に限り無料。ただし、お席が必
+ 要な場合はチケットが必要です。\n＜チケット情報＞\
+ n『ICEx COOLer BOX』会員先行〈抽選〉【会員＋非会員】\n
+ 受付期間：2026年9月23日(水祝)20:00〜10月4日(日)23:59\n当
+ 落・入金期間：2026年10月10日(土)14:00～10月13日(火)23:59\
+ n＜注意事項＞\n※チケットの譲渡や転売を含む不正行
+ 為は、いかなる場合も禁止いたします。正規販売以外
+ でのチケットのご購入や、ご購入されたチケットの不
+ 正な譲渡および転売等は固くお断りいたします。\n※
+ 出演メンバーは都合により変更・キャンセルとなる場
+ 合がございます。変更に伴う払い戻し受付はございま
+ せんので、あらかじめご了承ください。\n※公演日が
+ 近づいてまいりましたら、ご来場時のお願いや注意事
+ 項をご案内させていただく場合がございます。\nhttps:/
+ /icex.jp/contents/1121863
+URL:https://icex.jp/contents/1121863
+END:VEVENT
+BEGIN:VEVENT
+UID:22f31f187a0457034e73d191@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270211T160000Z
+DTEND:20270211T163000Z
+SUMMARY:[ICEx][电视/广播] テレビ東京「DAN! DAN! EBiDAN」
+DESCRIPTION:テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00
+ 分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/\nhttps:
+ //icex.jp/contents/1002305
+URL:https://icex.jp/contents/1002305
+END:VEVENT
+BEGIN:VEVENT
+UID:2d4d3fa82fed53a3ae75cbc3@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270211T163000Z
+DTEND:20270211T170000Z
+SUMMARY:[ICEx][电视/广播] 文化放送「ICExの愛すべきラジオ
+ 」
+DESCRIPTION:文化放送「ICExの愛すべきラジオ」\n毎週木曜
+ 日25時30分〜26時00分放送\nhttps://www.joqr.co.jp/qr/program/icex
+ /\n【公式SNS】\nX：ht\nhttps://icex.jp/contents/1137558
+URL:https://icex.jp/contents/1137558
+END:VEVENT
+BEGIN:VEVENT
+UID:e53c2e83f27a5c60cec4c26e@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270212T043000Z
+DTEND:20270212T053000Z
+SUMMARY:[ICEx][演唱会] 【愛知】「ICEx Fifth Concert Tour 2027 ''N
+ ICOx LAND''」
+LOCATION:一宮市民会館
+DESCRIPTION:『ICEx Fifth Concert Tour 2027 ''NICOx LAND''』\n【愛知
+ 】一宮市民会館\n2027年2月12日(金)\n≪1部≫開場12:30／
+ 開演13:30\n≪2部≫開場16:30／開演17:30\n公演に関するお
+ 問い合わせ：サンデーフォークプロモーション / 052-32
+ 0-9100（12:00～18:00）\n＜席種・料金・年齢制限＞\n全席
+ 指定席 9\,800円 (税込)\n※3歳以上はチケットが必要で
+ す。\n※3歳未満のお子様は必ず大人1名につき1名まで
+ 膝上に限り無料。ただし、お席が必要な場合はチケッ
+ トが必要です。\n＜チケット情報＞\n『ICEx COOLer BOX』
+ 会員先行〈抽選〉【会員＋非会員】\n受付期間：2026年
+ 9月23日(水祝)20:00〜10月4日(日)23:59\n当落・入金期間：20
+ 26年10月10日(土)14:00～10月13日(火)23:59\n＜注意事項＞\n
+ ※チケットの譲渡や転売を含む不正行為は、いかなる
+ 場合も禁止いたします。正規販売以外でのチケットの
+ ご購入や、ご購入されたチケットの不正な譲渡および
+ 転売等は固くお断りいたします。\n※出演メンバーは
+ 都合により変更・キャンセルとなる場合がございます
+ 。変更に伴う払い戻し受付はございませんので、あら
+ かじめご了承ください。\n※公演日が近づいてまいり
+ ましたら、ご来場時のお願いや注意事項をご案内させ
+ ていただく場合がございます。\nhttps://icex.jp/contents/112
+ 1864
+URL:https://icex.jp/contents/1121864
+END:VEVENT
+BEGIN:VEVENT
+UID:12e75488267b8d14d182a870@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270212T160000Z
+DTEND:20270212T170000Z
+SUMMARY:[ICEx][电视/广播] 【八神遼介】ABCテレビ(関西ロー
+ カル) ドラマ「睨めば恋」
+DESCRIPTION:ABCテレビ(関西ローカル)・ドラマ「睨めば恋
+ 」\n2027年1⽉23⽇(土)より毎週土曜深夜1時00分～放送\n
+ ド直球チワワ系男子・志摩 役\n出演：\n八神遼介（ICEx
+ ）＆ 原田旺\nhttps://icex.jp/contents/1137941
+URL:https://icex.jp/contents/1137941
+END:VEVENT
+BEGIN:VEVENT
+UID:27c6d59242bcc8024e862423@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270213T144000Z
+DTEND:20270213T154000Z
+SUMMARY:[ICEx][电视/广播] 【阿久根温世】東海テレビ・フ
+ ジテレビ系全国ネット土ドラ「いま「余⽣」って⾔い
+ ました？」
+DESCRIPTION:東海テレビ・フジテレビ系全国ネット土ドラ
+ 『いま「余⽣」って⾔いました？』\n2027年1⽉9⽇(土)
+ より毎週土曜23時40分～放送\n主人公玲奈の高校2年生
+ の息子・藤野修 役\n出演\nhttps://icex.jp/contents/1136189
+URL:https://icex.jp/contents/1136189
+END:VEVENT
+BEGIN:VEVENT
+UID:1126febcb478f7ebea35327f@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270213T151000Z
+DTEND:20270213T161000Z
+SUMMARY:[ICEx][电视/广播] 【山本龍人】ABCテレビ(関西ロー
+ カル) ドラマL「ノイジールームメイト」
+DESCRIPTION:ABCテレビ(関西ローカル)・ドラマL「ノイジー
+ ルームメイト」\n2027年1⽉24⽇(⽇)より毎週日曜深夜0時
+ 10分～放送\n純粋で愛おしい家ナシ青年・黒江旺介 役\
+ n出演：\n山本龍\nhttps://icex.jp/contents/1135857
+URL:https://icex.jp/contents/1135857
+END:VEVENT
+BEGIN:VEVENT
+UID:8e08b467856f8f0136f2b4bc@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270218T160000Z
+DTEND:20270218T163000Z
+SUMMARY:[ICEx][电视/广播] テレビ東京「DAN! DAN! EBiDAN」
+DESCRIPTION:テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00
+ 分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/\nhttps:
+ //icex.jp/contents/1002305
+URL:https://icex.jp/contents/1002305
+END:VEVENT
+BEGIN:VEVENT
+UID:565969f18aad05874e6c4477@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270218T163000Z
+DTEND:20270218T170000Z
+SUMMARY:[ICEx][电视/广播] 文化放送「ICExの愛すべきラジオ
+ 」
+DESCRIPTION:文化放送「ICExの愛すべきラジオ」\n毎週木曜
+ 日25時30分〜26時00分放送\nhttps://www.joqr.co.jp/qr/program/icex
+ /\n【公式SNS】\nX：ht\nhttps://icex.jp/contents/1137558
+URL:https://icex.jp/contents/1137558
+END:VEVENT
+BEGIN:VEVENT
+UID:8230687f707a59fe3d5137d2@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270219T160000Z
+DTEND:20270219T170000Z
+SUMMARY:[ICEx][电视/广播] 【八神遼介】ABCテレビ(関西ロー
+ カル) ドラマ「睨めば恋」
+DESCRIPTION:ABCテレビ(関西ローカル)・ドラマ「睨めば恋
+ 」\n2027年1⽉23⽇(土)より毎週土曜深夜1時00分～放送\n
+ ド直球チワワ系男子・志摩 役\n出演：\n八神遼介（ICEx
+ ）＆ 原田旺\nhttps://icex.jp/contents/1137941
+URL:https://icex.jp/contents/1137941
+END:VEVENT
+BEGIN:VEVENT
+UID:eafd8b5f41b76f55dd8e7005@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270220T144000Z
+DTEND:20270220T154000Z
+SUMMARY:[ICEx][电视/广播] 【阿久根温世】東海テレビ・フ
+ ジテレビ系全国ネット土ドラ「いま「余⽣」って⾔い
+ ました？」
+DESCRIPTION:東海テレビ・フジテレビ系全国ネット土ドラ
+ 『いま「余⽣」って⾔いました？』\n2027年1⽉9⽇(土)
+ より毎週土曜23時40分～放送\n主人公玲奈の高校2年生
+ の息子・藤野修 役\n出演\nhttps://icex.jp/contents/1136189
+URL:https://icex.jp/contents/1136189
+END:VEVENT
+BEGIN:VEVENT
+UID:9dbc6416258421476df78e01@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270220T151000Z
+DTEND:20270220T161000Z
+SUMMARY:[ICEx][电视/广播] 【山本龍人】ABCテレビ(関西ロー
+ カル) ドラマL「ノイジールームメイト」
+DESCRIPTION:ABCテレビ(関西ローカル)・ドラマL「ノイジー
+ ルームメイト」\n2027年1⽉24⽇(⽇)より毎週日曜深夜0時
+ 10分～放送\n純粋で愛おしい家ナシ青年・黒江旺介 役\
+ n出演：\n山本龍\nhttps://icex.jp/contents/1135857
+URL:https://icex.jp/contents/1135857
+END:VEVENT
+BEGIN:VEVENT
+UID:015b24a6d0d9700b79a4f32a@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270225T160000Z
+DTEND:20270225T163000Z
+SUMMARY:[ICEx][电视/广播] テレビ東京「DAN! DAN! EBiDAN」
+DESCRIPTION:テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00
+ 分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/\nhttps:
+ //icex.jp/contents/1002305
+URL:https://icex.jp/contents/1002305
+END:VEVENT
+BEGIN:VEVENT
+UID:e83254cd355e6e53ade916a7@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270225T163000Z
+DTEND:20270225T170000Z
+SUMMARY:[ICEx][电视/广播] 文化放送「ICExの愛すべきラジオ
+ 」
+DESCRIPTION:文化放送「ICExの愛すべきラジオ」\n毎週木曜
+ 日25時30分〜26時00分放送\nhttps://www.joqr.co.jp/qr/program/icex
+ /\n【公式SNS】\nX：ht\nhttps://icex.jp/contents/1137558
+URL:https://icex.jp/contents/1137558
+END:VEVENT
+BEGIN:VEVENT
+UID:87738fdef67d9c4316d52f99@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270226T090000Z
+DTEND:20270226T100000Z
+SUMMARY:[ICEx][活动] 【阿久根温世・山本龍人】舞台「聖
+ 剣伝説3 TRIALS of MANA THE STAGE 再演」
+LOCATION:IMMTHEATER
+DESCRIPTION:舞台「聖剣伝説3 TRIALS of MANA THE STAGE 再演」\n20
+ 27年2月26日(金) 開場17:15 / 開演18:00\n東京会場：IMM THEATE
+ R\nhttps://seiken3-tom-stage.com/\n【公演概要】\n・原作：聖
+ 剣伝説3 TRIALS of MANA（スクウェア・エニックス）\n・音
+ 楽： 菊田裕樹\n・脚本／演出：松多壱岱（ILCA）\n・出
+ 演\n小笠原 海（超特急）\n青柳塁斗 飯窪春菜 礒部花
+ 凜 阿久根温世（ICEx） 宮崎あみさ\n矢島舞美 鈴木 曉
+ （WATWING）\n桜庭大翔 野本ほたる 山本龍人（ICEx）\n石
+ 坂 勇\n高木トモユキ 原西孝幸（FUJIWARA）\n合田雅吏\n
+ 横田 遼 力丸佳大 宮永裕都 奥平祐介 高野美幸 増本祥
+ 子\n【東京公演日程】 ※全12回公演\n2027年\n2月26日(金)
+ 18:00開演\n2月27日(土)12:00開演／17:30開演\n2月28日(日)12:0
+ 0開演／17:30開演\n3月01日(月)12:30開演\n3月02日(火)18:00開
+ 演\n3月03日(水)12:30開演／18:00開演\n3月04日(木)12:30開演\
+ n3月06日(土)12:00開演\n3月07日(日)12:00開演\n※各回の開
+ 場は開演の45分前\n【大阪公演日程】 ※全4回公演\n2027
+ 年\n3月12日(金)18:00開演\n3月13日(土)12:00開演／17:30開演\
+ n3月14日(日)12:00開演\n※各回の開場は開演の45分前\n【
+ お問い合わせ】\n東京公演：公演事務局 https://supportfor
+ m.jp/event（平日10:00～17:00）\n※お問い合わせは24時間承
+ っておりますがご対応は営業時間内とさせていただき
+ ます。\nなお、内容によってはご回答までに少々お時
+ 間をいただく場合もございますので、あらかじめご了
+ 承いただけますようお
+URL:https://icex.jp/contents/1135438
+END:VEVENT
+BEGIN:VEVENT
+UID:99d54a9be1897908e3128a40@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270226T160000Z
+DTEND:20270226T170000Z
+SUMMARY:[ICEx][电视/广播] 【八神遼介】ABCテレビ(関西ロー
+ カル) ドラマ「睨めば恋」
+DESCRIPTION:ABCテレビ(関西ローカル)・ドラマ「睨めば恋
+ 」\n2027年1⽉23⽇(土)より毎週土曜深夜1時00分～放送\n
+ ド直球チワワ系男子・志摩 役\n出演：\n八神遼介（ICEx
+ ）＆ 原田旺\nhttps://icex.jp/contents/1137941
+URL:https://icex.jp/contents/1137941
+END:VEVENT
+BEGIN:VEVENT
+UID:1e5e03087547883fb28d7798@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270227T030000Z
+DTEND:20270227T040000Z
+SUMMARY:[ICEx][活动] 【阿久根温世・山本龍人】舞台「聖
+ 剣伝説3 TRIALS of MANA THE STAGE 再演」
+LOCATION:IMM THEATER
+DESCRIPTION:舞台「聖剣伝説3 TRIALS of MANA THE STAGE 再演」\n20
+ 27年2月27日(土)\n<昼の部>開場11:15 / 開演12:00\n<夜の部>
+ 開場16:45 / 開演17:30\n東京会場：IMM THEATER\nhttps://seiken3-t
+ om-stage.com/\n【公演概要】\n・原作：聖剣伝説3 TRIALS of M
+ ANA（スクウェア・エニックス）\n・音楽： 菊田裕樹\n
+ ・脚本／演出：松多壱岱（ILCA）\n・出演\n小笠原 海（
+ 超特急）\n青柳塁斗 飯窪春菜 礒部花凜 阿久根温世（I
+ CEx） 宮崎あみさ\n矢島舞美 鈴木 曉（WATWING）\n桜庭大
+ 翔 野本ほたる 山本龍人（ICEx）\n石坂 勇\n高木トモユ
+ キ 原西孝幸（FUJIWARA）\n合田雅吏\n横田 遼 力丸佳大 
+ 宮永裕都 奥平祐介 高野美幸 増本祥子\n【東京公演日
+ 程】 ※全12回公演\n2027年\n2月26日(金)18:00開演\n2月27日(
+ 土)12:00開演／17:30開演\n2月28日(日)12:00開演／17:30開演\n
+ 3月01日(月)12:30開演\n3月02日(火)18:00開演\n3月03日(水)12:3
+ 0開演／18:00開演\n3月04日(木)12:30開演\n3月06日(土)12:00開
+ 演\n3月07日(日)12:00開演\n※各回の開場は開演の45分前\n
+ 【大阪公演日程】 ※全4回公演\n2027年\n3月12日(金)18:00
+ 開演\n3月13日(土)12:00開演／17:30開演\n3月14日(日)12:00開
+ 演\n※各回の開場は開演の45分前\n【お問い合わせ】\n
+ 東京公演：公演事務局 https://supportform.jp/event（平日10:0
+ 0～17:00）\n※お問い合わせは24時間承っておりますが
+ ご対応は営業時間内とさせていただきます。\nなお、
+ 内容によってはご回答までに少々お時間をいただく
+URL:https://icex.jp/contents/1135441
+END:VEVENT
+BEGIN:VEVENT
+UID:f28ff45ca3e928f069869224@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270227T144000Z
+DTEND:20270227T154000Z
+SUMMARY:[ICEx][电视/广播] 【阿久根温世】東海テレビ・フ
+ ジテレビ系全国ネット土ドラ「いま「余⽣」って⾔い
+ ました？」
+DESCRIPTION:東海テレビ・フジテレビ系全国ネット土ドラ
+ 『いま「余⽣」って⾔いました？』\n2027年1⽉9⽇(土)
+ より毎週土曜23時40分～放送\n主人公玲奈の高校2年生
+ の息子・藤野修 役\n出演\nhttps://icex.jp/contents/1136189
+URL:https://icex.jp/contents/1136189
+END:VEVENT
+BEGIN:VEVENT
+UID:3c69c20b748707cb607b6005@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270227T151000Z
+DTEND:20270227T161000Z
+SUMMARY:[ICEx][电视/广播] 【山本龍人】ABCテレビ(関西ロー
+ カル) ドラマL「ノイジールームメイト」
+DESCRIPTION:ABCテレビ(関西ローカル)・ドラマL「ノイジー
+ ルームメイト」\n2027年1⽉24⽇(⽇)より毎週日曜深夜0時
+ 10分～放送\n純粋で愛おしい家ナシ青年・黒江旺介 役\
+ n出演：\n山本龍\nhttps://icex.jp/contents/1135857
+URL:https://icex.jp/contents/1135857
+END:VEVENT
+BEGIN:VEVENT
+UID:e84773f581d1173746d34170@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270228T030000Z
+DTEND:20270228T040000Z
+SUMMARY:[ICEx][活动] 【阿久根温世・山本龍人】舞台「聖
+ 剣伝説3 TRIALS of MANA THE STAGE 再演」
+LOCATION:IMM THEATER
+DESCRIPTION:舞台「聖剣伝説3 TRIALS of MANA THE STAGE 再演」\n20
+ 27年2月28日(日)\n<昼の部>開場11:15 / 開演12:00\n<夜の部>
+ 開場16:45 / 開演17:30\n東京会場：IMM THEATER\nhttps://seiken3-t
+ om-stage.com/\n【公演概要】\n・原作：聖剣伝説3 TRIALS of M
+ ANA（スクウェア・エニックス）\n・音楽： 菊田裕樹\n
+ ・脚本／演出：松多壱岱（ILCA）\n・出演\n小笠原 海（
+ 超特急）\n青柳塁斗 飯窪春菜 礒部花凜 阿久根温世（I
+ CEx） 宮崎あみさ\n矢島舞美 鈴木 曉（WATWING）\n桜庭大
+ 翔 野本ほたる 山本龍人（ICEx）\n石坂 勇\n高木トモユ
+ キ 原西孝幸（FUJIWARA）\n合田雅吏\n横田 遼 力丸佳大 
+ 宮永裕都 奥平祐介 高野美幸 増本祥子\n【東京公演日
+ 程】 ※全12回公演\n2027年\n2月26日(金)18:00開演\n2月27日(
+ 土)12:00開演／17:30開演\n2月28日(日)12:00開演／17:30開演\n
+ 3月01日(月)12:30開演\n3月02日(火)18:00開演\n3月03日(水)12:3
+ 0開演／18:00開演\n3月04日(木)12:30開演\n3月06日(土)12:00開
+ 演\n3月07日(日)12:00開演\n※各回の開場は開演の45分前\n
+ 【大阪公演日程】 ※全4回公演\n2027年\n3月12日(金)18:00
+ 開演\n3月13日(土)12:00開演／17:30開演\n3月14日(日)12:00開
+ 演\n※各回の開場は開演の45分前\n【お問い合わせ】\n
+ 東京公演：公演事務局 https://supportform.jp/event（平日10:0
+ 0～17:00）\n※お問い合わせは24時間承っておりますが
+ ご対応は営業時間内とさせていただきます。\nなお、
+ 内容によってはご回答までに少々お時間をいただく
+URL:https://icex.jp/contents/1135443
+END:VEVENT
+BEGIN:VEVENT
+UID:4f9a05c13b1993f7c831a44e@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270301T033000Z
+DTEND:20270301T043000Z
+SUMMARY:[ICEx][活动] 【阿久根温世・山本龍人】舞台「聖
+ 剣伝説3 TRIALS of MANA THE STAGE 再演」
+LOCATION:IMMTHEATER
+DESCRIPTION:舞台「聖剣伝説3 TRIALS of MANA THE STAGE 再演」\n20
+ 27年3月1日(月) 開場11:45 / 開演12:30\n東京会場：IMM THEATER
+ \nhttps://seiken3-tom-stage.com/\n【公演概要】\n・原作：聖剣
+ 伝説3 TRIALS of MANA（スクウェア・エニックス）\n・音楽
+ ： 菊田裕樹\n・脚本／演出：松多壱岱（ILCA）\n・出演
+ \n小笠原 海（超特急）\n青柳塁斗 飯窪春菜 礒部花凜 
+ 阿久根温世（ICEx） 宮崎あみさ\n矢島舞美 鈴木 曉（WAT
+ WING）\n桜庭大翔 野本ほたる 山本龍人（ICEx）\n石坂 勇
+ \n高木トモユキ 原西孝幸（FUJIWARA）\n合田雅吏\n横田 
+ 遼 力丸佳大 宮永裕都 奥平祐介 高野美幸 増本祥子\n
+ 【東京公演日程】 ※全12回公演\n2027年\n2月26日(金)18:00
+ 開演\n2月27日(土)12:00開演／17:30開演\n2月28日(日)12:00開
+ 演／17:30開演\n3月01日(月)12:30開演\n3月02日(火)18:00開演\
+ n3月03日(水)12:30開演／18:00開演\n3月04日(木)12:30開演\n3
+ 月06日(土)12:00開演\n3月07日(日)12:00開演\n※各回の開場
+ は開演の45分前\n【大阪公演日程】 ※全4回公演\n2027年
+ \n3月12日(金)18:00開演\n3月13日(土)12:00開演／17:30開演\n3
+ 月14日(日)12:00開演\n※各回の開場は開演の45分前\n【お
+ 問い合わせ】\n東京公演：公演事務局 https://supportform.j
+ p/event（平日10:00～17:00）\n※お問い合わせは24時間承っ
+ ておりますがご対応は営業時間内とさせていただきま
+ す。\nなお、内容によってはご回答までに少々お時間
+ をいただく場合もございますので、あらかじめご了承
+ いただけますようお願
+URL:https://icex.jp/contents/1135444
+END:VEVENT
+BEGIN:VEVENT
+UID:f71c59e49c1a996758a94ee4@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270302T090000Z
+DTEND:20270302T100000Z
+SUMMARY:[ICEx][活动] 【阿久根温世・山本龍人】舞台「聖
+ 剣伝説3 TRIALS of MANA THE STAGE 再演」
+LOCATION:IMMTHEATER
+DESCRIPTION:舞台「聖剣伝説3 TRIALS of MANA THE STAGE 再演」\n20
+ 27年3月2日(火) 開場17:15 / 開演18:00\n東京会場：IMM THEATER
+ \nhttps://seiken3-tom-stage.com/\n【公演概要】\n・原作：聖剣
+ 伝説3 TRIALS of MANA（スクウェア・エニックス）\n・音楽
+ ： 菊田裕樹\n・脚本／演出：松多壱岱（ILCA）\n・出演
+ \n小笠原 海（超特急）\n青柳塁斗 飯窪春菜 礒部花凜 
+ 阿久根温世（ICEx） 宮崎あみさ\n矢島舞美 鈴木 曉（WAT
+ WING）\n桜庭大翔 野本ほたる 山本龍人（ICEx）\n石坂 勇
+ \n高木トモユキ 原西孝幸（FUJIWARA）\n合田雅吏\n横田 
+ 遼 力丸佳大 宮永裕都 奥平祐介 高野美幸 増本祥子\n
+ 【東京公演日程】 ※全12回公演\n2027年\n2月26日(金)18:00
+ 開演\n2月27日(土)12:00開演／17:30開演\n2月28日(日)12:00開
+ 演／17:30開演\n3月01日(月)12:30開演\n3月02日(火)18:00開演\
+ n3月03日(水)12:30開演／18:00開演\n3月04日(木)12:30開演\n3
+ 月06日(土)12:00開演\n3月07日(日)12:00開演\n※各回の開場
+ は開演の45分前\n【大阪公演日程】 ※全4回公演\n2027年
+ \n3月12日(金)18:00開演\n3月13日(土)12:00開演／17:30開演\n3
+ 月14日(日)12:00開演\n※各回の開場は開演の45分前\n【お
+ 問い合わせ】\n東京公演：公演事務局 https://supportform.j
+ p/event（平日10:00～17:00）\n※お問い合わせは24時間承っ
+ ておりますがご対応は営業時間内とさせていただきま
+ す。\nなお、内容によってはご回答までに少々お時間
+ をいただく場合もございますので、あらかじめご了承
+ いただけますようお願
+URL:https://icex.jp/contents/1135447
+END:VEVENT
+BEGIN:VEVENT
+UID:fe369cbe4a2bdbacc63a3c76@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270303T033000Z
+DTEND:20270303T043000Z
+SUMMARY:[ICEx][活动] 【阿久根温世・山本龍人】舞台「聖
+ 剣伝説3 TRIALS of MANA THE STAGE 再演」
+LOCATION:IMM THEATER
+DESCRIPTION:舞台「聖剣伝説3 TRIALS of MANA THE STAGE 再演」\n20
+ 27年3月3日(水)\n<昼の部>開場11:45 / 開演12:30\n<夜の部>開
+ 場17:15 / 開演18:00\n東京会場：IMM THEATER\nhttps://seiken3-tom-
+ stage.com/\n【公演概要】\n・原作：聖剣伝説3 TRIALS of MANA
+ （スクウェア・エニックス）\n・音楽： 菊田裕樹\n・
+ 脚本／演出：松多壱岱（ILCA）\n・出演\n小笠原 海（超
+ 特急）\n青柳塁斗 飯窪春菜 礒部花凜 阿久根温世（ICEx
+ ） 宮崎あみさ\n矢島舞美 鈴木 曉（WATWING）\n桜庭大翔 
+ 野本ほたる 山本龍人（ICEx）\n石坂 勇\n高木トモユキ 
+ 原西孝幸（FUJIWARA）\n合田雅吏\n横田 遼 力丸佳大 宮永
+ 裕都 奥平祐介 高野美幸 増本祥子\n【東京公演日程】 
+ ※全12回公演\n2027年\n2月26日(金)18:00開演\n2月27日(土)12:
+ 00開演／17:30開演\n2月28日(日)12:00開演／17:30開演\n3月01
+ 日(月)12:30開演\n3月02日(火)18:00開演\n3月03日(水)12:30開
+ 演／18:00開演\n3月04日(木)12:30開演\n3月06日(土)12:00開演\
+ n3月07日(日)12:00開演\n※各回の開場は開演の45分前\n【
+ 大阪公演日程】 ※全4回公演\n2027年\n3月12日(金)18:00開
+ 演\n3月13日(土)12:00開演／17:30開演\n3月14日(日)12:00開演\
+ n※各回の開場は開演の45分前\n【お問い合わせ】\n東
+ 京公演：公演事務局 https://supportform.jp/event（平日10:00
+ ～17:00）\n※お問い合わせは24時間承っておりますがご
+ 対応は営業時間内とさせていただきます。\nなお、内
+ 容によってはご回答までに少々お時間をいただく場
+URL:https://icex.jp/contents/1135451
+END:VEVENT
+BEGIN:VEVENT
+UID:36e30631a110a93e9eb7c078@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270304T033000Z
+DTEND:20270304T043000Z
+SUMMARY:[ICEx][活动] 【阿久根温世・山本龍人】舞台「聖
+ 剣伝説3 TRIALS of MANA THE STAGE 再演」
+LOCATION:IMMTHEATER
+DESCRIPTION:舞台「聖剣伝説3 TRIALS of MANA THE STAGE 再演」\n20
+ 27年3月4日(木) 開場11:45 / 開演12:30\n東京会場：IMM THEATER
+ \nhttps://seiken3-tom-stage.com/\n【公演概要】\n・原作：聖剣
+ 伝説3 TRIALS of MANA（スクウェア・エニックス）\n・音楽
+ ： 菊田裕樹\n・脚本／演出：松多壱岱（ILCA）\n・出演
+ \n小笠原 海（超特急）\n青柳塁斗 飯窪春菜 礒部花凜 
+ 阿久根温世（ICEx） 宮崎あみさ\n矢島舞美 鈴木 曉（WAT
+ WING）\n桜庭大翔 野本ほたる 山本龍人（ICEx）\n石坂 勇
+ \n高木トモユキ 原西孝幸（FUJIWARA）\n合田雅吏\n横田 
+ 遼 力丸佳大 宮永裕都 奥平祐介 高野美幸 増本祥子\n
+ 【東京公演日程】 ※全12回公演\n2027年\n2月26日(金)18:00
+ 開演\n2月27日(土)12:00開演／17:30開演\n2月28日(日)12:00開
+ 演／17:30開演\n3月01日(月)12:30開演\n3月02日(火)18:00開演\
+ n3月03日(水)12:30開演／18:00開演\n3月04日(木)12:30開演\n3
+ 月06日(土)12:00開演\n3月07日(日)12:00開演\n※各回の開場
+ は開演の45分前\n【大阪公演日程】 ※全4回公演\n2027年
+ \n3月12日(金)18:00開演\n3月13日(土)12:00開演／17:30開演\n3
+ 月14日(日)12:00開演\n※各回の開場は開演の45分前\n【お
+ 問い合わせ】\n東京公演：公演事務局 https://supportform.j
+ p/event（平日10:00～17:00）\n※お問い合わせは24時間承っ
+ ておりますがご対応は営業時間内とさせていただきま
+ す。\nなお、内容によってはご回答までに少々お時間
+ をいただく場合もございますので、あらかじめご了承
+ いただけますようお願
+URL:https://icex.jp/contents/1135449
+END:VEVENT
+BEGIN:VEVENT
+UID:2c084c86eccbba2030d1e1ed@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270304T160000Z
+DTEND:20270304T163000Z
+SUMMARY:[ICEx][电视/广播] テレビ東京「DAN! DAN! EBiDAN」
+DESCRIPTION:テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00
+ 分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/\nhttps:
+ //icex.jp/contents/1002305
+URL:https://icex.jp/contents/1002305
+END:VEVENT
+BEGIN:VEVENT
+UID:9022378c708e7d0dadfdb293@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270304T163000Z
+DTEND:20270304T170000Z
+SUMMARY:[ICEx][电视/广播] 文化放送「ICExの愛すべきラジオ
+ 」
+DESCRIPTION:文化放送「ICExの愛すべきラジオ」\n毎週木曜
+ 日25時30分〜26時00分放送\nhttps://www.joqr.co.jp/qr/program/icex
+ /\n【公式SNS】\nX：ht\nhttps://icex.jp/contents/1137558
+URL:https://icex.jp/contents/1137558
+END:VEVENT
+BEGIN:VEVENT
+UID:3ade0151c9fc092c3a5beeef@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270306T030000Z
+DTEND:20270306T040000Z
+SUMMARY:[ICEx][活动] 【阿久根温世・山本龍人】舞台「聖
+ 剣伝説3 TRIALS of MANA THE STAGE 再演」
+LOCATION:IMMTHEATER
+DESCRIPTION:舞台「聖剣伝説3 TRIALS of MANA THE STAGE 再演」\n20
+ 27年3月6日(土) 開場11:15 / 開演12:00\n東京会場：IMM THEATER
+ \nhttps://seiken3-tom-stage.com/\n【公演概要】\n・原作：聖剣
+ 伝説3 TRIALS of MANA（スクウェア・エニックス）\n・音楽
+ ： 菊田裕樹\n・脚本／演出：松多壱岱（ILCA）\n・出演
+ \n小笠原 海（超特急）\n青柳塁斗 飯窪春菜 礒部花凜 
+ 阿久根温世（ICEx） 宮崎あみさ\n矢島舞美 鈴木 曉（WAT
+ WING）\n桜庭大翔 野本ほたる 山本龍人（ICEx）\n石坂 勇
+ \n高木トモユキ 原西孝幸（FUJIWARA）\n合田雅吏\n横田 
+ 遼 力丸佳大 宮永裕都 奥平祐介 高野美幸 増本祥子\n
+ 【東京公演日程】 ※全12回公演\n2027年\n2月26日(金)18:00
+ 開演\n2月27日(土)12:00開演／17:30開演\n2月28日(日)12:00開
+ 演／17:30開演\n3月01日(月)12:30開演\n3月02日(火)18:00開演\
+ n3月03日(水)12:30開演／18:00開演\n3月04日(木)12:30開演\n3
+ 月06日(土)12:00開演\n3月07日(日)12:00開演\n※各回の開場
+ は開演の45分前\n【大阪公演日程】 ※全4回公演\n2027年
+ \n3月12日(金)18:00開演\n3月13日(土)12:00開演／17:30開演\n3
+ 月14日(日)12:00開演\n※各回の開場は開演の45分前\n【お
+ 問い合わせ】\n東京公演：公演事務局 https://supportform.j
+ p/event（平日10:00～17:00）\n※お問い合わせは24時間承っ
+ ておりますがご対応は営業時間内とさせていただきま
+ す。\nなお、内容によってはご回答までに少々お時間
+ をいただく場合もございますので、あらかじめご了承
+ いただけますようお願
+URL:https://icex.jp/contents/1135453
+END:VEVENT
+BEGIN:VEVENT
+UID:77a4629749edecd728ef25f3@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270307T030000Z
+DTEND:20270307T040000Z
+SUMMARY:[ICEx][活动] 【阿久根温世・山本龍人】舞台「聖
+ 剣伝説3 TRIALS of MANA THE STAGE 再演」
+LOCATION:IMMTHEATER
+DESCRIPTION:舞台「聖剣伝説3 TRIALS of MANA THE STAGE 再演」\n20
+ 27年3月7日(日) 開場11:15 / 開演12:00\n東京会場：IMM THEATER
+ \nhttps://seiken3-tom-stage.com/\n【公演概要】\n・原作：聖剣
+ 伝説3 TRIALS of MANA（スクウェア・エニックス）\n・音楽
+ ： 菊田裕樹\n・脚本／演出：松多壱岱（ILCA）\n・出演
+ \n小笠原 海（超特急）\n青柳塁斗 飯窪春菜 礒部花凜 
+ 阿久根温世（ICEx） 宮崎あみさ\n矢島舞美 鈴木 曉（WAT
+ WING）\n桜庭大翔 野本ほたる 山本龍人（ICEx）\n石坂 勇
+ \n高木トモユキ 原西孝幸（FUJIWARA）\n合田雅吏\n横田 
+ 遼 力丸佳大 宮永裕都 奥平祐介 高野美幸 増本祥子\n
+ 【東京公演日程】 ※全12回公演\n2027年\n2月26日(金)18:00
+ 開演\n2月27日(土)12:00開演／17:30開演\n2月28日(日)12:00開
+ 演／17:30開演\n3月01日(月)12:30開演\n3月02日(火)18:00開演\
+ n3月03日(水)12:30開演／18:00開演\n3月04日(木)12:30開演\n3
+ 月06日(土)12:00開演\n3月07日(日)12:00開演\n※各回の開場
+ は開演の45分前\n【大阪公演日程】 ※全4回公演\n2027年
+ \n3月12日(金)18:00開演\n3月13日(土)12:00開演／17:30開演\n3
+ 月14日(日)12:00開演\n※各回の開場は開演の45分前\n【お
+ 問い合わせ】\n東京公演：公演事務局 https://supportform.j
+ p/event（平日10:00～17:00）\n※お問い合わせは24時間承っ
+ ておりますがご対応は営業時間内とさせていただきま
+ す。\nなお、内容によってはご回答までに少々お時間
+ をいただく場合もございますので、あらかじめご了承
+ いただけますようお願
+URL:https://icex.jp/contents/1135455
+END:VEVENT
+BEGIN:VEVENT
+UID:49620c560836f6f71d6cdb15@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270311T160000Z
+DTEND:20270311T163000Z
+SUMMARY:[ICEx][电视/广播] テレビ東京「DAN! DAN! EBiDAN」
+DESCRIPTION:テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00
+ 分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/\nhttps:
+ //icex.jp/contents/1002305
+URL:https://icex.jp/contents/1002305
+END:VEVENT
+BEGIN:VEVENT
+UID:892afed4131727c99b7c8390@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270311T163000Z
+DTEND:20270311T170000Z
+SUMMARY:[ICEx][电视/广播] 文化放送「ICExの愛すべきラジオ
+ 」
+DESCRIPTION:文化放送「ICExの愛すべきラジオ」\n毎週木曜
+ 日25時30分〜26時00分放送\nhttps://www.joqr.co.jp/qr/program/icex
+ /\n【公式SNS】\nX：ht\nhttps://icex.jp/contents/1137558
+URL:https://icex.jp/contents/1137558
+END:VEVENT
+BEGIN:VEVENT
+UID:8407bcea7246c894e10214bb@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:[ICEx][电视/广播] 【阿久根温世】映画「ダーウィ
+ ンズゲーム」
+DESCRIPTION:映画「ダーウィンズゲーム」\n2027年3月12日(金
+ )より全国順次公開！\n「エイス」の幹部メンバーで、
+ 空手で戦う格闘家 ケーイチ役\n◼️原作：FLIPFLOPs『ダ
+ ーウィンズゲ\n（时间待公布）\nhttps://icex.jp/contents/1135
+ 492
+URL:https://icex.jp/contents/1135492
+END:VEVENT
+BEGIN:VEVENT
+UID:9e51e5d940c16c00fe8254d8@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270312T090000Z
+DTEND:20270312T100000Z
+SUMMARY:[ICEx][活动] 【阿久根温世・山本龍人】舞台「聖
+ 剣伝説3 TRIALS of MANA THE STAGE 再演」
+LOCATION:サンケイホールブリーゼ
+DESCRIPTION:舞台「聖剣伝説3 TRIALS of MANA THE STAGE 再演」\n20
+ 27年3月12日(金) 開場17:15 / 開演18:00\n大阪会場：サンケ
+ イホールブリーゼ\nhttps://seiken3-tom-stage.com/\n【公演概
+ 要】\n・原作：聖剣伝説3 TRIALS of MANA（スクウェア・エ
+ ニックス）\n・音楽： 菊田裕樹\n・脚本／演出：松多
+ 壱岱（ILCA）\n・出演\n小笠原 海（超特急）\n青柳塁斗 
+ 飯窪春菜 礒部花凜 阿久根温世（ICEx） 宮崎あみさ\n矢
+ 島舞美 鈴木 曉（WATWING）\n桜庭大翔 野本ほたる 山本
+ 龍人（ICEx）\n石坂 勇\n高木トモユキ 原西孝幸（FUJIWARA
+ ）\n合田雅吏\n横田 遼 力丸佳大 宮永裕都 奥平祐介 高
+ 野美幸 増本祥子\n【東京公演日程】 ※全12回公演\n2027
+ 年\n2月26日(金)18:00開演\n2月27日(土)12:00開演／17:30開演\
+ n2月28日(日)12:00開演／17:30開演\n3月01日(月)12:30開演\n3
+ 月02日(火)18:00開演\n3月03日(水)12:30開演／18:00開演\n3月0
+ 4日(木)12:30開演\n3月06日(土)12:00開演\n3月07日(日)12:00開
+ 演\n※各回の開場は開演の45分前\n【大阪公演日程】 
+ ※全4回公演\n2027年\n3月12日(金)18:00開演\n3月13日(土)12:0
+ 0開演／17:30開演\n3月14日(日)12:00開演\n※各回の開場は
+ 開演の45分前\n【お問い合わせ】\n東京公演：公演事務
+ 局 https://supportform.jp/event（平日10:00～17:00）\n※お問い
+ 合わせは24時間承っておりますがご対応は営業時間内
+ とさせていただきます。\nなお、内容によってはご回
+ 答までに少々お時間をいただく場合もございますので
+ 、あらかじめご了承いただけますようお
+URL:https://icex.jp/contents/1135456
+END:VEVENT
+BEGIN:VEVENT
+UID:fde0c0c8fc80da0088b398a1@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270313T030000Z
+DTEND:20270313T040000Z
+SUMMARY:[ICEx][活动] 【阿久根温世・山本龍人】舞台「聖
+ 剣伝説3 TRIALS of MANA THE STAGE 再演」
+LOCATION:サンケイホールブリーゼ
+DESCRIPTION:舞台「聖剣伝説3 TRIALS of MANA THE STAGE 再演」\n20
+ 27年3月13日(土)\n<昼の部>開場11:15 / 開演12:00\n<夜の部>
+ 開場16:45 / 開演17:30\n大阪会場：サンケイホールブリー
+ ゼ\nhttps://seiken3-tom-stage.com/\n【公演概要】\n・原作：聖
+ 剣伝説3 TRIALS of MANA（スクウェア・エニックス）\n・音
+ 楽： 菊田裕樹\n・脚本／演出：松多壱岱（ILCA）\n・出
+ 演\n小笠原 海（超特急）\n青柳塁斗 飯窪春菜 礒部花
+ 凜 阿久根温世（ICEx） 宮崎あみさ\n矢島舞美 鈴木 曉
+ （WATWING）\n桜庭大翔 野本ほたる 山本龍人（ICEx）\n石
+ 坂 勇\n高木トモユキ 原西孝幸（FUJIWARA）\n合田雅吏\n
+ 横田 遼 力丸佳大 宮永裕都 奥平祐介 高野美幸 増本祥
+ 子\n【東京公演日程】 ※全12回公演\n2027年\n2月26日(金)
+ 18:00開演\n2月27日(土)12:00開演／17:30開演\n2月28日(日)12:0
+ 0開演／17:30開演\n3月01日(月)12:30開演\n3月02日(火)18:00開
+ 演\n3月03日(水)12:30開演／18:00開演\n3月04日(木)12:30開演\
+ n3月06日(土)12:00開演\n3月07日(日)12:00開演\n※各回の開
+ 場は開演の45分前\n【大阪公演日程】 ※全4回公演\n2027
+ 年\n3月12日(金)18:00開演\n3月13日(土)12:00開演／17:30開演\
+ n3月14日(日)12:00開演\n※各回の開場は開演の45分前\n【
+ お問い合わせ】\n東京公演：公演事務局 https://supportfor
+ m.jp/event（平日10:00～17:00）\n※お問い合わせは24時間承
+ っておりますがご対応は営業時間内とさせていただき
+ ます。\nなお、内容によってはご回答までに少々お時
+ 間をいただく
+URL:https://icex.jp/contents/1135465
+END:VEVENT
+BEGIN:VEVENT
+UID:b65f1cb0afdac47803d27a9b@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270314T030000Z
+DTEND:20270314T040000Z
+SUMMARY:[ICEx][活动] 【阿久根温世・山本龍人】舞台「聖
+ 剣伝説3 TRIALS of MANA THE STAGE 再演」
+LOCATION:サンケイホールブリーゼ
+DESCRIPTION:舞台「聖剣伝説3 TRIALS of MANA THE STAGE 再演」\n20
+ 27年3月14日(日) 開場11:15 / 開演12:00\n大阪会場：サンケ
+ イホールブリーゼ\nhttps://seiken3-tom-stage.com/\n【公演概
+ 要】\n・原作：聖剣伝説3 TRIALS of MANA（スクウェア・エ
+ ニックス）\n・音楽： 菊田裕樹\n・脚本／演出：松多
+ 壱岱（ILCA）\n・出演\n小笠原 海（超特急）\n青柳塁斗 
+ 飯窪春菜 礒部花凜 阿久根温世（ICEx） 宮崎あみさ\n矢
+ 島舞美 鈴木 曉（WATWING）\n桜庭大翔 野本ほたる 山本
+ 龍人（ICEx）\n石坂 勇\n高木トモユキ 原西孝幸（FUJIWARA
+ ）\n合田雅吏\n横田 遼 力丸佳大 宮永裕都 奥平祐介 高
+ 野美幸 増本祥子\n【東京公演日程】 ※全12回公演\n2027
+ 年\n2月26日(金)18:00開演\n2月27日(土)12:00開演／17:30開演\
+ n2月28日(日)12:00開演／17:30開演\n3月01日(月)12:30開演\n3
+ 月02日(火)18:00開演\n3月03日(水)12:30開演／18:00開演\n3月0
+ 4日(木)12:30開演\n3月06日(土)12:00開演\n3月07日(日)12:00開
+ 演\n※各回の開場は開演の45分前\n【大阪公演日程】 
+ ※全4回公演\n2027年\n3月12日(金)18:00開演\n3月13日(土)12:0
+ 0開演／17:30開演\n3月14日(日)12:00開演\n※各回の開場は
+ 開演の45分前\n【お問い合わせ】\n東京公演：公演事務
+ 局 https://supportform.jp/event（平日10:00～17:00）\n※お問い
+ 合わせは24時間承っておりますがご対応は営業時間内
+ とさせていただきます。\nなお、内容によってはご回
+ 答までに少々お時間をいただく場合もございますので
+ 、あらかじめご了承いただけますようお
+URL:https://icex.jp/contents/1135466
+END:VEVENT
+BEGIN:VEVENT
+UID:7ce120dbdb6dca0f675028b6@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270318T160000Z
+DTEND:20270318T163000Z
+SUMMARY:[ICEx][电视/广播] テレビ東京「DAN! DAN! EBiDAN」
+DESCRIPTION:テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00
+ 分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/\nhttps:
+ //icex.jp/contents/1002305
+URL:https://icex.jp/contents/1002305
+END:VEVENT
+BEGIN:VEVENT
+UID:9cede8ca688dd2ded6777fdd@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270318T163000Z
+DTEND:20270318T170000Z
+SUMMARY:[ICEx][电视/广播] 文化放送「ICExの愛すべきラジオ
+ 」
+DESCRIPTION:文化放送「ICExの愛すべきラジオ」\n毎週木曜
+ 日25時30分〜26時00分放送\nhttps://www.joqr.co.jp/qr/program/icex
+ /\n【公式SNS】\nX：ht\nhttps://icex.jp/contents/1137558
+URL:https://icex.jp/contents/1137558
+END:VEVENT
+BEGIN:VEVENT
+UID:805f77c04991780fbd869f0f@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270325T160000Z
+DTEND:20270325T163000Z
+SUMMARY:[ICEx][电视/广播] テレビ東京「DAN! DAN! EBiDAN」
+DESCRIPTION:テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00
+ 分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/\nhttps:
+ //icex.jp/contents/1002305
+URL:https://icex.jp/contents/1002305
+END:VEVENT
+BEGIN:VEVENT
+UID:293a545b6080664a76670bb5@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270325T163000Z
+DTEND:20270325T170000Z
+SUMMARY:[ICEx][电视/广播] 文化放送「ICExの愛すべきラジオ
+ 」
+DESCRIPTION:文化放送「ICExの愛すべきラジオ」\n毎週木曜
+ 日25時30分〜26時00分放送\nhttps://www.joqr.co.jp/qr/program/icex
+ /\n【公式SNS】\nX：ht\nhttps://icex.jp/contents/1137558
+URL:https://icex.jp/contents/1137558
+END:VEVENT
+BEGIN:VEVENT
+UID:8570380ad283911f312017ae@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270326T090000Z
+DTEND:20270326T100000Z
+SUMMARY:[ICEx][演唱会] 【宮城】「ICEx Fifth Concert Tour 2027 ''N
+ ICOx LAND''」
+LOCATION:仙台サンプラザ
+DESCRIPTION:『ICEx Fifth Concert Tour 2027 ''NICOx LAND''』\n【宮城
+ 】仙台サンプラザ\n2027年3月26日(金) 開場17:00／開演18:0
+ 0\n公演に関するお問い合わせ：キョードー東北 / 022-21
+ 7-7788（平日13:00～16:00/土曜10:00～12:00）\n＜席種・料金
+ ・年齢制限＞\n全席指定席 9\,800円 (税込)\n※3歳以上は
+ チケットが必要です。\n※3歳未満のお子様は必ず大人
+ 1名につき1名まで膝上に限り無料。ただし、お席が必
+ 要な場合はチケットが必要です。\n＜チケット情報＞\
+ n『ICEx COOLer BOX』会員先行〈抽選〉【会員＋非会員】\n
+ 受付期間：2026年9月23日(水祝)20:00〜10月4日(日)23:59\n当
+ 落・入金期間：2026年10月10日(土)14:00～10月13日(火)23:59\
+ n＜注意事項＞\n※チケットの譲渡や転売を含む不正行
+ 為は、いかなる場合も禁止いたします。正規販売以外
+ でのチケットのご購入や、ご購入されたチケットの不
+ 正な譲渡および転売等は固くお断りいたします。\n※
+ 出演メンバーは都合により変更・キャンセルとなる場
+ 合がございます。変更に伴う払い戻し受付はございま
+ せんので、あらかじめご了承ください。\n※公演日が
+ 近づいてまいりましたら、ご来場時のお願いや注意事
+ 項をご案内させていただく場合がございます。\nhttps:/
+ /icex.jp/contents/1121866
+URL:https://icex.jp/contents/1121866
+END:VEVENT
+BEGIN:VEVENT
+UID:55df9891c5fe7a821f2d9b1d@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270327T043000Z
+DTEND:20270327T053000Z
+SUMMARY:[ICEx][演唱会] 【宮城】「ICEx Fifth Concert Tour 2027 ''N
+ ICOx LAND''」
+LOCATION:仙台サンプラザ
+DESCRIPTION:『ICEx Fifth Concert Tour 2027 ''NICOx LAND''』\n【宮城
+ 】仙台サンプラザ\n2027年3月27日(土)\n≪1部≫開場12:30
+ ／開演13:30\n≪2部≫開場16:30／開演17:30\n公演に関する
+ お問い合わせ：キョードー東北 / 022-217-7788（平日13:00
+ ～16:00/土曜10:00～12:00）\n＜席種・料金・年齢制限＞\n
+ 全席指定席 9\,800円 (税込)\n※3歳以上はチケットが必
+ 要です。\n※3歳未満のお子様は必ず大人1名につき1名
+ まで膝上に限り無料。ただし、お席が必要な場合はチ
+ ケットが必要です。\n＜チケット情報＞\n『ICEx COOLer BO
+ X』会員先行〈抽選〉【会員＋非会員】\n受付期間：202
+ 6年9月23日(水祝)20:00〜10月4日(日)23:59\n当落・入金期間
+ ：2026年10月10日(土)14:00～10月13日(火)23:59\n＜注意事項
+ ＞\n※チケットの譲渡や転売を含む不正行為は、いか
+ なる場合も禁止いたします。正規販売以外でのチケッ
+ トのご購入や、ご購入されたチケットの不正な譲渡お
+ よび転売等は固くお断りいたします。\n※出演メンバ
+ ーは都合により変更・キャンセルとなる場合がござい
+ ます。変更に伴う払い戻し受付はございませんので、
+ あらかじめご了承ください。\n※公演日が近づいてま
+ いりましたら、ご来場時のお願いや注意事項をご案内
+ させていただく場合がございます。\nhttps://icex.jp/conten
+ ts/1121868
+URL:https://icex.jp/contents/1121868
+END:VEVENT
+BEGIN:VEVENT
+UID:a9429fa010f88d1bf579d590@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270331T053000Z
+DTEND:20270331T063000Z
+SUMMARY:[ICEx][演唱会] 【東京】「ICEx 4th Anniversary Concert 202
+ 7 "FUN FUN COOLer"」
+LOCATION:KanadeviaHall
+DESCRIPTION:『ICEx 4th Anniversary Concert 2027 "FUN FUN COOLer"』\n【
+ 東京】Kanadevia Hall\n2027年3月31日(水)\n≪1部≫開場13:30／
+ 開演14:30\n≪2部≫開場17:30／開演18:30\n公演に関するお
+ 問い合わせ：Live Nation H.I.P. 03-3475-9999（月曜〜金曜日 1
+ 1:00〜13:00 / 15:00〜18:00 ※土・日・祝祭日休み）\n＜席
+ 種・料金・年齢制限＞\n全席指定席 ￥8\,000 (税込・入
+ 場時別途ドリンク代)\n着席指定席 ￥8\,000 (税込・入場
+ 時別途ドリンク代)\n※3歳以上はチケットが必要です
+ 。\n※3歳未満のお子様は必ず大人1名につき1名まで膝
+ 上に限り無料。ただし、お席が必要な場合はチケット
+ が必要です。\n※着席指定席は、完全着席のお席です
+ 。公演中は必ずお座りいただき、立ってのご観覧は禁
+ 止させていただきます。\n＜チケット情報＞\n『ICEx COO
+ Ler BOX』会員限定先行〈抽選〉【会員＋会員】\n受付期
+ 間：2026年12月12日(土)17:00～12月21日(月)23:59\n当落・入
+ 金期間：2026年12月26日(土)14:00～12月29日(火)23:59\n＜注
+ 意事項＞\n※※チケットの譲渡や転売を含む不正行為
+ は、いかなる場合も禁止いたします。正規販売以外で
+ のチケットのご購入や、ご購入されたチケットの不正
+ な譲渡および転売等は固くお断りいたします。\n※出
+ 演メンバーは都合により変更・キャンセルとなる場合
+ がございます。変更に伴う払い戻し受付はございませ
+ んので、あらかじめご了承ください。\n※公演日が近
+ づいてまいりましたら、ご来場時のお願いや注意事項
+ をご案内させていただく場合がございます。\nhttps://ic
+ ex.jp/contents/1137903
+URL:https://icex.jp/contents/1137903
+END:VEVENT
+BEGIN:VEVENT
+UID:5ed2e3ad44142a485c8d42ad@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270401T160000Z
+DTEND:20270401T163000Z
+SUMMARY:[ICEx][电视/广播] テレビ東京「DAN! DAN! EBiDAN」
+DESCRIPTION:テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00
+ 分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/\nhttps:
+ //icex.jp/contents/1002305
+URL:https://icex.jp/contents/1002305
+END:VEVENT
+BEGIN:VEVENT
+UID:10322a65dfb1b8e44d63ac24@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270401T163000Z
+DTEND:20270401T170000Z
+SUMMARY:[ICEx][电视/广播] 文化放送「ICExの愛すべきラジオ
+ 」
+DESCRIPTION:文化放送「ICExの愛すべきラジオ」\n毎週木曜
+ 日25時30分〜26時00分放送\nhttps://www.joqr.co.jp/qr/program/icex
+ /\n【公式SNS】\nX：ht\nhttps://icex.jp/contents/1137558
+URL:https://icex.jp/contents/1137558
+END:VEVENT
+BEGIN:VEVENT
+UID:a2943bc106bc9a5f67c20c6d@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270408T160000Z
+DTEND:20270408T163000Z
+SUMMARY:[ICEx][电视/广播] テレビ東京「DAN! DAN! EBiDAN」
+DESCRIPTION:テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00
+ 分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/\nhttps:
+ //icex.jp/contents/1002305
+URL:https://icex.jp/contents/1002305
+END:VEVENT
+BEGIN:VEVENT
+UID:a8a156193c7bfc427a7b510e@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270408T163000Z
+DTEND:20270408T170000Z
+SUMMARY:[ICEx][电视/广播] 文化放送「ICExの愛すべきラジオ
+ 」
+DESCRIPTION:文化放送「ICExの愛すべきラジオ」\n毎週木曜
+ 日25時30分〜26時00分放送\nhttps://www.joqr.co.jp/qr/program/icex
+ /\n【公式SNS】\nX：ht\nhttps://icex.jp/contents/1137558
+URL:https://icex.jp/contents/1137558
+END:VEVENT
+BEGIN:VEVENT
+UID:52d25210279a3f5aae488cf4@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270415T160000Z
+DTEND:20270415T163000Z
+SUMMARY:[ICEx][电视/广播] テレビ東京「DAN! DAN! EBiDAN」
+DESCRIPTION:テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00
+ 分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/\nhttps:
+ //icex.jp/contents/1002305
+URL:https://icex.jp/contents/1002305
+END:VEVENT
+BEGIN:VEVENT
+UID:113098232edc1728f9874ea2@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270415T163000Z
+DTEND:20270415T170000Z
+SUMMARY:[ICEx][电视/广播] 文化放送「ICExの愛すべきラジオ
+ 」
+DESCRIPTION:文化放送「ICExの愛すべきラジオ」\n毎週木曜
+ 日25時30分〜26時00分放送\nhttps://www.joqr.co.jp/qr/program/icex
+ /\n【公式SNS】\nX：ht\nhttps://icex.jp/contents/1137558
+URL:https://icex.jp/contents/1137558
+END:VEVENT
+BEGIN:VEVENT
+UID:b8690c003530e50e3959c1d8@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270418T090000Z
+DTEND:20270418T100000Z
+SUMMARY:[ICEx][演唱会] 【兵庫】「ICEx Fifth Concert Tour 2027 ''N
+ ICOx LAND''」
+LOCATION:神戸国際会館
+DESCRIPTION:『ICEx Fifth Concert Tour 2027 ''NICOx LAND''』\n【兵庫
+ 】神戸国際会館\n2027年4月18日(日) 開場17:00／開演18:00\n
+ 公演に関するお問い合わせ：キョードーインフォメー
+ ション / 0570-200-888 (12:00-17:00 ※土・⽇・祝⽇を除く)\n
+ ＜席種・料金・年齢制限＞\n全席指定席 9\,800円 (税込)
+ \n※3歳以上はチケットが必要です。\n※3歳未満のお子
+ 様は必ず大人1名につき1名まで膝上に限り無料。ただ
+ し、お席が必要な場合はチケットが必要です。\n＜チ
+ ケット情報＞\n『ICEx COOLer BOX』会員先行〈抽選〉【会
+ 員＋非会員】\n受付期間：2026年9月23日(水祝)20:00〜10月
+ 4日(日)23:59\n当落・入金期間：2026年10月10日(土)14:00～10
+ 月13日(火)23:59\n＜注意事項＞\n※チケットの譲渡や転
+ 売を含む不正行為は、いかなる場合も禁止いたします
+ 。正規販売以外でのチケットのご購入や、ご購入され
+ たチケットの不正な譲渡および転売等は固くお断りい
+ たします。\n※出演メンバーは都合により変更・キャ
+ ンセルとなる場合がございます。変更に伴う払い戻し
+ 受付はございませんので、あらかじめご了承ください
+ 。\n※公演日が近づいてまいりましたら、ご来場時の
+ お願いや注意事項をご案内させていただく場合がござ
+ います。\nhttps://icex.jp/contents/1121869
+URL:https://icex.jp/contents/1121869
+END:VEVENT
+BEGIN:VEVENT
+UID:ac211a58d7445c24924a1009@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270419T043000Z
+DTEND:20270419T053000Z
+SUMMARY:[ICEx][演唱会] 【兵庫】「ICEx Fifth Concert Tour 2027 ''N
+ ICOx LAND''」
+LOCATION:神戸国際会館
+DESCRIPTION:『ICEx Fifth Concert Tour 2027 ''NICOx LAND''』\n【兵庫
+ 】神戸国際会館\n2027年4月19日(月)\n≪1部≫開場12:30／
+ 開演13:30\n≪2部≫開場16:30／開演17:30\n公演に関するお
+ 問い合わせ：キョードーインフォメーション / 0570-200-
+ 888 (12:00-17:00 ※土・⽇・祝⽇を除く)\n＜席種・料金・
+ 年齢制限＞\n全席指定席 9\,800円 (税込)\n※3歳以上はチ
+ ケットが必要です。\n※3歳未満のお子様は必ず大人1
+ 名につき1名まで膝上に限り無料。ただし、お席が必
+ 要な場合はチケットが必要です。\n＜チケット情報＞\
+ n『ICEx COOLer BOX』会員先行〈抽選〉【会員＋非会員】\n
+ 受付期間：2026年9月23日(水祝)20:00〜10月4日(日)23:59\n当
+ 落・入金期間：2026年10月10日(土)14:00～10月13日(火)23:59\
+ n＜注意事項＞\n※チケットの譲渡や転売を含む不正行
+ 為は、いかなる場合も禁止いたします。正規販売以外
+ でのチケットのご購入や、ご購入されたチケットの不
+ 正な譲渡および転売等は固くお断りいたします。\n※
+ 出演メンバーは都合により変更・キャンセルとなる場
+ 合がございます。変更に伴う払い戻し受付はございま
+ せんので、あらかじめご了承ください。\n※公演日が
+ 近づいてまいりましたら、ご来場時のお願いや注意事
+ 項をご案内させていただく場合がございます。\nhttps:/
+ /icex.jp/contents/1121870
+URL:https://icex.jp/contents/1121870
+END:VEVENT
+BEGIN:VEVENT
+UID:732edbed763d887f6ec3aef0@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270422T160000Z
+DTEND:20270422T163000Z
+SUMMARY:[ICEx][电视/广播] テレビ東京「DAN! DAN! EBiDAN」
+DESCRIPTION:テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00
+ 分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/\nhttps:
+ //icex.jp/contents/1002305
+URL:https://icex.jp/contents/1002305
+END:VEVENT
+BEGIN:VEVENT
+UID:8164695663736696e4b659ff@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270422T163000Z
+DTEND:20270422T170000Z
+SUMMARY:[ICEx][电视/广播] 文化放送「ICExの愛すべきラジオ
+ 」
+DESCRIPTION:文化放送「ICExの愛すべきラジオ」\n毎週木曜
+ 日25時30分〜26時00分放送\nhttps://www.joqr.co.jp/qr/program/icex
+ /\n【公式SNS】\nX：ht\nhttps://icex.jp/contents/1137558
+URL:https://icex.jp/contents/1137558
+END:VEVENT
+BEGIN:VEVENT
+UID:30f444a2b6c42816f5b777ac@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270429T083000Z
+DTEND:20270429T093000Z
+SUMMARY:[ICEx][演唱会] 【東京】「ICEx Fifth Concert Tour 2027 ''N
+ ICOx LAND''」
+LOCATION:東京ガーデンシアター
+DESCRIPTION:『ICEx Fifth Concert Tour 2027 ''NICOx LAND''』\n【東京
+ 】東京ガーデンシアター\n2027年4月29日(木祝) 開場16:30
+ ／開演17:30\n公演に関するお問い合わせ：Live Nation H.I.P
+ . 03-3475-9999（月曜〜金曜日 11:00〜13:00 / 15:00〜18:00 ※土
+ ・日・祝祭日休み）\n＜席種・料金・年齢制限＞\n全
+ 席指定席 9\,800円 (税込)\n※3歳以上はチケットが必要
+ です。\n※3歳未満のお子様は必ず大人1名につき1名ま
+ で膝上に限り無料。ただし、お席が必要な場合はチケ
+ ットが必要です。\n＜チケット情報＞\n『ICEx COOLer BOX
+ 』会員先行〈抽選〉【会員＋非会員】\n受付期間：2026
+ 年9月23日(水祝)20:00〜10月4日(日)23:59\n当落・入金期間
+ ：2026年10月10日(土)14:00～10月13日(火)23:59\n＜注意事項
+ ＞\n※チケットの譲渡や転売を含む不正行為は、いか
+ なる場合も禁止いたします。正規販売以外でのチケッ
+ トのご購入や、ご購入されたチケットの不正な譲渡お
+ よび転売等は固くお断りいたします。\n※出演メンバ
+ ーは都合により変更・キャンセルとなる場合がござい
+ ます。変更に伴う払い戻し受付はございませんので、
+ あらかじめご了承ください。\n※公演日が近づいてま
+ いりましたら、ご来場時のお願いや注意事項をご案内
+ させていただく場合がございます。\nhttps://icex.jp/conten
+ ts/1121871
+URL:https://icex.jp/contents/1121871
+END:VEVENT
+BEGIN:VEVENT
+UID:3896742edb516cea59d49a2e@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270429T160000Z
+DTEND:20270429T163000Z
+SUMMARY:[ICEx][电视/广播] テレビ東京「DAN! DAN! EBiDAN」
+DESCRIPTION:テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00
+ 分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/\nhttps:
+ //icex.jp/contents/1002305
+URL:https://icex.jp/contents/1002305
+END:VEVENT
+BEGIN:VEVENT
+UID:89593e4afa50b160076e5e5d@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270429T163000Z
+DTEND:20270429T170000Z
+SUMMARY:[ICEx][电视/广播] 文化放送「ICExの愛すべきラジオ
+ 」
+DESCRIPTION:文化放送「ICExの愛すべきラジオ」\n毎週木曜
+ 日25時30分〜26時00分放送\nhttps://www.joqr.co.jp/qr/program/icex
+ /\n【公式SNS】\nX：ht\nhttps://icex.jp/contents/1137558
+URL:https://icex.jp/contents/1137558
+END:VEVENT
+BEGIN:VEVENT
+UID:435289c9fcd33f5369dabbf7@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270506T160000Z
+DTEND:20270506T163000Z
+SUMMARY:[ICEx][电视/广播] テレビ東京「DAN! DAN! EBiDAN」
+DESCRIPTION:テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00
+ 分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/\nhttps:
+ //icex.jp/contents/1002305
+URL:https://icex.jp/contents/1002305
+END:VEVENT
+BEGIN:VEVENT
+UID:4e6f8f3224e389c6f8d31da8@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270506T163000Z
+DTEND:20270506T170000Z
+SUMMARY:[ICEx][电视/广播] 文化放送「ICExの愛すべきラジオ
+ 」
+DESCRIPTION:文化放送「ICExの愛すべきラジオ」\n毎週木曜
+ 日25時30分〜26時00分放送\nhttps://www.joqr.co.jp/qr/program/icex
+ /\n【公式SNS】\nX：ht\nhttps://icex.jp/contents/1137558
+URL:https://icex.jp/contents/1137558
+END:VEVENT
+BEGIN:VEVENT
+UID:3896f9b10b31edfaad63315b@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270513T160000Z
+DTEND:20270513T163000Z
+SUMMARY:[ICEx][电视/广播] テレビ東京「DAN! DAN! EBiDAN」
+DESCRIPTION:テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00
+ 分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/\nhttps:
+ //icex.jp/contents/1002305
+URL:https://icex.jp/contents/1002305
+END:VEVENT
+BEGIN:VEVENT
+UID:056d992352c0c79c4a3ae09e@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270513T163000Z
+DTEND:20270513T170000Z
+SUMMARY:[ICEx][电视/广播] 文化放送「ICExの愛すべきラジオ
+ 」
+DESCRIPTION:文化放送「ICExの愛すべきラジオ」\n毎週木曜
+ 日25時30分〜26時00分放送\nhttps://www.joqr.co.jp/qr/program/icex
+ /\n【公式SNS】\nX：ht\nhttps://icex.jp/contents/1137558
+URL:https://icex.jp/contents/1137558
+END:VEVENT
+BEGIN:VEVENT
+UID:48ee830e340f298b08986db9@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270520T160000Z
+DTEND:20270520T163000Z
+SUMMARY:[ICEx][电视/广播] テレビ東京「DAN! DAN! EBiDAN」
+DESCRIPTION:テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00
+ 分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/\nhttps:
+ //icex.jp/contents/1002305
+URL:https://icex.jp/contents/1002305
+END:VEVENT
+BEGIN:VEVENT
+UID:744ba5e4502f71cb42e023dd@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270520T163000Z
+DTEND:20270520T170000Z
+SUMMARY:[ICEx][电视/广播] 文化放送「ICExの愛すべきラジオ
+ 」
+DESCRIPTION:文化放送「ICExの愛すべきラジオ」\n毎週木曜
+ 日25時30分〜26時00分放送\nhttps://www.joqr.co.jp/qr/program/icex
+ /\n【公式SNS】\nX：ht\nhttps://icex.jp/contents/1137558
+URL:https://icex.jp/contents/1137558
+END:VEVENT
+BEGIN:VEVENT
+UID:2f62ff6bf42c8fad3db02135@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270527T160000Z
+DTEND:20270527T163000Z
+SUMMARY:[ICEx][电视/广播] テレビ東京「DAN! DAN! EBiDAN」
+DESCRIPTION:テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00
+ 分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/\nhttps:
+ //icex.jp/contents/1002305
+URL:https://icex.jp/contents/1002305
+END:VEVENT
+BEGIN:VEVENT
+UID:9094400c27e21f877e313630@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270527T163000Z
+DTEND:20270527T170000Z
+SUMMARY:[ICEx][电视/广播] 文化放送「ICExの愛すべきラジオ
+ 」
+DESCRIPTION:文化放送「ICExの愛すべきラジオ」\n毎週木曜
+ 日25時30分〜26時00分放送\nhttps://www.joqr.co.jp/qr/program/icex
+ /\n【公式SNS】\nX：ht\nhttps://icex.jp/contents/1137558
+URL:https://icex.jp/contents/1137558
+END:VEVENT
+BEGIN:VEVENT
+UID:123aaad65f697b42a2208827@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270603T160000Z
+DTEND:20270603T163000Z
+SUMMARY:[ICEx][电视/广播] テレビ東京「DAN! DAN! EBiDAN」
+DESCRIPTION:テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00
+ 分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/\nhttps:
+ //icex.jp/contents/1002305
+URL:https://icex.jp/contents/1002305
+END:VEVENT
+BEGIN:VEVENT
+UID:6acd4a69226921eba94ed3c8@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270603T163000Z
+DTEND:20270603T170000Z
+SUMMARY:[ICEx][电视/广播] 文化放送「ICExの愛すべきラジオ
+ 」
+DESCRIPTION:文化放送「ICExの愛すべきラジオ」\n毎週木曜
+ 日25時30分〜26時00分放送\nhttps://www.joqr.co.jp/qr/program/icex
+ /\n【公式SNS】\nX：ht\nhttps://icex.jp/contents/1137558
+URL:https://icex.jp/contents/1137558
+END:VEVENT
+BEGIN:VEVENT
+UID:e47f01c2b24c5528829fc466@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270610T160000Z
+DTEND:20270610T163000Z
+SUMMARY:[ICEx][电视/广播] テレビ東京「DAN! DAN! EBiDAN」
+DESCRIPTION:テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00
+ 分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/\nhttps:
+ //icex.jp/contents/1002305
+URL:https://icex.jp/contents/1002305
+END:VEVENT
+BEGIN:VEVENT
+UID:a81eee783114510e1db615bd@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270610T163000Z
+DTEND:20270610T170000Z
+SUMMARY:[ICEx][电视/广播] 文化放送「ICExの愛すべきラジオ
+ 」
+DESCRIPTION:文化放送「ICExの愛すべきラジオ」\n毎週木曜
+ 日25時30分〜26時00分放送\nhttps://www.joqr.co.jp/qr/program/icex
+ /\n【公式SNS】\nX：ht\nhttps://icex.jp/contents/1137558
+URL:https://icex.jp/contents/1137558
+END:VEVENT
+BEGIN:VEVENT
+UID:d50afdbc7906b1359905945d@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270617T160000Z
+DTEND:20270617T163000Z
+SUMMARY:[ICEx][电视/广播] テレビ東京「DAN! DAN! EBiDAN」
+DESCRIPTION:テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00
+ 分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/\nhttps:
+ //icex.jp/contents/1002305
+URL:https://icex.jp/contents/1002305
+END:VEVENT
+BEGIN:VEVENT
+UID:dc811d9306442133b1b85cbf@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270617T163000Z
+DTEND:20270617T170000Z
+SUMMARY:[ICEx][电视/广播] 文化放送「ICExの愛すべきラジオ
+ 」
+DESCRIPTION:文化放送「ICExの愛すべきラジオ」\n毎週木曜
+ 日25時30分〜26時00分放送\nhttps://www.joqr.co.jp/qr/program/icex
+ /\n【公式SNS】\nX：ht\nhttps://icex.jp/contents/1137558
+URL:https://icex.jp/contents/1137558
+END:VEVENT
+BEGIN:VEVENT
+UID:e9bd5587334bbb677779a959@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270624T160000Z
+DTEND:20270624T163000Z
+SUMMARY:[ICEx][电视/广播] テレビ東京「DAN! DAN! EBiDAN」
+DESCRIPTION:テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00
+ 分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/\nhttps:
+ //icex.jp/contents/1002305
+URL:https://icex.jp/contents/1002305
+END:VEVENT
+BEGIN:VEVENT
+UID:f687dc6af8f0460935288c25@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270624T163000Z
+DTEND:20270624T170000Z
+SUMMARY:[ICEx][电视/广播] 文化放送「ICExの愛すべきラジオ
+ 」
+DESCRIPTION:文化放送「ICExの愛すべきラジオ」\n毎週木曜
+ 日25時30分〜26時00分放送\nhttps://www.joqr.co.jp/qr/program/icex
+ /\n【公式SNS】\nX：ht\nhttps://icex.jp/contents/1137558
+URL:https://icex.jp/contents/1137558
+END:VEVENT
+BEGIN:VEVENT
+UID:1bba996a4b3f7a60db114161@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:[ICEx演出] 「ICEx COOLer WORLD Vol.3」门票转票实施の
+ 通知
+LOCATION:森ノ宮ピロティホール / EX THEATER ROPPONGI
+DESCRIPTION:「ICEx COOLer WORLD Vol.3」のチケットトレードが
+ 決定いたしました。\nチケットをお持ちでご来場がで
+ きなくなってしまった方、またチケット購入をご希望
+ の方はこちらをご利用ください。\nチケットの転売・
+ 譲渡は営利目的に限らず、定価での転売や金銭の発生
+ しない受け渡しも含めて一切禁止です。\nチケットを
+ お持ちで、ご来場ができなくなってしまった方は必ず
+ 公式トレードをご利用ください。\nトレードへの出品
+ 、お申込みの際は必ず下記詳細をご確認のうえ、お申
+ 込みください。\n入場時に「デジタル会員証」の確認
+ と、ご本人様確認を実施いたします。\n必ず、「デジ
+ タル会員証」の提示と顔写真付き本人確認書類（コピ
+ ー不可・原本のみ有効・期限切れ無効）のご持参をお
+ 願いいたします。\n確認ができない場合は、ご入場を
+ お断りする場合がございます。\n※重要：お申込み前
+ に必ずご確認ください。\n▼▼▼▼▼▼▼▼\n【ご本
+ 人確認に関\nhttps://icex.jp/contents/1134789?tag=all
+URL:https://icex.jp/contents/1134789?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:5524d2dcf87a617263730f92@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:[ICEx演出] 「ICEx COOLer WORLD Vol.3」门票转票实施の
+ 通知
+LOCATION:森ノ宮ピロティホール / EX THEATER ROPPONGI
+DESCRIPTION:「ICEx COOLer WORLD Vol.3」のチケットトレードが
+ 決定いたしました。\nチケットをお持ちでご来場がで
+ きなくなってしまった方、またチケット購入をご希望
+ の方はこちらをご利用ください。\nチケットの転売・
+ 譲渡は営利目的に限らず、定価での転売や金銭の発生
+ しない受け渡しも含めて一切禁止です。\nチケットを
+ お持ちで、ご来場ができなくなってしまった方は必ず
+ 公式トレードをご利用ください。\nトレードへの出品
+ 、お申込みの際は必ず下記詳細をご確認のうえ、お申
+ 込みください。\n入場時に「デジタル会員証」の確認
+ と、ご本人様確認を実施いたします。\n必ず、「デジ
+ タル会員証」の提示と顔写真付き本人確認書類（コピ
+ ー不可・原本のみ有効・期限切れ無効）のご持参をお
+ 願いいたします。\n確認ができない場合は、ご入場を
+ お断りする場合がございます。\n※重要：お申込み前
+ に必ずご確認ください。\n▼▼▼▼▼▼▼▼\n【ご本
+ 人確認に関\nhttps://icex.jp/contents/1134789?tag=all
+URL:https://icex.jp/contents/1134789?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:61c9d91cc4984f21799d4d8e@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270105T060000Z
+DTEND:20270105T080000Z
+SUMMARY:[ICEx演出] 「ICEx COOLer WORLD Vol.3」〈追加公演〉SOLD 
+ OUT！
+LOCATION:EX THEATER ROPPONGI
+DESCRIPTION:「ICEx COOLer WORLD Vol.3」〈追加公演〉のチケッ
+ トが好評につき完売いたしました！\nたくさんのお申
+ 込みありがとうございました。\n『ICEx COOLer WORLD Vol.3 
+ 』〈追加公演〉THANK YOU SOLD OUT!!!!!!!!\n【東京】EX THEATER 
+ ROPPONGI\n2027年1月5日(火) 開場 14:00 / 開演 15:00\n★ご来場
+ いただくお客様へ\n※重要：ご来場前に必ずご確認く
+ ださい。\n【チケットの販売に伴うお願いと注意事項
+ 】\nhttps://icex.jp/contents/1102114\n【ご本人確認に関するご
+ 案内】\nhttps://icex.jp/contents/1102113\nhttps://icex.jp/contents/11
+ 26200?tag=all
+URL:https://icex.jp/contents/1126200?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:8f302906281673c6b5d60b96@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270105T060000Z
+DTEND:20270105T080000Z
+SUMMARY:[ICEx演出] 「ICEx COOLer WORLD Vol.3」最新门票信息
+LOCATION:EX THEATER ROPPONGI
+DESCRIPTION:ーーーーーーーーーーーーーーーーーーーー
+ ーーーーーーーーーーー\n【ローソンチケットよりお
+ 知らせ】\nPHP関連の対策に伴い、メール配信に関して
+ は、一部メンテナンスを引き続き実施しております。
+ \n【抽選結果の確認方法】\n抽選結果等のご案内メー
+ ルが届かない場合は、マイページにてご確認ください
+ ますようお願いいたします。\n■マイページの確認方
+ 法については、下記FAQをご覧ください。\nhttps://faq.l-ti
+ ke.com/--672b3427dd79e62e33182bb4\nお客様にはご不便、ご迷惑
+ をおかけいたしますが、何卒ご理解とご協力を賜りま
+ すようお願い申し上げます。\nーーーーーーーーーー
+ ーーーーーーーーーーーーーーーーーーーーー\n本日1
+ 0月24日(土)18:00より、「ICEx COOLer WORLD Vol.3」〈追加公演
+ 〉の『＋KIRARI』会員限定先行の受付開始！\n会場で皆
+ さんとお\nhttps://icex.jp/contents/1121241?tag=all
+URL:https://icex.jp/contents/1121241?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:a240fad9f2edd8488e8f9a54@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:[ICEx演出] ICEx「ニコニコニコイチ」发行纪念スペ
+ シャルフリーライブ お台場特設会场 Sエリア・観覧エ
+ リア・门票に関する注意事项
+DESCRIPTION:1月20日（水）に 「ニコニコニコイチ」発売記
+ 念スペシャルフリーライブ がお台場青海地区P区画に
+ て開催決定！\n本日より『ICEx COOLer BOX』会員限定Sエリ
+ ア抽選受付開始。\nみなさまのご来場をお待ちしてお
+ ります。\n＜『ICEx COOLer BOX』会員限定 CD予約「Sエリア
+ 」抽選受付＞\nVICTOR ONLINE STOREにて、下記期間中に対象
+ 商品をご予約いただき、シリアル応募をいただいた『
+ ICEx COOLer BOX』会員の方の中から抽選で「Sエリア」へ
+ ご招待いたします。\n◆対象商品\nICEx「ニコニコニコ
+ イチ」\n・通常盤(CD)：NCS-3087 1\,650円(税込)\n・完全生
+ 産限定ソロ盤(CD)：NZS-1079~1086 1\,950円(税込)\n※対象商
+ 品1枚のご予約につき、1口応募となります。\n※上記
+ と異なる品番の商品は対象外となります。\n※CD内に
+ イベント応募抽\nhttps://icex.jp/contents/1138656?tag=all
+URL:https://icex.jp/contents/1138656?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:12628affd321f0c4ec24f725@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270211T090000Z
+DTEND:20270211T110000Z
+SUMMARY:[ICEx演出] ICEx Fifth Concert Tour 2027 ''NICOx LAND'' SOLD OUT
+ ！
+LOCATION:一宮市民会館 / 仙台サンプラザ / 神戸国際会館 
+ / 東京ガーデンシアター
+DESCRIPTION:「ICEx Fifth Concert Tour 2027 ''NICOx LAND''」のチケッ
+ トが好評につき完売いたしました！\nたくさんのお申
+ 込みありがとうございました。\n『ICEx Fifth Concert Tour 2
+ 027 ''NICOx LAND''』 THANK YOU SOLD OUT!!!!!!!!\n【愛知】一宮市
+ 民会館\n2027年2月11日(木祝) 開場17:00／開演18:00\n2027年2
+ 月12日(金)\n≪1部≫開場12:30／開演13:30\n≪2部≫開場16:3
+ 0／開演17:30\n【宮城】仙台サンプラザ\n2027年3月26日(金
+ ) 開場17:00／開演18:00\n2027年3月27日(土)\n≪1部≫開場12:3
+ 0／開演13:30\n≪2部≫開場16:30／開演17:30\n【兵庫】神戸
+ 国際会館\n2027年4月18日(日) 開場17:00／開演18:00\n2027年4\
+ nhttps://icex.jp/contents/1139793?tag=all
+URL:https://icex.jp/contents/1139793?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:5e7704a0abfdf374a0b7d6ce@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:[ICEx演出] ICEx Fifth Concert Tour 2027 ''NICOx LAND'' SOLD OUT
+ ！
+LOCATION:一宮市民会館 / 仙台サンプラザ / 神戸国際会館 
+ / 東京ガーデンシアター
+DESCRIPTION:「ICEx Fifth Concert Tour 2027 ''NICOx LAND''」のチケッ
+ トが好評につき完売いたしました！\nたくさんのお申
+ 込みありがとうございました。\n『ICEx Fifth Concert Tour 2
+ 027 ''NICOx LAND''』 THANK YOU SOLD OUT!!!!!!!!\n【愛知】一宮市
+ 民会館\n2027年2月11日(木祝) 開場17:00／開演18:00\n2027年2
+ 月12日(金)\n≪1部≫開場12:30／開演13:30\n≪2部≫開場16:3
+ 0／開演17:30\n【宮城】仙台サンプラザ\n2027年3月26日(金
+ ) 開場17:00／開演18:00\n2027年3月27日(土)\n≪1部≫開場12:3
+ 0／開演13:30\n≪2部≫開場16:30／開演17:30\n【兵庫】神戸
+ 国際会館\n2027年4月18日(日) 開場17:00／開演18:00\n2027年4\
+ nhttps://icex.jp/contents/1139793?tag=all
+URL:https://icex.jp/contents/1139793?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:9dda629f04505785c10425a7@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:[ICEx演出] ICEx Fifth Concert Tour 2027 ''NICOx LAND'' SOLD OUT
+ ！
+LOCATION:一宮市民会館 / 仙台サンプラザ / 神戸国際会館 
+ / 東京ガーデンシアター
+DESCRIPTION:「ICEx Fifth Concert Tour 2027 ''NICOx LAND''」のチケッ
+ トが好評につき完売いたしました！\nたくさんのお申
+ 込みありがとうございました。\n『ICEx Fifth Concert Tour 2
+ 027 ''NICOx LAND''』 THANK YOU SOLD OUT!!!!!!!!\n【愛知】一宮市
+ 民会館\n2027年2月11日(木祝) 開場17:00／開演18:00\n2027年2
+ 月12日(金)\n≪1部≫開場12:30／開演13:30\n≪2部≫開場16:3
+ 0／開演17:30\n【宮城】仙台サンプラザ\n2027年3月26日(金
+ ) 開場17:00／開演18:00\n2027年3月27日(土)\n≪1部≫開場12:3
+ 0／開演13:30\n≪2部≫開場16:30／開演17:30\n【兵庫】神戸
+ 国際会館\n2027年4月18日(日) 開場17:00／開演18:00\n2027年4\
+ nhttps://icex.jp/contents/1139793?tag=all
+URL:https://icex.jp/contents/1139793?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:112129413217695e3c82deba@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:[ICEx演出] ICEx Fifth Concert Tour 2027 ''NICOx LAND'' SOLD OUT
+ ！
+LOCATION:一宮市民会館 / 仙台サンプラザ / 神戸国際会館 
+ / 東京ガーデンシアター
+DESCRIPTION:「ICEx Fifth Concert Tour 2027 ''NICOx LAND''」のチケッ
+ トが好評につき完売いたしました！\nたくさんのお申
+ 込みありがとうございました。\n『ICEx Fifth Concert Tour 2
+ 027 ''NICOx LAND''』 THANK YOU SOLD OUT!!!!!!!!\n【愛知】一宮市
+ 民会館\n2027年2月11日(木祝) 開場17:00／開演18:00\n2027年2
+ 月12日(金)\n≪1部≫開場12:30／開演13:30\n≪2部≫開場16:3
+ 0／開演17:30\n【宮城】仙台サンプラザ\n2027年3月26日(金
+ ) 開場17:00／開演18:00\n2027年3月27日(土)\n≪1部≫開場12:3
+ 0／開演13:30\n≪2部≫開場16:30／開演17:30\n【兵庫】神戸
+ 国際会館\n2027年4月18日(日) 開場17:00／開演18:00\n2027年4\
+ nhttps://icex.jp/contents/1139793?tag=all
+URL:https://icex.jp/contents/1139793?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:6ad27aac8557b6ae4732c612@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:[ICEx演出] ICEx Fifth Concert Tour 2027 ''NICOx LAND'' SOLD OUT
+ ！
+LOCATION:一宮市民会館 / 仙台サンプラザ / 神戸国際会館 
+ / 東京ガーデンシアター
+DESCRIPTION:「ICEx Fifth Concert Tour 2027 ''NICOx LAND''」のチケッ
+ トが好評につき完売いたしました！\nたくさんのお申
+ 込みありがとうございました。\n『ICEx Fifth Concert Tour 2
+ 027 ''NICOx LAND''』 THANK YOU SOLD OUT!!!!!!!!\n【愛知】一宮市
+ 民会館\n2027年2月11日(木祝) 開場17:00／開演18:00\n2027年2
+ 月12日(金)\n≪1部≫開場12:30／開演13:30\n≪2部≫開場16:3
+ 0／開演17:30\n【宮城】仙台サンプラザ\n2027年3月26日(金
+ ) 開場17:00／開演18:00\n2027年3月27日(土)\n≪1部≫開場12:3
+ 0／開演13:30\n≪2部≫開場16:30／開演17:30\n【兵庫】神戸
+ 国際会館\n2027年4月18日(日) 開場17:00／開演18:00\n2027年4\
+ nhttps://icex.jp/contents/1139793?tag=all
+URL:https://icex.jp/contents/1139793?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:eb8d50a3ec9549da357c6907@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:[ICEx演出] ICEx Fifth Concert Tour 2027 ''NICOx LAND'' SOLD OUT
+ ！
+LOCATION:一宮市民会館 / 仙台サンプラザ / 神戸国際会館 
+ / 東京ガーデンシアター
+DESCRIPTION:「ICEx Fifth Concert Tour 2027 ''NICOx LAND''」のチケッ
+ トが好評につき完売いたしました！\nたくさんのお申
+ 込みありがとうございました。\n『ICEx Fifth Concert Tour 2
+ 027 ''NICOx LAND''』 THANK YOU SOLD OUT!!!!!!!!\n【愛知】一宮市
+ 民会館\n2027年2月11日(木祝) 開場17:00／開演18:00\n2027年2
+ 月12日(金)\n≪1部≫開場12:30／開演13:30\n≪2部≫開場16:3
+ 0／開演17:30\n【宮城】仙台サンプラザ\n2027年3月26日(金
+ ) 開場17:00／開演18:00\n2027年3月27日(土)\n≪1部≫開場12:3
+ 0／開演13:30\n≪2部≫開場16:30／開演17:30\n【兵庫】神戸
+ 国際会館\n2027年4月18日(日) 開場17:00／開演18:00\n2027年4\
+ nhttps://icex.jp/contents/1139793?tag=all
+URL:https://icex.jp/contents/1139793?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:8479c3806fc51cf301735be5@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:[ICEx演出] ICEx Fifth Concert Tour 2027 ''NICOx LAND'' SOLD OUT
+ ！
+LOCATION:一宮市民会館 / 仙台サンプラザ / 神戸国際会館 
+ / 東京ガーデンシアター
+DESCRIPTION:「ICEx Fifth Concert Tour 2027 ''NICOx LAND''」のチケッ
+ トが好評につき完売いたしました！\nたくさんのお申
+ 込みありがとうございました。\n『ICEx Fifth Concert Tour 2
+ 027 ''NICOx LAND''』 THANK YOU SOLD OUT!!!!!!!!\n【愛知】一宮市
+ 民会館\n2027年2月11日(木祝) 開場17:00／開演18:00\n2027年2
+ 月12日(金)\n≪1部≫開場12:30／開演13:30\n≪2部≫開場16:3
+ 0／開演17:30\n【宮城】仙台サンプラザ\n2027年3月26日(金
+ ) 開場17:00／開演18:00\n2027年3月27日(土)\n≪1部≫開場12:3
+ 0／開演13:30\n≪2部≫開場16:30／開演17:30\n【兵庫】神戸
+ 国際会館\n2027年4月18日(日) 開場17:00／開演18:00\n2027年4\
+ nhttps://icex.jp/contents/1139793?tag=all
+URL:https://icex.jp/contents/1139793?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:d0fd32949ba750f3a2e1089b@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:[ICEx演出] 『聖剣伝説3 TRIALS of MANA THE STAGE 再演』I
+ CEx COOLer BOX阿久根温世抽选优先、ICEx COOLer BOX山本龍人
+ 抽选优先申请が决定！
+DESCRIPTION:2025年3月・4月に東京・大阪で上演し、話題を
+ 呼んだ『聖剣伝説3 TRIALS of MANA THE STAGE』の再演が決定
+ ！\nそして前回に引き続き、阿久根温世・山本龍人の
+ 出演も決定しました！\n「聖剣伝説」シリーズの3作目
+ として1995年に発売されたアクションRPG『聖剣伝説3』
+ 。\n『聖剣伝説3 TRIALS of MANA（トライアルズ オブ マナ
+ ）』は、グラフィックの向上、キャラクターのボイス
+ 対応、アレンジ楽曲の収録に加え、\n新要素が加わっ
+ た成長システム、エンディング後に体験できる追加エ
+ ピソードなど、『聖剣伝説3』を現代向けにフルリメ
+ イクされた。\nマナの力を利用し世界征服をたくらむ
+ 勢力の争いに巻き込まれながら、必死に運命に抗う若
+ 者たちの旅立と試練の物語が、鮮やかに生まれ変わる
+ 。\n世界累計出荷・DL販売本数100万本を突破した超人
+ 気作！\nそれぞれの運命、それぞれの選択。運命に翻
+ 弄さ\nhttps://icex.jp/contents/1120915?tag=all
+URL:https://icex.jp/contents/1120915?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:bb4fe1bc057009e08e1c83b6@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:[ICEx演出] 『聖剣伝説3 TRIALS of MANA THE STAGE 再演』I
+ CEx COOLer BOX阿久根温世抽选优先、ICEx COOLer BOX山本龍人
+ 抽选优先申请が决定！
+DESCRIPTION:2025年3月・4月に東京・大阪で上演し、話題を
+ 呼んだ『聖剣伝説3 TRIALS of MANA THE STAGE』の再演が決定
+ ！\nそして前回に引き続き、阿久根温世・山本龍人の
+ 出演も決定しました！\n「聖剣伝説」シリーズの3作目
+ として1995年に発売されたアクションRPG『聖剣伝説3』
+ 。\n『聖剣伝説3 TRIALS of MANA（トライアルズ オブ マナ
+ ）』は、グラフィックの向上、キャラクターのボイス
+ 対応、アレンジ楽曲の収録に加え、\n新要素が加わっ
+ た成長システム、エンディング後に体験できる追加エ
+ ピソードなど、『聖剣伝説3』を現代向けにフルリメ
+ イクされた。\nマナの力を利用し世界征服をたくらむ
+ 勢力の争いに巻き込まれながら、必死に運命に抗う若
+ 者たちの旅立と試練の物語が、鮮やかに生まれ変わる
+ 。\n世界累計出荷・DL販売本数100万本を突破した超人
+ 気作！\nそれぞれの運命、それぞれの選択。運命に翻
+ 弄さ\nhttps://icex.jp/contents/1120915?tag=all
+URL:https://icex.jp/contents/1120915?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:41df89cd2fb0f7dcc3e6d406@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:[ICEx演出] 『聖剣伝説3 TRIALS of MANA THE STAGE 再演』I
+ CEx COOLer BOX阿久根温世抽选优先、ICEx COOLer BOX山本龍人
+ 抽选优先申请が决定！
+DESCRIPTION:2025年3月・4月に東京・大阪で上演し、話題を
+ 呼んだ『聖剣伝説3 TRIALS of MANA THE STAGE』の再演が決定
+ ！\nそして前回に引き続き、阿久根温世・山本龍人の
+ 出演も決定しました！\n「聖剣伝説」シリーズの3作目
+ として1995年に発売されたアクションRPG『聖剣伝説3』
+ 。\n『聖剣伝説3 TRIALS of MANA（トライアルズ オブ マナ
+ ）』は、グラフィックの向上、キャラクターのボイス
+ 対応、アレンジ楽曲の収録に加え、\n新要素が加わっ
+ た成長システム、エンディング後に体験できる追加エ
+ ピソードなど、『聖剣伝説3』を現代向けにフルリメ
+ イクされた。\nマナの力を利用し世界征服をたくらむ
+ 勢力の争いに巻き込まれながら、必死に運命に抗う若
+ 者たちの旅立と試練の物語が、鮮やかに生まれ変わる
+ 。\n世界累計出荷・DL販売本数100万本を突破した超人
+ 気作！\nそれぞれの運命、それぞれの選択。運命に翻
+ 弄さ\nhttps://icex.jp/contents/1120915?tag=all
+URL:https://icex.jp/contents/1120915?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:9009fb1c4007218e12a9856b@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:[ICEx演出] 『聖剣伝説3 TRIALS of MANA THE STAGE 再演』I
+ CEx COOLer BOX阿久根温世抽选优先、ICEx COOLer BOX山本龍人
+ 抽选优先申请が决定！
+DESCRIPTION:2025年3月・4月に東京・大阪で上演し、話題を
+ 呼んだ『聖剣伝説3 TRIALS of MANA THE STAGE』の再演が決定
+ ！\nそして前回に引き続き、阿久根温世・山本龍人の
+ 出演も決定しました！\n「聖剣伝説」シリーズの3作目
+ として1995年に発売されたアクションRPG『聖剣伝説3』
+ 。\n『聖剣伝説3 TRIALS of MANA（トライアルズ オブ マナ
+ ）』は、グラフィックの向上、キャラクターのボイス
+ 対応、アレンジ楽曲の収録に加え、\n新要素が加わっ
+ た成長システム、エンディング後に体験できる追加エ
+ ピソードなど、『聖剣伝説3』を現代向けにフルリメ
+ イクされた。\nマナの力を利用し世界征服をたくらむ
+ 勢力の争いに巻き込まれながら、必死に運命に抗う若
+ 者たちの旅立と試練の物語が、鮮やかに生まれ変わる
+ 。\n世界累計出荷・DL販売本数100万本を突破した超人
+ 気作！\nそれぞれの運命、それぞれの選択。運命に翻
+ 弄さ\nhttps://icex.jp/contents/1120915?tag=all
+URL:https://icex.jp/contents/1120915?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:e35f29199c0016a8e7f9c74b@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:[ICEx演出] 『聖剣伝説3 TRIALS of MANA THE STAGE 再演』I
+ CEx COOLer BOX阿久根温世抽选优先、ICEx COOLer BOX山本龍人
+ 抽选优先申请が决定！
+DESCRIPTION:2025年3月・4月に東京・大阪で上演し、話題を
+ 呼んだ『聖剣伝説3 TRIALS of MANA THE STAGE』の再演が決定
+ ！\nそして前回に引き続き、阿久根温世・山本龍人の
+ 出演も決定しました！\n「聖剣伝説」シリーズの3作目
+ として1995年に発売されたアクションRPG『聖剣伝説3』
+ 。\n『聖剣伝説3 TRIALS of MANA（トライアルズ オブ マナ
+ ）』は、グラフィックの向上、キャラクターのボイス
+ 対応、アレンジ楽曲の収録に加え、\n新要素が加わっ
+ た成長システム、エンディング後に体験できる追加エ
+ ピソードなど、『聖剣伝説3』を現代向けにフルリメ
+ イクされた。\nマナの力を利用し世界征服をたくらむ
+ 勢力の争いに巻き込まれながら、必死に運命に抗う若
+ 者たちの旅立と試練の物語が、鮮やかに生まれ変わる
+ 。\n世界累計出荷・DL販売本数100万本を突破した超人
+ 気作！\nそれぞれの運命、それぞれの選択。運命に翻
+ 弄さ\nhttps://icex.jp/contents/1120915?tag=all
+URL:https://icex.jp/contents/1120915?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:207e379bd29da59967cd6770@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:[ICEx演出] 『聖剣伝説3 TRIALS of MANA THE STAGE 再演』I
+ CEx COOLer BOX阿久根温世抽选优先、ICEx COOLer BOX山本龍人
+ 抽选优先申请が决定！
+DESCRIPTION:2025年3月・4月に東京・大阪で上演し、話題を
+ 呼んだ『聖剣伝説3 TRIALS of MANA THE STAGE』の再演が決定
+ ！\nそして前回に引き続き、阿久根温世・山本龍人の
+ 出演も決定しました！\n「聖剣伝説」シリーズの3作目
+ として1995年に発売されたアクションRPG『聖剣伝説3』
+ 。\n『聖剣伝説3 TRIALS of MANA（トライアルズ オブ マナ
+ ）』は、グラフィックの向上、キャラクターのボイス
+ 対応、アレンジ楽曲の収録に加え、\n新要素が加わっ
+ た成長システム、エンディング後に体験できる追加エ
+ ピソードなど、『聖剣伝説3』を現代向けにフルリメ
+ イクされた。\nマナの力を利用し世界征服をたくらむ
+ 勢力の争いに巻き込まれながら、必死に運命に抗う若
+ 者たちの旅立と試練の物語が、鮮やかに生まれ変わる
+ 。\n世界累計出荷・DL販売本数100万本を突破した超人
+ 気作！\nそれぞれの運命、それぞれの選択。運命に翻
+ 弄さ\nhttps://icex.jp/contents/1120915?tag=all
+URL:https://icex.jp/contents/1120915?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:9e0cbe3ef3935fa6b5b6bf17@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:[ICEx演出] 『聖剣伝説3 TRIALS of MANA THE STAGE 再演』I
+ CEx COOLer BOX阿久根温世抽选优先、ICEx COOLer BOX山本龍人
+ 抽选优先申请が决定！
+DESCRIPTION:2025年3月・4月に東京・大阪で上演し、話題を
+ 呼んだ『聖剣伝説3 TRIALS of MANA THE STAGE』の再演が決定
+ ！\nそして前回に引き続き、阿久根温世・山本龍人の
+ 出演も決定しました！\n「聖剣伝説」シリーズの3作目
+ として1995年に発売されたアクションRPG『聖剣伝説3』
+ 。\n『聖剣伝説3 TRIALS of MANA（トライアルズ オブ マナ
+ ）』は、グラフィックの向上、キャラクターのボイス
+ 対応、アレンジ楽曲の収録に加え、\n新要素が加わっ
+ た成長システム、エンディング後に体験できる追加エ
+ ピソードなど、『聖剣伝説3』を現代向けにフルリメ
+ イクされた。\nマナの力を利用し世界征服をたくらむ
+ 勢力の争いに巻き込まれながら、必死に運命に抗う若
+ 者たちの旅立と試練の物語が、鮮やかに生まれ変わる
+ 。\n世界累計出荷・DL販売本数100万本を突破した超人
+ 気作！\nそれぞれの運命、それぞれの選択。運命に翻
+ 弄さ\nhttps://icex.jp/contents/1120915?tag=all
+URL:https://icex.jp/contents/1120915?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:a602dcbf2853feea339255e0@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:[ICEx演出] 『聖剣伝説3 TRIALS of MANA THE STAGE 再演』I
+ CEx COOLer BOX阿久根温世抽选优先、ICEx COOLer BOX山本龍人
+ 抽选优先申请が决定！
+DESCRIPTION:2025年3月・4月に東京・大阪で上演し、話題を
+ 呼んだ『聖剣伝説3 TRIALS of MANA THE STAGE』の再演が決定
+ ！\nそして前回に引き続き、阿久根温世・山本龍人の
+ 出演も決定しました！\n「聖剣伝説」シリーズの3作目
+ として1995年に発売されたアクションRPG『聖剣伝説3』
+ 。\n『聖剣伝説3 TRIALS of MANA（トライアルズ オブ マナ
+ ）』は、グラフィックの向上、キャラクターのボイス
+ 対応、アレンジ楽曲の収録に加え、\n新要素が加わっ
+ た成長システム、エンディング後に体験できる追加エ
+ ピソードなど、『聖剣伝説3』を現代向けにフルリメ
+ イクされた。\nマナの力を利用し世界征服をたくらむ
+ 勢力の争いに巻き込まれながら、必死に運命に抗う若
+ 者たちの旅立と試練の物語が、鮮やかに生まれ変わる
+ 。\n世界累計出荷・DL販売本数100万本を突破した超人
+ 気作！\nそれぞれの運命、それぞれの選択。運命に翻
+ 弄さ\nhttps://icex.jp/contents/1120915?tag=all
+URL:https://icex.jp/contents/1120915?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:0d76e3d8954b58ec550e3650@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:[ICEx演出] 『聖剣伝説3 TRIALS of MANA THE STAGE 再演』I
+ CEx COOLer BOX阿久根温世抽选优先、ICEx COOLer BOX山本龍人
+ 抽选优先申请が决定！
+DESCRIPTION:2025年3月・4月に東京・大阪で上演し、話題を
+ 呼んだ『聖剣伝説3 TRIALS of MANA THE STAGE』の再演が決定
+ ！\nそして前回に引き続き、阿久根温世・山本龍人の
+ 出演も決定しました！\n「聖剣伝説」シリーズの3作目
+ として1995年に発売されたアクションRPG『聖剣伝説3』
+ 。\n『聖剣伝説3 TRIALS of MANA（トライアルズ オブ マナ
+ ）』は、グラフィックの向上、キャラクターのボイス
+ 対応、アレンジ楽曲の収録に加え、\n新要素が加わっ
+ た成長システム、エンディング後に体験できる追加エ
+ ピソードなど、『聖剣伝説3』を現代向けにフルリメ
+ イクされた。\nマナの力を利用し世界征服をたくらむ
+ 勢力の争いに巻き込まれながら、必死に運命に抗う若
+ 者たちの旅立と試練の物語が、鮮やかに生まれ変わる
+ 。\n世界累計出荷・DL販売本数100万本を突破した超人
+ 気作！\nそれぞれの運命、それぞれの選択。運命に翻
+ 弄さ\nhttps://icex.jp/contents/1120915?tag=all
+URL:https://icex.jp/contents/1120915?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:77bf7d1cc212e22a3e76e656@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:[ICEx演出] 『聖剣伝説3 TRIALS of MANA THE STAGE 再演』I
+ CEx COOLer BOX阿久根温世抽选优先、ICEx COOLer BOX山本龍人
+ 抽选优先申请が决定！
+DESCRIPTION:2025年3月・4月に東京・大阪で上演し、話題を
+ 呼んだ『聖剣伝説3 TRIALS of MANA THE STAGE』の再演が決定
+ ！\nそして前回に引き続き、阿久根温世・山本龍人の
+ 出演も決定しました！\n「聖剣伝説」シリーズの3作目
+ として1995年に発売されたアクションRPG『聖剣伝説3』
+ 。\n『聖剣伝説3 TRIALS of MANA（トライアルズ オブ マナ
+ ）』は、グラフィックの向上、キャラクターのボイス
+ 対応、アレンジ楽曲の収録に加え、\n新要素が加わっ
+ た成長システム、エンディング後に体験できる追加エ
+ ピソードなど、『聖剣伝説3』を現代向けにフルリメ
+ イクされた。\nマナの力を利用し世界征服をたくらむ
+ 勢力の争いに巻き込まれながら、必死に運命に抗う若
+ 者たちの旅立と試練の物語が、鮮やかに生まれ変わる
+ 。\n世界累計出荷・DL販売本数100万本を突破した超人
+ 気作！\nそれぞれの運命、それぞれの選択。運命に翻
+ 弄さ\nhttps://icex.jp/contents/1120915?tag=all
+URL:https://icex.jp/contents/1120915?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:e66bf0cfbc5f8b0e1ab48f27@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:[ICEx演出] 『聖剣伝説3 TRIALS of MANA THE STAGE 再演』I
+ CEx COOLer BOX阿久根温世抽选优先、ICEx COOLer BOX山本龍人
+ 抽选优先申请が决定！
+DESCRIPTION:2025年3月・4月に東京・大阪で上演し、話題を
+ 呼んだ『聖剣伝説3 TRIALS of MANA THE STAGE』の再演が決定
+ ！\nそして前回に引き続き、阿久根温世・山本龍人の
+ 出演も決定しました！\n「聖剣伝説」シリーズの3作目
+ として1995年に発売されたアクションRPG『聖剣伝説3』
+ 。\n『聖剣伝説3 TRIALS of MANA（トライアルズ オブ マナ
+ ）』は、グラフィックの向上、キャラクターのボイス
+ 対応、アレンジ楽曲の収録に加え、\n新要素が加わっ
+ た成長システム、エンディング後に体験できる追加エ
+ ピソードなど、『聖剣伝説3』を現代向けにフルリメ
+ イクされた。\nマナの力を利用し世界征服をたくらむ
+ 勢力の争いに巻き込まれながら、必死に運命に抗う若
+ 者たちの旅立と試練の物語が、鮮やかに生まれ変わる
+ 。\n世界累計出荷・DL販売本数100万本を突破した超人
+ 気作！\nそれぞれの運命、それぞれの選択。運命に翻
+ 弄さ\nhttps://icex.jp/contents/1120915?tag=all
+URL:https://icex.jp/contents/1120915?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:683319b280cce789ec7250a7@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:[ICEx演出] 『聖剣伝説3 TRIALS of MANA THE STAGE 再演』I
+ CEx COOLer BOX阿久根温世抽选优先、ICEx COOLer BOX山本龍人
+ 抽选优先申请が决定！
+DESCRIPTION:2025年3月・4月に東京・大阪で上演し、話題を
+ 呼んだ『聖剣伝説3 TRIALS of MANA THE STAGE』の再演が決定
+ ！\nそして前回に引き続き、阿久根温世・山本龍人の
+ 出演も決定しました！\n「聖剣伝説」シリーズの3作目
+ として1995年に発売されたアクションRPG『聖剣伝説3』
+ 。\n『聖剣伝説3 TRIALS of MANA（トライアルズ オブ マナ
+ ）』は、グラフィックの向上、キャラクターのボイス
+ 対応、アレンジ楽曲の収録に加え、\n新要素が加わっ
+ た成長システム、エンディング後に体験できる追加エ
+ ピソードなど、『聖剣伝説3』を現代向けにフルリメ
+ イクされた。\nマナの力を利用し世界征服をたくらむ
+ 勢力の争いに巻き込まれながら、必死に運命に抗う若
+ 者たちの旅立と試練の物語が、鮮やかに生まれ変わる
+ 。\n世界累計出荷・DL販売本数100万本を突破した超人
+ 気作！\nそれぞれの運命、それぞれの選択。運命に翻
+ 弄さ\nhttps://icex.jp/contents/1120915?tag=all
+URL:https://icex.jp/contents/1120915?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:4677ac2f828e009e0b7cf9ac@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:[ICEx演出] 『聖剣伝説3 TRIALS of MANA THE STAGE 再演』I
+ CEx COOLer BOX阿久根温世・山本龍人2次优先申请が决定！
+DESCRIPTION:『聖剣伝説3 TRIALS of MANA THE STAGE 再演』 ソロビ
+ ジュアル情報解禁！\nそして、阿久根温世・山本龍人
+ のICEx COOLer BOX2次抽選先行が決定！\n「聖剣伝説」シリ
+ ーズの3作目として1995年に発売されたアクションRPG『
+ 聖剣伝説3』。\n『聖剣伝説3 TRIALS of MANA（トライアル
+ ズ オブ マナ）』は、グラフィックの向上、キャラク
+ ターのボイス対応、アレンジ楽曲の収録に加え、\n新
+ 要素が加わった成長システム、エンディング後に体験
+ できる追加エピソードなど、『聖剣伝説3』を現代向
+ けにフルリメイクされた。\nマナの力を利用し世界征
+ 服をたくらむ勢力の争いに巻き込まれながら、必死に
+ 運命に抗う若者たちの旅立と試練の物語が、鮮やかに
+ 生まれ変わる。\n世界累計出荷・DL販売本数100万本を
+ 突破した超人気作！\nそれぞれの運命、それぞれの選
+ 択。運命に翻弄される6人の、マナの剣\nhttps://icex.jp/co
+ ntents/1126860?tag=all
+URL:https://icex.jp/contents/1126860?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:b772ae2930f84683c8100550@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:[ICEx演出] 『聖剣伝説3 TRIALS of MANA THE STAGE 再演』I
+ CEx COOLer BOX阿久根温世・山本龍人2次优先申请が决定！
+DESCRIPTION:『聖剣伝説3 TRIALS of MANA THE STAGE 再演』 ソロビ
+ ジュアル情報解禁！\nそして、阿久根温世・山本龍人
+ のICEx COOLer BOX2次抽選先行が決定！\n「聖剣伝説」シリ
+ ーズの3作目として1995年に発売されたアクションRPG『
+ 聖剣伝説3』。\n『聖剣伝説3 TRIALS of MANA（トライアル
+ ズ オブ マナ）』は、グラフィックの向上、キャラク
+ ターのボイス対応、アレンジ楽曲の収録に加え、\n新
+ 要素が加わった成長システム、エンディング後に体験
+ できる追加エピソードなど、『聖剣伝説3』を現代向
+ けにフルリメイクされた。\nマナの力を利用し世界征
+ 服をたくらむ勢力の争いに巻き込まれながら、必死に
+ 運命に抗う若者たちの旅立と試練の物語が、鮮やかに
+ 生まれ変わる。\n世界累計出荷・DL販売本数100万本を
+ 突破した超人気作！\nそれぞれの運命、それぞれの選
+ 択。運命に翻弄される6人の、マナの剣\nhttps://icex.jp/co
+ ntents/1126860?tag=all
+URL:https://icex.jp/contents/1126860?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:8ef53893c82f0c0f1850519a@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:[ICEx演出] 『聖剣伝説3 TRIALS of MANA THE STAGE 再演』I
+ CEx COOLer BOX阿久根温世・山本龍人2次优先申请が决定！
+DESCRIPTION:『聖剣伝説3 TRIALS of MANA THE STAGE 再演』 ソロビ
+ ジュアル情報解禁！\nそして、阿久根温世・山本龍人
+ のICEx COOLer BOX2次抽選先行が決定！\n「聖剣伝説」シリ
+ ーズの3作目として1995年に発売されたアクションRPG『
+ 聖剣伝説3』。\n『聖剣伝説3 TRIALS of MANA（トライアル
+ ズ オブ マナ）』は、グラフィックの向上、キャラク
+ ターのボイス対応、アレンジ楽曲の収録に加え、\n新
+ 要素が加わった成長システム、エンディング後に体験
+ できる追加エピソードなど、『聖剣伝説3』を現代向
+ けにフルリメイクされた。\nマナの力を利用し世界征
+ 服をたくらむ勢力の争いに巻き込まれながら、必死に
+ 運命に抗う若者たちの旅立と試練の物語が、鮮やかに
+ 生まれ変わる。\n世界累計出荷・DL販売本数100万本を
+ 突破した超人気作！\nそれぞれの運命、それぞれの選
+ 択。運命に翻弄される6人の、マナの剣\nhttps://icex.jp/co
+ ntents/1126860?tag=all
+URL:https://icex.jp/contents/1126860?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:5034a8c96ebf767f4566d09f@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:[ICEx演出] 『聖剣伝説3 TRIALS of MANA THE STAGE 再演』I
+ CEx COOLer BOX阿久根温世・山本龍人2次优先申请が决定！
+DESCRIPTION:『聖剣伝説3 TRIALS of MANA THE STAGE 再演』 ソロビ
+ ジュアル情報解禁！\nそして、阿久根温世・山本龍人
+ のICEx COOLer BOX2次抽選先行が決定！\n「聖剣伝説」シリ
+ ーズの3作目として1995年に発売されたアクションRPG『
+ 聖剣伝説3』。\n『聖剣伝説3 TRIALS of MANA（トライアル
+ ズ オブ マナ）』は、グラフィックの向上、キャラク
+ ターのボイス対応、アレンジ楽曲の収録に加え、\n新
+ 要素が加わった成長システム、エンディング後に体験
+ できる追加エピソードなど、『聖剣伝説3』を現代向
+ けにフルリメイクされた。\nマナの力を利用し世界征
+ 服をたくらむ勢力の争いに巻き込まれながら、必死に
+ 運命に抗う若者たちの旅立と試練の物語が、鮮やかに
+ 生まれ変わる。\n世界累計出荷・DL販売本数100万本を
+ 突破した超人気作！\nそれぞれの運命、それぞれの選
+ 択。運命に翻弄される6人の、マナの剣\nhttps://icex.jp/co
+ ntents/1126860?tag=all
+URL:https://icex.jp/contents/1126860?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:913d05f4539cebd0e9e8fb93@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:[ICEx演出] 『聖剣伝説3 TRIALS of MANA THE STAGE 再演』I
+ CEx COOLer BOX阿久根温世・山本龍人2次优先申请が决定！
+DESCRIPTION:『聖剣伝説3 TRIALS of MANA THE STAGE 再演』 ソロビ
+ ジュアル情報解禁！\nそして、阿久根温世・山本龍人
+ のICEx COOLer BOX2次抽選先行が決定！\n「聖剣伝説」シリ
+ ーズの3作目として1995年に発売されたアクションRPG『
+ 聖剣伝説3』。\n『聖剣伝説3 TRIALS of MANA（トライアル
+ ズ オブ マナ）』は、グラフィックの向上、キャラク
+ ターのボイス対応、アレンジ楽曲の収録に加え、\n新
+ 要素が加わった成長システム、エンディング後に体験
+ できる追加エピソードなど、『聖剣伝説3』を現代向
+ けにフルリメイクされた。\nマナの力を利用し世界征
+ 服をたくらむ勢力の争いに巻き込まれながら、必死に
+ 運命に抗う若者たちの旅立と試練の物語が、鮮やかに
+ 生まれ変わる。\n世界累計出荷・DL販売本数100万本を
+ 突破した超人気作！\nそれぞれの運命、それぞれの選
+ 択。運命に翻弄される6人の、マナの剣\nhttps://icex.jp/co
+ ntents/1126860?tag=all
+URL:https://icex.jp/contents/1126860?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:11bfd27ebdad06fb2665b253@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:[ICEx演出] 『聖剣伝説3 TRIALS of MANA THE STAGE 再演』I
+ CEx COOLer BOX阿久根温世・山本龍人2次优先申请が决定！
+DESCRIPTION:『聖剣伝説3 TRIALS of MANA THE STAGE 再演』 ソロビ
+ ジュアル情報解禁！\nそして、阿久根温世・山本龍人
+ のICEx COOLer BOX2次抽選先行が決定！\n「聖剣伝説」シリ
+ ーズの3作目として1995年に発売されたアクションRPG『
+ 聖剣伝説3』。\n『聖剣伝説3 TRIALS of MANA（トライアル
+ ズ オブ マナ）』は、グラフィックの向上、キャラク
+ ターのボイス対応、アレンジ楽曲の収録に加え、\n新
+ 要素が加わった成長システム、エンディング後に体験
+ できる追加エピソードなど、『聖剣伝説3』を現代向
+ けにフルリメイクされた。\nマナの力を利用し世界征
+ 服をたくらむ勢力の争いに巻き込まれながら、必死に
+ 運命に抗う若者たちの旅立と試練の物語が、鮮やかに
+ 生まれ変わる。\n世界累計出荷・DL販売本数100万本を
+ 突破した超人気作！\nそれぞれの運命、それぞれの選
+ 択。運命に翻弄される6人の、マナの剣\nhttps://icex.jp/co
+ ntents/1126860?tag=all
+URL:https://icex.jp/contents/1126860?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:91a088675a467505d7d160f0@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:[ICEx演出] 『聖剣伝説3 TRIALS of MANA THE STAGE 再演』I
+ CEx COOLer BOX阿久根温世・山本龍人2次优先申请が决定！
+DESCRIPTION:『聖剣伝説3 TRIALS of MANA THE STAGE 再演』 ソロビ
+ ジュアル情報解禁！\nそして、阿久根温世・山本龍人
+ のICEx COOLer BOX2次抽選先行が決定！\n「聖剣伝説」シリ
+ ーズの3作目として1995年に発売されたアクションRPG『
+ 聖剣伝説3』。\n『聖剣伝説3 TRIALS of MANA（トライアル
+ ズ オブ マナ）』は、グラフィックの向上、キャラク
+ ターのボイス対応、アレンジ楽曲の収録に加え、\n新
+ 要素が加わった成長システム、エンディング後に体験
+ できる追加エピソードなど、『聖剣伝説3』を現代向
+ けにフルリメイクされた。\nマナの力を利用し世界征
+ 服をたくらむ勢力の争いに巻き込まれながら、必死に
+ 運命に抗う若者たちの旅立と試練の物語が、鮮やかに
+ 生まれ変わる。\n世界累計出荷・DL販売本数100万本を
+ 突破した超人気作！\nそれぞれの運命、それぞれの選
+ 択。運命に翻弄される6人の、マナの剣\nhttps://icex.jp/co
+ ntents/1126860?tag=all
+URL:https://icex.jp/contents/1126860?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:85b719ac481eaea8b29ef15a@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:[ICEx演出] 『聖剣伝説3 TRIALS of MANA THE STAGE 再演』I
+ CEx COOLer BOX阿久根温世・山本龍人2次优先申请が决定！
+DESCRIPTION:『聖剣伝説3 TRIALS of MANA THE STAGE 再演』 ソロビ
+ ジュアル情報解禁！\nそして、阿久根温世・山本龍人
+ のICEx COOLer BOX2次抽選先行が決定！\n「聖剣伝説」シリ
+ ーズの3作目として1995年に発売されたアクションRPG『
+ 聖剣伝説3』。\n『聖剣伝説3 TRIALS of MANA（トライアル
+ ズ オブ マナ）』は、グラフィックの向上、キャラク
+ ターのボイス対応、アレンジ楽曲の収録に加え、\n新
+ 要素が加わった成長システム、エンディング後に体験
+ できる追加エピソードなど、『聖剣伝説3』を現代向
+ けにフルリメイクされた。\nマナの力を利用し世界征
+ 服をたくらむ勢力の争いに巻き込まれながら、必死に
+ 運命に抗う若者たちの旅立と試練の物語が、鮮やかに
+ 生まれ変わる。\n世界累計出荷・DL販売本数100万本を
+ 突破した超人気作！\nそれぞれの運命、それぞれの選
+ 択。運命に翻弄される6人の、マナの剣\nhttps://icex.jp/co
+ ntents/1126860?tag=all
+URL:https://icex.jp/contents/1126860?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:aa3254398a2a2faeb9d04557@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:[ICEx演出] 『聖剣伝説3 TRIALS of MANA THE STAGE 再演』I
+ CEx COOLer BOX阿久根温世・山本龍人2次优先申请が决定！
+DESCRIPTION:『聖剣伝説3 TRIALS of MANA THE STAGE 再演』 ソロビ
+ ジュアル情報解禁！\nそして、阿久根温世・山本龍人
+ のICEx COOLer BOX2次抽選先行が決定！\n「聖剣伝説」シリ
+ ーズの3作目として1995年に発売されたアクションRPG『
+ 聖剣伝説3』。\n『聖剣伝説3 TRIALS of MANA（トライアル
+ ズ オブ マナ）』は、グラフィックの向上、キャラク
+ ターのボイス対応、アレンジ楽曲の収録に加え、\n新
+ 要素が加わった成長システム、エンディング後に体験
+ できる追加エピソードなど、『聖剣伝説3』を現代向
+ けにフルリメイクされた。\nマナの力を利用し世界征
+ 服をたくらむ勢力の争いに巻き込まれながら、必死に
+ 運命に抗う若者たちの旅立と試練の物語が、鮮やかに
+ 生まれ変わる。\n世界累計出荷・DL販売本数100万本を
+ 突破した超人気作！\nそれぞれの運命、それぞれの選
+ 択。運命に翻弄される6人の、マナの剣\nhttps://icex.jp/co
+ ntents/1126860?tag=all
+URL:https://icex.jp/contents/1126860?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:a25b107c9b1bdde0c55abe4a@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:[ICEx演出] 『聖剣伝説3 TRIALS of MANA THE STAGE 再演』I
+ CEx COOLer BOX阿久根温世・山本龍人2次优先申请が决定！
+DESCRIPTION:『聖剣伝説3 TRIALS of MANA THE STAGE 再演』 ソロビ
+ ジュアル情報解禁！\nそして、阿久根温世・山本龍人
+ のICEx COOLer BOX2次抽選先行が決定！\n「聖剣伝説」シリ
+ ーズの3作目として1995年に発売されたアクションRPG『
+ 聖剣伝説3』。\n『聖剣伝説3 TRIALS of MANA（トライアル
+ ズ オブ マナ）』は、グラフィックの向上、キャラク
+ ターのボイス対応、アレンジ楽曲の収録に加え、\n新
+ 要素が加わった成長システム、エンディング後に体験
+ できる追加エピソードなど、『聖剣伝説3』を現代向
+ けにフルリメイクされた。\nマナの力を利用し世界征
+ 服をたくらむ勢力の争いに巻き込まれながら、必死に
+ 運命に抗う若者たちの旅立と試練の物語が、鮮やかに
+ 生まれ変わる。\n世界累計出荷・DL販売本数100万本を
+ 突破した超人気作！\nそれぞれの運命、それぞれの選
+ 択。運命に翻弄される6人の、マナの剣\nhttps://icex.jp/co
+ ntents/1126860?tag=all
+URL:https://icex.jp/contents/1126860?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:3aef3acc0c29e01e41c5b5fc@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:[ICEx演出] 『聖剣伝説3 TRIALS of MANA THE STAGE 再演』I
+ CEx COOLer BOX阿久根温世・山本龍人2次优先申请が决定！
+DESCRIPTION:『聖剣伝説3 TRIALS of MANA THE STAGE 再演』 ソロビ
+ ジュアル情報解禁！\nそして、阿久根温世・山本龍人
+ のICEx COOLer BOX2次抽選先行が決定！\n「聖剣伝説」シリ
+ ーズの3作目として1995年に発売されたアクションRPG『
+ 聖剣伝説3』。\n『聖剣伝説3 TRIALS of MANA（トライアル
+ ズ オブ マナ）』は、グラフィックの向上、キャラク
+ ターのボイス対応、アレンジ楽曲の収録に加え、\n新
+ 要素が加わった成長システム、エンディング後に体験
+ できる追加エピソードなど、『聖剣伝説3』を現代向
+ けにフルリメイクされた。\nマナの力を利用し世界征
+ 服をたくらむ勢力の争いに巻き込まれながら、必死に
+ 運命に抗う若者たちの旅立と試練の物語が、鮮やかに
+ 生まれ変わる。\n世界累計出荷・DL販売本数100万本を
+ 突破した超人気作！\nそれぞれの運命、それぞれの選
+ 択。運命に翻弄される6人の、マナの剣\nhttps://icex.jp/co
+ ntents/1126860?tag=all
+URL:https://icex.jp/contents/1126860?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:32c05856f62390ec63e27ec2@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:[ICEx演出] 『聖剣伝説3 TRIALS of MANA THE STAGE 再演』I
+ CEx COOLer BOX阿久根温世・山本龍人2次优先申请が决定！
+DESCRIPTION:『聖剣伝説3 TRIALS of MANA THE STAGE 再演』 ソロビ
+ ジュアル情報解禁！\nそして、阿久根温世・山本龍人
+ のICEx COOLer BOX2次抽選先行が決定！\n「聖剣伝説」シリ
+ ーズの3作目として1995年に発売されたアクションRPG『
+ 聖剣伝説3』。\n『聖剣伝説3 TRIALS of MANA（トライアル
+ ズ オブ マナ）』は、グラフィックの向上、キャラク
+ ターのボイス対応、アレンジ楽曲の収録に加え、\n新
+ 要素が加わった成長システム、エンディング後に体験
+ できる追加エピソードなど、『聖剣伝説3』を現代向
+ けにフルリメイクされた。\nマナの力を利用し世界征
+ 服をたくらむ勢力の争いに巻き込まれながら、必死に
+ 運命に抗う若者たちの旅立と試練の物語が、鮮やかに
+ 生まれ変わる。\n世界累計出荷・DL販売本数100万本を
+ 突破した超人気作！\nそれぞれの運命、それぞれの選
+ 択。運命に翻弄される6人の、マナの剣\nhttps://icex.jp/co
+ ntents/1126860?tag=all
+URL:https://icex.jp/contents/1126860?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:fc9ce57b982c71e1cc05b857@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:[ICEx演出] D.U.N.K. Showcase in Ariake Arena 2027（重点关
+ 注）
+LOCATION:有明アリーナ
+DESCRIPTION:D.U.N.K. Showcase in Ariake Arena 2027 | 2027.3.20-22\n出演
+ 者第3弾発表！！\nダンス＆ボーカルプロジェクト\nDanc
+ e Universe Never Killed\nD.U.N.K.は\n2027年、ついに第5章 へ！\
+ n「D.U.N.K. Showcase 2027」\n2027年3月20日（土）〜22日（月
+ ・祝）\n有明アリーナにて3DAYS開催が決定！！\nARTIST\n
+ ©UNIVERSAL SIGMA _ LAPONE ENTERTAINMENT\n©LAPONE ENTERTAINMENT\nand mo
+ re...\n@dunk_dance\n@dunk_dance\n× D.U.N.K.\n主催 ： 「D.U.N.K. Sho
+ wcase」製作委員会\nhttps://dunk.dance/
+URL:https://dunk.dance/
+END:VEVENT
+BEGIN:VEVENT
+UID:15b7a81bfb351b943749c661@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:[ICEx演出] D.U.N.K. Showcase in Ariake Arena 2027（重点关
+ 注）
+LOCATION:有明アリーナ
+DESCRIPTION:D.U.N.K. Showcase in Ariake Arena 2027 | 2027.3.20-22\n出演
+ 者第3弾発表！！\nダンス＆ボーカルプロジェクト\nDanc
+ e Universe Never Killed\nD.U.N.K.は\n2027年、ついに第5章 へ！\
+ n「D.U.N.K. Showcase 2027」\n2027年3月20日（土）〜22日（月
+ ・祝）\n有明アリーナにて3DAYS開催が決定！！\nARTIST\n
+ ©UNIVERSAL SIGMA _ LAPONE ENTERTAINMENT\n©LAPONE ENTERTAINMENT\nand mo
+ re...\n@dunk_dance\n@dunk_dance\n× D.U.N.K.\n主催 ： 「D.U.N.K. Sho
+ wcase」製作委員会\nhttps://dunk.dance/
+URL:https://dunk.dance/
+END:VEVENT
+BEGIN:VEVENT
+UID:d41e74cb023eaec9d7399707@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:[ICEx演出] D.U.N.K. Showcase in Ariake Arena 2027（重点关
+ 注）
+LOCATION:有明アリーナ
+DESCRIPTION:D.U.N.K. Showcase in Ariake Arena 2027 | 2027.3.20-22\n出演
+ 者第3弾発表！！\nダンス＆ボーカルプロジェクト\nDanc
+ e Universe Never Killed\nD.U.N.K.は\n2027年、ついに第5章 へ！\
+ n「D.U.N.K. Showcase 2027」\n2027年3月20日（土）〜22日（月
+ ・祝）\n有明アリーナにて3DAYS開催が決定！！\nARTIST\n
+ ©UNIVERSAL SIGMA _ LAPONE ENTERTAINMENT\n©LAPONE ENTERTAINMENT\nand mo
+ re...\n@dunk_dance\n@dunk_dance\n× D.U.N.K.\n主催 ： 「D.U.N.K. Sho
+ wcase」製作委員会\nhttps://dunk.dance/
+URL:https://dunk.dance/
+END:VEVENT
+BEGIN:VEVENT
+UID:03740f41fa6e2468d9cb8989@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20261226T050000Z
+DTEND:20261226T053000Z
+SUMMARY:[ICEx票务] 抽选结果公布：ICEx 4th Anniversary Concert 20
+ 27 "FUN FUN COOLer" 举办决定！（『ICEx COOLer BOX』会員限定
+ 先行〈抽選〉【会員＋会員】）
+DESCRIPTION:官网原文为「当落・入金期間」，结果公布与
+ 付款为同一时段，见原文。\nhttps://icex.jp/contents/1137619?t
+ ag=all
+URL:https://icex.jp/contents/1137619?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:5c369bef5d961b607d092f80@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20261229T145900Z
+DTEND:20261229T152900Z
+SUMMARY:[ICEx票务] 付款截止：ICEx 4th Anniversary Concert 2027 "FU
+ N FUN COOLer" 举办决定！（『ICEx COOLer BOX』会員限定先行
+ 〈抽選〉【会員＋会員】）
+DESCRIPTION:官网原文为「当落・入金期間」，结果公布与
+ 付款为同一时段，见原文。\nhttps://icex.jp/contents/1137619?t
+ ag=all
+URL:https://icex.jp/contents/1137619?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:348903cdd44592ec96d68144@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART:20270331T053000Z
+DTEND:20270331T073000Z
+SUMMARY:[ICEx演出] ICEx 4th Anniversary Concert 2027 "FUN FUN COOLer" 
+ 举办决定！
+LOCATION:Kanadevia Hall
+DESCRIPTION:ICEx 4th Anniversary Concert 2027 "FUN FUN COOLer"の開催
+ が決定しました！\n本日12月12日(土)より『ICEx COOLer BOX
+ 』会員限定先行受付開始！\n会場で皆さんとお会いで
+ きることを楽しみにしております!!!!!!!!\n※重要：お
+ 申込み前に必ずご確認ください。\n▼▼▼▼▼▼▼▼\
+ n【チケットの販売に伴うお願いと注意事項】\n『ICEx 4
+ th Anniversary Concert 2027 "FUN FUN COOLer"』\n【東京】Kanadevia H
+ all\n2027年3月31日(水)\n≪1部≫開場13:30／開演14:30\n≪2部
+ ≫開場17:30／開演18:30\n＜席種・料金・年齢制限＞\n全
+ 席指定席 ￥8\,000 (税込・入場時別途ドリンク代)\n着席
+ 指定席 ￥8\,000 (税込・入場時別途ドリンク代)\n※3歳
+ 以上はチケットが必要\nhttps://icex.jp/contents/1137619?tag=all
+URL:https://icex.jp/contents/1137619?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:a27281bc714ec9f93db592d3@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:[ICEx演出] 舞台『手紙』中村旺太郎 初主演＆ICEx C
+ OOLer BOX中村旺太郎抽选优先申请が决定！
+DESCRIPTION:東野圭吾の傑作小説『手紙』が舞台化！\nICEx 
+ 中村旺太郎が初主演を務め、杉本琢弥さんとのW主演
+ が決定しました！\n強盗殺人事件を起こした兄と、そ
+ の罪によって人生を翻弄される弟の姿を通して、犯罪
+ 加害者の家族が背負う苦悩や、社会に根深く残る差別
+ と偏見、そして家族の絆を描いた傑作小説。\n罪を犯
+ したのは兄。しかし、その罪は何の罪もない弟の進学
+ 、恋愛、就職、結婚にまで影を落としていくーー。\n
+ 「罪を償うとは何か」「加害者の家族は、どこまで責
+ 任を負わなければならないのか」。\n人間の善意と残
+ 酷さを鋭く描く東野圭吾の代表作の一つが、新たな舞
+ 台作品として上演されます。\nぜひ、ご注目ください
+ ！\n【公演概要】\n・公 演 名 ：舞台「手紙」\n・開 
+ 催 期 間 ：2027年7月2日(金)～7月11日(日)\n・劇 場 ：KAAT
+  神奈川芸術劇場〈大スタジオ〉\n（〒231-0023 神奈川県
+ 横浜市中区山下町281）\n・原\nhttps://icex.jp/contents/1121338
+ ?tag=all
+URL:https://icex.jp/contents/1121338?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:da15cefca1dff449c75720e0@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:[ICEx演出] 舞台『手紙』中村旺太郎 初主演＆ICEx C
+ OOLer BOX中村旺太郎抽选优先申请が决定！
+DESCRIPTION:東野圭吾の傑作小説『手紙』が舞台化！\nICEx 
+ 中村旺太郎が初主演を務め、杉本琢弥さんとのW主演
+ が決定しました！\n強盗殺人事件を起こした兄と、そ
+ の罪によって人生を翻弄される弟の姿を通して、犯罪
+ 加害者の家族が背負う苦悩や、社会に根深く残る差別
+ と偏見、そして家族の絆を描いた傑作小説。\n罪を犯
+ したのは兄。しかし、その罪は何の罪もない弟の進学
+ 、恋愛、就職、結婚にまで影を落としていくーー。\n
+ 「罪を償うとは何か」「加害者の家族は、どこまで責
+ 任を負わなければならないのか」。\n人間の善意と残
+ 酷さを鋭く描く東野圭吾の代表作の一つが、新たな舞
+ 台作品として上演されます。\nぜひ、ご注目ください
+ ！\n【公演概要】\n・公 演 名 ：舞台「手紙」\n・開 
+ 催 期 間 ：2027年7月2日(金)～7月11日(日)\n・劇 場 ：KAAT
+  神奈川芸術劇場〈大スタジオ〉\n（〒231-0023 神奈川県
+ 横浜市中区山下町281）\n・原\nhttps://icex.jp/contents/1121338
+ ?tag=all
+URL:https://icex.jp/contents/1121338?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:933db4c6687f174631578296@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:[ICEx演出] 舞台『手紙』中村旺太郎 初主演＆ICEx C
+ OOLer BOX中村旺太郎抽选优先申请が决定！
+DESCRIPTION:東野圭吾の傑作小説『手紙』が舞台化！\nICEx 
+ 中村旺太郎が初主演を務め、杉本琢弥さんとのW主演
+ が決定しました！\n強盗殺人事件を起こした兄と、そ
+ の罪によって人生を翻弄される弟の姿を通して、犯罪
+ 加害者の家族が背負う苦悩や、社会に根深く残る差別
+ と偏見、そして家族の絆を描いた傑作小説。\n罪を犯
+ したのは兄。しかし、その罪は何の罪もない弟の進学
+ 、恋愛、就職、結婚にまで影を落としていくーー。\n
+ 「罪を償うとは何か」「加害者の家族は、どこまで責
+ 任を負わなければならないのか」。\n人間の善意と残
+ 酷さを鋭く描く東野圭吾の代表作の一つが、新たな舞
+ 台作品として上演されます。\nぜひ、ご注目ください
+ ！\n【公演概要】\n・公 演 名 ：舞台「手紙」\n・開 
+ 催 期 間 ：2027年7月2日(金)～7月11日(日)\n・劇 場 ：KAAT
+  神奈川芸術劇場〈大スタジオ〉\n（〒231-0023 神奈川県
+ 横浜市中区山下町281）\n・原\nhttps://icex.jp/contents/1121338
+ ?tag=all
+URL:https://icex.jp/contents/1121338?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:d6d485982dab75a2c5f7232e@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:[ICEx演出] 舞台『手紙』中村旺太郎 初主演＆ICEx C
+ OOLer BOX中村旺太郎抽选优先申请が决定！
+DESCRIPTION:東野圭吾の傑作小説『手紙』が舞台化！\nICEx 
+ 中村旺太郎が初主演を務め、杉本琢弥さんとのW主演
+ が決定しました！\n強盗殺人事件を起こした兄と、そ
+ の罪によって人生を翻弄される弟の姿を通して、犯罪
+ 加害者の家族が背負う苦悩や、社会に根深く残る差別
+ と偏見、そして家族の絆を描いた傑作小説。\n罪を犯
+ したのは兄。しかし、その罪は何の罪もない弟の進学
+ 、恋愛、就職、結婚にまで影を落としていくーー。\n
+ 「罪を償うとは何か」「加害者の家族は、どこまで責
+ 任を負わなければならないのか」。\n人間の善意と残
+ 酷さを鋭く描く東野圭吾の代表作の一つが、新たな舞
+ 台作品として上演されます。\nぜひ、ご注目ください
+ ！\n【公演概要】\n・公 演 名 ：舞台「手紙」\n・開 
+ 催 期 間 ：2027年7月2日(金)～7月11日(日)\n・劇 場 ：KAAT
+  神奈川芸術劇場〈大スタジオ〉\n（〒231-0023 神奈川県
+ 横浜市中区山下町281）\n・原\nhttps://icex.jp/contents/1121338
+ ?tag=all
+URL:https://icex.jp/contents/1121338?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:2ea2db85fdc3040f607e50fb@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:[ICEx演出] 舞台『手紙』中村旺太郎 初主演＆ICEx C
+ OOLer BOX中村旺太郎抽选优先申请が决定！
+DESCRIPTION:東野圭吾の傑作小説『手紙』が舞台化！\nICEx 
+ 中村旺太郎が初主演を務め、杉本琢弥さんとのW主演
+ が決定しました！\n強盗殺人事件を起こした兄と、そ
+ の罪によって人生を翻弄される弟の姿を通して、犯罪
+ 加害者の家族が背負う苦悩や、社会に根深く残る差別
+ と偏見、そして家族の絆を描いた傑作小説。\n罪を犯
+ したのは兄。しかし、その罪は何の罪もない弟の進学
+ 、恋愛、就職、結婚にまで影を落としていくーー。\n
+ 「罪を償うとは何か」「加害者の家族は、どこまで責
+ 任を負わなければならないのか」。\n人間の善意と残
+ 酷さを鋭く描く東野圭吾の代表作の一つが、新たな舞
+ 台作品として上演されます。\nぜひ、ご注目ください
+ ！\n【公演概要】\n・公 演 名 ：舞台「手紙」\n・開 
+ 催 期 間 ：2027年7月2日(金)～7月11日(日)\n・劇 場 ：KAAT
+  神奈川芸術劇場〈大スタジオ〉\n（〒231-0023 神奈川県
+ 横浜市中区山下町281）\n・原\nhttps://icex.jp/contents/1121338
+ ?tag=all
+URL:https://icex.jp/contents/1121338?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:b77e89abd292ddc2909a6482@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:[ICEx演出] 舞台『手紙』中村旺太郎 初主演＆ICEx C
+ OOLer BOX中村旺太郎抽选优先申请が决定！
+DESCRIPTION:東野圭吾の傑作小説『手紙』が舞台化！\nICEx 
+ 中村旺太郎が初主演を務め、杉本琢弥さんとのW主演
+ が決定しました！\n強盗殺人事件を起こした兄と、そ
+ の罪によって人生を翻弄される弟の姿を通して、犯罪
+ 加害者の家族が背負う苦悩や、社会に根深く残る差別
+ と偏見、そして家族の絆を描いた傑作小説。\n罪を犯
+ したのは兄。しかし、その罪は何の罪もない弟の進学
+ 、恋愛、就職、結婚にまで影を落としていくーー。\n
+ 「罪を償うとは何か」「加害者の家族は、どこまで責
+ 任を負わなければならないのか」。\n人間の善意と残
+ 酷さを鋭く描く東野圭吾の代表作の一つが、新たな舞
+ 台作品として上演されます。\nぜひ、ご注目ください
+ ！\n【公演概要】\n・公 演 名 ：舞台「手紙」\n・開 
+ 催 期 間 ：2027年7月2日(金)～7月11日(日)\n・劇 場 ：KAAT
+  神奈川芸術劇場〈大スタジオ〉\n（〒231-0023 神奈川県
+ 横浜市中区山下町281）\n・原\nhttps://icex.jp/contents/1121338
+ ?tag=all
+URL:https://icex.jp/contents/1121338?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:f38b3f75c3a006dddccbd58a@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:[ICEx演出] 舞台『手紙』中村旺太郎 初主演＆ICEx C
+ OOLer BOX中村旺太郎抽选优先申请が决定！
+DESCRIPTION:東野圭吾の傑作小説『手紙』が舞台化！\nICEx 
+ 中村旺太郎が初主演を務め、杉本琢弥さんとのW主演
+ が決定しました！\n強盗殺人事件を起こした兄と、そ
+ の罪によって人生を翻弄される弟の姿を通して、犯罪
+ 加害者の家族が背負う苦悩や、社会に根深く残る差別
+ と偏見、そして家族の絆を描いた傑作小説。\n罪を犯
+ したのは兄。しかし、その罪は何の罪もない弟の進学
+ 、恋愛、就職、結婚にまで影を落としていくーー。\n
+ 「罪を償うとは何か」「加害者の家族は、どこまで責
+ 任を負わなければならないのか」。\n人間の善意と残
+ 酷さを鋭く描く東野圭吾の代表作の一つが、新たな舞
+ 台作品として上演されます。\nぜひ、ご注目ください
+ ！\n【公演概要】\n・公 演 名 ：舞台「手紙」\n・開 
+ 催 期 間 ：2027年7月2日(金)～7月11日(日)\n・劇 場 ：KAAT
+  神奈川芸術劇場〈大スタジオ〉\n（〒231-0023 神奈川県
+ 横浜市中区山下町281）\n・原\nhttps://icex.jp/contents/1121338
+ ?tag=all
+URL:https://icex.jp/contents/1121338?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:e38d78113276d89585c78878@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:[ICEx演出] 舞台『手紙』中村旺太郎 初主演＆ICEx C
+ OOLer BOX中村旺太郎抽选优先申请が决定！
+DESCRIPTION:東野圭吾の傑作小説『手紙』が舞台化！\nICEx 
+ 中村旺太郎が初主演を務め、杉本琢弥さんとのW主演
+ が決定しました！\n強盗殺人事件を起こした兄と、そ
+ の罪によって人生を翻弄される弟の姿を通して、犯罪
+ 加害者の家族が背負う苦悩や、社会に根深く残る差別
+ と偏見、そして家族の絆を描いた傑作小説。\n罪を犯
+ したのは兄。しかし、その罪は何の罪もない弟の進学
+ 、恋愛、就職、結婚にまで影を落としていくーー。\n
+ 「罪を償うとは何か」「加害者の家族は、どこまで責
+ 任を負わなければならないのか」。\n人間の善意と残
+ 酷さを鋭く描く東野圭吾の代表作の一つが、新たな舞
+ 台作品として上演されます。\nぜひ、ご注目ください
+ ！\n【公演概要】\n・公 演 名 ：舞台「手紙」\n・開 
+ 催 期 間 ：2027年7月2日(金)～7月11日(日)\n・劇 場 ：KAAT
+  神奈川芸術劇場〈大スタジオ〉\n（〒231-0023 神奈川県
+ 横浜市中区山下町281）\n・原\nhttps://icex.jp/contents/1121338
+ ?tag=all
+URL:https://icex.jp/contents/1121338?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:e363a43d69de710249bc7338@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:[ICEx演出] 舞台『手紙』中村旺太郎 初主演＆ICEx C
+ OOLer BOX中村旺太郎抽选优先申请が决定！
+DESCRIPTION:東野圭吾の傑作小説『手紙』が舞台化！\nICEx 
+ 中村旺太郎が初主演を務め、杉本琢弥さんとのW主演
+ が決定しました！\n強盗殺人事件を起こした兄と、そ
+ の罪によって人生を翻弄される弟の姿を通して、犯罪
+ 加害者の家族が背負う苦悩や、社会に根深く残る差別
+ と偏見、そして家族の絆を描いた傑作小説。\n罪を犯
+ したのは兄。しかし、その罪は何の罪もない弟の進学
+ 、恋愛、就職、結婚にまで影を落としていくーー。\n
+ 「罪を償うとは何か」「加害者の家族は、どこまで責
+ 任を負わなければならないのか」。\n人間の善意と残
+ 酷さを鋭く描く東野圭吾の代表作の一つが、新たな舞
+ 台作品として上演されます。\nぜひ、ご注目ください
+ ！\n【公演概要】\n・公 演 名 ：舞台「手紙」\n・開 
+ 催 期 間 ：2027年7月2日(金)～7月11日(日)\n・劇 場 ：KAAT
+  神奈川芸術劇場〈大スタジオ〉\n（〒231-0023 神奈川県
+ 横浜市中区山下町281）\n・原\nhttps://icex.jp/contents/1121338
+ ?tag=all
+URL:https://icex.jp/contents/1121338?tag=all
+END:VEVENT
+BEGIN:VEVENT
+UID:3bc94c341194c42504e62140@icex-days
+DTSTAMP:20261224T101147Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:[ICEx演出] 舞台『手紙』中村旺太郎 初主演＆ICEx C
+ OOLer BOX中村旺太郎抽选优先申请が决定！
+DESCRIPTION:東野圭吾の傑作小説『手紙』が舞台化！\nICEx 
+ 中村旺太郎が初主演を務め、杉本琢弥さんとのW主演
+ が決定しました！\n強盗殺人事件を起こした兄と、そ
+ の罪によって人生を翻弄される弟の姿を通して、犯罪
+ 加害者の家族が背負う苦悩や、社会に根深く残る差別
+ と偏見、そして家族の絆を描いた傑作小説。\n罪を犯
+ したのは兄。しかし、その罪は何の罪もない弟の進学
+ 、恋愛、就職、結婚にまで影を落としていくーー。\n
+ 「罪を償うとは何か」「加害者の家族は、どこまで責
+ 任を負わなければならないのか」。\n人間の善意と残
+ 酷さを鋭く描く東野圭吾の代表作の一つが、新たな舞
+ 台作品として上演されます。\nぜひ、ご注目ください
+ ！\n【公演概要】\n・公 演 名 ：舞台「手紙」\n・開 
+ 催 期 間 ：2027年7月2日(金)～7月11日(日)\n・劇 場 ：KAAT
+  神奈川芸術劇場〈大スタジオ〉\n（〒231-0023 神奈川県
+ 横浜市中区山下町281）\n・原\nhttps://icex.jp/contents/1121338
+ ?tag=all
+URL:https://icex.jp/contents/1121338?tag=all
+END:VEVENT
+END:VCALENDAR

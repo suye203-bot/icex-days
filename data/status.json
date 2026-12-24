@@ -1,0 +1,125 @@
+{
+  "sources": [
+    {
+      "id": "icex_news",
+      "name": "ICEx 官网 NEWS",
+      "status": "partial",
+      "last_success": "2026-12-24T19:11:47.356195+09:00",
+      "last_attempt": "2026-12-24T19:11:47.356195+09:00",
+      "error": "icex-1139360: detail body empty",
+      "count": 85,
+      "url": "https://icex.jp/contents/news",
+      "note": "分页 9 页，85 条（2026-09-25 起）；详情新抓 79、复用旧正文 0、上限 80；详情失败 1 条"
+    },
+    {
+      "id": "icex_schedule",
+      "name": "ICEx 官网 SCHEDULE",
+      "status": "ok",
+      "last_success": "2026-12-24T19:11:47.356195+09:00",
+      "last_attempt": "2026-12-24T19:11:47.356195+09:00",
+      "error": null,
+      "count": 226,
+      "url": "https://icex.jp/calendar",
+      "note": "2026-09 至 2027-06，成功 10/10 个月，共 226 条；未来演出/活动详情补全 31 条；其余日历正文为官网截断版，完整信息见详情链接"
+    },
+    {
+      "id": "watch_dunk-showcase-2027",
+      "name": "D.U.N.K. Showcase in Ariake Arena 2027 官网（重点关注）",
+      "status": "ok",
+      "last_success": "2026-12-24T19:11:47.356195+09:00",
+      "last_attempt": "2026-12-24T19:11:47.356195+09:00",
+      "error": null,
+      "count": 1,
+      "url": "https://dunk.dance/",
+      "note": "ICEx 已在名单中；关键词命中：ICEx；与上次无变化/首次记录；出演日与票务未公布字段保持待确认"
+    },
+    {
+      "id": "youtube_icex_official",
+      "name": "YouTube @ICEx_official",
+      "status": "ok",
+      "last_success": "2026-12-24T19:11:47.356195+09:00",
+      "last_attempt": "2026-12-24T19:11:47.356195+09:00",
+      "error": null,
+      "count": 15,
+      "url": "https://www.youtube.com/@ICEx_official",
+      "note": "channel_id=UCaECJ9b6x5RcE2qRbMD5sgQ，RSS 15 条"
+    },
+    {
+      "id": "youtube_icextube",
+      "name": "YouTube @ICExTube（ICExかいとうちゅーぶ）",
+      "status": "ok",
+      "last_success": "2026-12-24T19:11:47.356195+09:00",
+      "last_attempt": "2026-12-24T19:11:47.356195+09:00",
+      "error": null,
+      "count": 15,
+      "url": "https://www.youtube.com/@ICExTube",
+      "note": "channel_id=UCWR2Ho4p6jeOyNndvPtDrgQ，RSS 15 条"
+    },
+    {
+      "id": "ebidan",
+      "name": "EBiDAN 官网",
+      "status": "ok",
+      "last_success": "2026-12-24T19:11:47.356195+09:00",
+      "last_attempt": "2026-12-24T19:11:47.356195+09:00",
+      "error": null,
+      "count": 9,
+      "url": "https://ebidan.jp/news/list/1/4/?tag=",
+      "note": "ebidan.jp 新闻列表 3 页，ICEx 相关 9 条（与官网同标题者合并来源）；post.ebidan.jp 为联系表单非新闻站"
+    },
+    {
+      "id": "x",
+      "name": "X @icex_official",
+      "status": "link_only",
+      "last_success": null,
+      "last_attempt": "2026-12-24T19:11:47.356195+09:00",
+      "error": null,
+      "count": 0,
+      "url": "https://twitter.com/icex_official",
+      "note": "无公开免费 API 且抓取受限，仅提供官方入口。预留 X_BEARER_TOKEN，配置后仍需另行实现 API 抓取。"
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram @icex_official_",
+      "status": "link_only",
+      "last_success": null,
+      "last_attempt": "2026-12-24T19:11:47.356195+09:00",
+      "error": null,
+      "count": 0,
+      "url": "https://www.instagram.com/icex_official_",
+      "note": "需登录/Graph API 授权，仅提供官方入口。预留 INSTAGRAM_ACCESS_TOKEN。"
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok @icex_official",
+      "status": "link_only",
+      "last_success": null,
+      "last_attempt": "2026-12-24T19:11:47.356195+09:00",
+      "error": null,
+      "count": 0,
+      "url": "https://www.tiktok.com/@icex_official",
+      "note": "无公开抓取接口，仅提供官方入口。预留 TIKTOK_ACCESS_TOKEN。"
+    },
+    {
+      "id": "cooler_box",
+      "name": "ICEx COOLer BOX（官方 FC）",
+      "status": "link_only",
+      "last_success": null,
+      "last_attempt": "2026-12-24T19:11:47.356195+09:00",
+      "error": null,
+      "count": 0,
+      "url": "https://icex.jp/about/membership",
+      "note": "会员限定内容需登录，不抓取、不转载，仅提供官方入口。官网 NEWS 中 FC 分类公告会正常抓取。"
+    },
+    {
+      "id": "line",
+      "name": "LINE 公式アカウント",
+      "status": "link_only",
+      "last_success": null,
+      "last_attempt": "2026-12-24T19:11:47.356195+09:00",
+      "error": null,
+      "count": 0,
+      "url": "https://page.line.me/icex_official",
+      "note": "LINE 官方账号无公开内容抓取接口，仅提供官方入口。"
+    }
+  ]
+}

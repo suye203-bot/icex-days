@@ -1,0 +1,723 @@
+{
+  "items": [
+    {
+      "id": "ticket-icex-1115542",
+      "title_ja": "タイトル: 第6回EBiDAN大運動会『スポーツマンヒップ！』追加出演者のお知らせ/チケットトレード情報",
+      "title_zh": "タイトル: 第6回EBiDAN大運動会『スポーツマンヒップ！』追加出演者の通知/门票转票信息",
+      "event_date": "2026-10-12",
+      "event_dates": [
+        "2026-10-12"
+      ],
+      "city": "千葉",
+      "venue": "LaLa arena TOKYO-BAY",
+      "doors_jst": "2026-10-12T16:30:00+09:00",
+      "starts_jst": "2026-10-12T17:30:00+09:00",
+      "icex_dates": [],
+      "event_type": "event",
+      "other_artists": [],
+      "seats": [],
+      "platforms": [
+        "EBiDAN OFFICIAL APP（电子票）",
+        "ICEx COOLer BOX（FC）"
+      ],
+      "stages": [
+        {
+          "name": "実施方法:チケプラTrade（毎日抽選型）",
+          "type": "lottery",
+          "apply_start": "2026-10-07T18:00:00+09:00",
+          "apply_end": null,
+          "result_at": null,
+          "payment_deadline": null,
+          "ticket_claim_at": null,
+          "url": null,
+          "notes": null
+        }
+      ],
+      "requirements": {
+        "membership": "・各ファンクラブ会員/スターダストチャンネル会員限定先行",
+        "phone_jp": null,
+        "id_check": true,
+        "overseas": null,
+        "companion": null,
+        "max_per_person": null
+      },
+      "url": "https://icex.jp/contents/1115542?tag=all",
+      "notes_ja": "第6回EBiDAN大運動会『スポーツマンヒップ！』につきまして、ICEx志賀李玖・阿久根温世の追加出演が決定いたしました！\nまた、10月7日(水) 18:00よりチケットトレードの実施が決定いたしました。\nチケットをお持ちでご来場ができなくなってしまった方、またチケット購入をご希望の方はこちらをご利用ください。\nトレードへの出品、お申込みの際は必ず下記詳細をご確認のうえ、お申込みください。\n<チケットトレード詳細>\n実施方法:チケプラTrade（毎日抽選型）\n受付期間:2026年10月7日(水)18:00～公演日前日11:59まで\n▼チケットトレード対象先行\n以下の先行受付でご購入されたチケットが対象となります。\nその他の受付でご購入されたチケットは対象外となりますので、あらかじめご了承ください。\n・各ファンクラブ会員/スターダストチャンネル会員限定先行\n・EBiDAN先行\n★各ファンクラ",
+      "source": "icex_news"
+    },
+    {
+      "id": "ticket-icex-1139275",
+      "title_ja": "【大阪】12月20日(日)開催『ICEx COOLer WORLD Vol.3』会場限定抽選会実施のお知らせ",
+      "title_zh": "【大阪】12月20日(日)举办『ICEx COOLer WORLD Vol.3』会场限定抽选会实施の通知",
+      "event_date": "2026-12-18",
+      "event_dates": [
+        "2026-12-18",
+        "2026-12-20"
+      ],
+      "city": "大阪",
+      "venue": "森ノ宮ピロティホール",
+      "doors_jst": "2026-12-18T14:00:00+09:00",
+      "starts_jst": "2026-12-18T15:00:00+09:00",
+      "icex_dates": [
+        "2026-12-18",
+        "2026-12-20"
+      ],
+      "event_type": "concert",
+      "other_artists": [],
+      "seats": [],
+      "platforms": [],
+      "stages": [],
+      "requirements": {
+        "membership": null,
+        "phone_jp": null,
+        "id_check": true,
+        "overseas": null,
+        "companion": null,
+        "max_per_person": null
+      },
+      "url": "https://icex.jp/contents/1139275?tag=all",
+      "notes_ja": "12月20日(日)開催『ICEx COOLer WORLD Vol.3』大阪公演にて、対象商品をご予約いただくとバックステージご招待などが当たる抽選会を開催します！\n※ご予約抽選受付は、『ICEx COOLer WORLD Vol.3』大阪公演のチケットをお持ちのご本人様のみとさせていただきます。\n※A賞「バックステージご招待」にご当選された方は、ご本人確認（写真付き身分証明書のご提示、連絡先、座席番号の確認）がございますのでご了承ください。\n【ニコニコニコイチ抽選会】\n＜抽選会内容＞\nA賞：バックステージご招待／最大５名様 ※2部公演終了後に実施\nB賞：直筆サイン入りB3ソロポスター8名様（ソロ8種よりランダム1枚）\nC賞：トレカ（まれにICExのメンバーの直筆コメント入り！)\n＜対象商品＞\n2027年1月20日発売\n「ニコニコニコイチ」\n通常盤(CD)：NCS-3087 1,650円(",
+      "source": "icex_news"
+    },
+    {
+      "id": "ticket-merged-05719379d2",
+      "title_ja": "「ICEx COOLer WORLD Vol.3」チケットトレード実施のお知らせ",
+      "title_zh": "「ICEx COOLer WORLD Vol.3」门票转票实施の通知",
+      "event_date": "2026-12-20",
+      "event_dates": [
+        "2026-12-20",
+        "2027-01-05",
+        "2027-01-06"
+      ],
+      "city": "大阪・東京",
+      "venue": "森ノ宮ピロティホール / EX THEATER ROPPONGI",
+      "doors_jst": "2026-12-20T14:00:00+09:00",
+      "starts_jst": "2026-12-20T15:00:00+09:00",
+      "icex_dates": [
+        "2026-12-20",
+        "2027-01-05",
+        "2027-01-06"
+      ],
+      "event_type": "concert",
+      "other_artists": [],
+      "seats": [
+        {
+          "name": "全席指定席",
+          "price": 7500
+        }
+      ],
+      "platforms": [
+        "キョードー",
+        "EBiDAN OFFICIAL APP（电子票）",
+        "ICEx COOLer BOX（FC）"
+      ],
+      "stages": [],
+      "requirements": {
+        "membership": "・「ICEx COOLer BOX」会員限定先行",
+        "phone_jp": null,
+        "id_check": true,
+        "overseas": null,
+        "companion": "本トレードは会員限定での実施となり、お申込代表者様・同行者様ともに、各公演の「会員登録期限（23:59）」時点で『ICEx COOLer BOX』またはICExメンバーいずれかの『＋KIRARI』会員の方のみ対象です。",
+        "max_per_person": null
+      },
+      "url": "https://icex.jp/contents/1134789?tag=all",
+      "notes_ja": "「ICEx COOLer WORLD Vol.3」のチケットトレードが決定いたしました。\nチケットをお持ちでご来場ができなくなってしまった方、またチケット購入をご希望の方はこちらをご利用ください。\nチケットの転売・譲渡は営利目的に限らず、定価での転売や金銭の発生しない受け渡しも含めて一切禁止です。\nチケットをお持ちで、ご来場ができなくなってしまった方は必ず公式トレードをご利用ください。\nトレードへの出品、お申込みの際は必ず下記詳細をご確認のうえ、お申込みください。\n入場時に「デジタル会員証」の確認と、ご本人様確認を実施いたします。\n必ず、「デジタル会員証」の提示と顔写真付き本人確認書類（コピー不可・原本のみ有効・期限切れ無効）のご持参をお願いいたします。\n確認ができない場合は、ご入場をお断りする場合がございます。\n※重要：お申込み前に必ずご確認ください。\n▼▼▼▼▼▼▼▼\n【ご本人確認に関",
+      "source": "icex_news"
+    },
+    {
+      "id": "ticket-icex-1126200",
+      "title_ja": "「ICEx COOLer WORLD Vol.3」〈追加公演〉SOLD OUT！",
+      "title_zh": "「ICEx COOLer WORLD Vol.3」〈追加公演〉SOLD OUT！",
+      "event_date": "2027-01-05",
+      "event_dates": [
+        "2027-01-05"
+      ],
+      "city": "東京",
+      "venue": "EX THEATER ROPPONGI",
+      "doors_jst": "2027-01-05T14:00:00+09:00",
+      "starts_jst": "2027-01-05T15:00:00+09:00",
+      "icex_dates": [
+        "2027-01-05"
+      ],
+      "event_type": "concert",
+      "other_artists": [],
+      "seats": [],
+      "platforms": [],
+      "stages": [],
+      "requirements": {
+        "membership": null,
+        "phone_jp": null,
+        "id_check": true,
+        "overseas": null,
+        "companion": null,
+        "max_per_person": null
+      },
+      "url": "https://icex.jp/contents/1126200?tag=all",
+      "notes_ja": "「ICEx COOLer WORLD Vol.3」〈追加公演〉のチケットが好評につき完売いたしました！\nたくさんのお申込みありがとうございました。\n『ICEx COOLer WORLD Vol.3 』〈追加公演〉THANK YOU SOLD OUT!!!!!!!!\n【東京】EX THEATER ROPPONGI\n2027年1月5日(火) 開場 14:00 / 開演 15:00\n★ご来場いただくお客様へ\n※重要：ご来場前に必ずご確認ください。\n【チケットの販売に伴うお願いと注意事項】\nhttps://icex.jp/contents/1102114\n【ご本人確認に関するご案内】\nhttps://icex.jp/contents/1102113",
+      "source": "icex_news"
+    },
+    {
+      "id": "ticket-merged-fe3fde78b6",
+      "title_ja": "「ICEx COOLer WORLD Vol.3」最新チケット情報",
+      "title_zh": "「ICEx COOLer WORLD Vol.3」最新门票信息",
+      "event_date": "2027-01-05",
+      "event_dates": [
+        "2027-01-05"
+      ],
+      "city": "東京",
+      "venue": "EX THEATER ROPPONGI",
+      "doors_jst": "2027-01-05T14:00:00+09:00",
+      "starts_jst": "2027-01-05T15:00:00+09:00",
+      "icex_dates": [
+        "2027-01-05"
+      ],
+      "event_type": "concert",
+      "other_artists": [],
+      "seats": [
+        {
+          "name": "全席指定席",
+          "price": 7500
+        }
+      ],
+      "platforms": [
+        "ローソンチケット（Lawson Ticket）",
+        "EBiDAN OFFICIAL APP（电子票）",
+        "ICEx COOLer BOX（FC）"
+      ],
+      "stages": [
+        {
+          "name": "『ICEx COOLer BOX』会員限定先行〈抽選〉【会員＋会員】",
+          "type": "lottery",
+          "apply_start": "2026-10-14T18:00:00+09:00",
+          "apply_end": "2026-10-18T23:59:00+09:00",
+          "result_at": "2026-10-24T14:00:00+09:00",
+          "payment_deadline": "2026-10-27T23:59:00+09:00",
+          "ticket_claim_at": null,
+          "url": null,
+          "notes": "官网原文为「当落・入金期間」，结果公布与付款为同一时段，见原文。"
+        },
+        {
+          "name": "ICEx『＋KIRARI』会員限定先行〈抽選〉【会員＋会員】",
+          "type": "lottery",
+          "apply_start": "2026-10-24T18:00:00+09:00",
+          "apply_end": "2026-10-28T23:59:00+09:00",
+          "result_at": "2026-11-03T14:00:00+09:00",
+          "payment_deadline": "2026-11-06T23:59:00+09:00",
+          "ticket_claim_at": null,
+          "url": null,
+          "notes": "官网原文为「当落・入金期間」，结果公布与付款为同一时段，见原文。"
+        }
+      ],
+      "requirements": {
+        "membership": "本日10月24日(土)18:00より、「ICEx COOLer WORLD Vol.3」〈追加公演〉の『＋KIRARI』会員限定先行の受付開始！",
+        "phone_jp": null,
+        "id_check": true,
+        "overseas": null,
+        "companion": "※今回の受付は、お申込代表者様、同行者様ともにICExのメンバーいずれかの『+KIRARI』会員であることが条件です。",
+        "max_per_person": 2
+      },
+      "url": "https://icex.jp/contents/1121241?tag=all",
+      "notes_ja": "ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n【ローソンチケットよりお知らせ】\nPHP関連の対策に伴い、メール配信に関しては、一部メンテナンスを引き続き実施しております。\n【抽選結果の確認方法】\n抽選結果等のご案内メールが届かない場合は、マイページにてご確認くださいますようお願いいたします。\n■マイページの確認方法については、下記FAQをご覧ください。\nhttps://faq.l-tike.com/--672b3427dd79e62e33182bb4\nお客様にはご不便、ご迷惑をおかけいたしますが、何卒ご理解とご協力を賜りますようお願い申し上げます。\nーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー\n本日10月24日(土)18:00より、「ICEx COOLer WORLD Vol.3」〈追加公演〉の『＋KIRARI』会員限定先行の受付開始！\n会場で皆さんとお",
+      "source": "icex_news"
+    },
+    {
+      "id": "ticket-icex-1138656",
+      "title_ja": "ICEx「ニコニコニコイチ」発売記念スペシャルフリーライブ お台場特設会場 Sエリア・観覧エリア・チケットに関する注意事項",
+      "title_zh": "ICEx「ニコニコニコイチ」发行纪念スペシャルフリーライブ お台場特設会场 Sエリア・観覧エリア・门票に関する注意事项",
+      "event_date": "2027-01-20",
+      "event_dates": [
+        "2027-01-20"
+      ],
+      "city": null,
+      "venue": null,
+      "doors_jst": null,
+      "starts_jst": null,
+      "icex_dates": [],
+      "event_type": "event",
+      "other_artists": [],
+      "seats": [],
+      "platforms": [
+        "ローソンチケット（Lawson Ticket）",
+        "VICTOR ONLINE STORE",
+        "ICEx COOLer BOX（FC）"
+      ],
+      "stages": [],
+      "requirements": {
+        "membership": "本日より『ICEx COOLer BOX』会員限定Sエリア抽選受付開始。",
+        "phone_jp": null,
+        "id_check": null,
+        "overseas": "また、「データ通信専用端末」および「データ通信でご利用の電話番号(国内・海外共に)」、「海外製の携帯端末」および「海外の電話番号」も動作保証対象外となります。",
+        "companion": null,
+        "max_per_person": null
+      },
+      "url": "https://icex.jp/contents/1138656?tag=all",
+      "notes_ja": "1月20日（水）に 「ニコニコニコイチ」発売記念スペシャルフリーライブ がお台場青海地区P区画にて開催決定！\n本日より『ICEx COOLer BOX』会員限定Sエリア抽選受付開始。\nみなさまのご来場をお待ちしております。\n＜『ICEx COOLer BOX』会員限定 CD予約「Sエリア」抽選受付＞\nVICTOR ONLINE STOREにて、下記期間中に対象商品をご予約いただき、シリアル応募をいただいた『ICEx COOLer BOX』会員の方の中から抽選で「Sエリア」へご招待いたします。\n◆対象商品\nICEx「ニコニコニコイチ」\n・通常盤(CD)：NCS-3087 1,650円(税込)\n・完全生産限定ソロ盤(CD)：NZS-1079~1086 1,950円(税込)\n※対象商品1枚のご予約につき、1口応募となります。\n※上記と異なる品番の商品は対象外となります。\n※CD内にイベント応募抽",
+      "source": "icex_news"
+    },
+    {
+      "id": "ticket-merged-6c02e386b4",
+      "title_ja": "ICEx Fifth Concert Tour 2027 ''NICOx LAND'' SOLD OUT！",
+      "title_zh": "ICEx Fifth Concert Tour 2027 ''NICOx LAND'' SOLD OUT！",
+      "event_date": "2027-02-11",
+      "event_dates": [
+        "2027-02-11",
+        "2027-02-12",
+        "2027-03-26",
+        "2027-03-27",
+        "2027-04-18",
+        "2027-04-19",
+        "2027-04-29"
+      ],
+      "city": "愛知・宮城・兵庫・東京",
+      "venue": "一宮市民会館 / 仙台サンプラザ / 神戸国際会館 / 東京ガーデンシアター",
+      "doors_jst": "2027-02-11T17:00:00+09:00",
+      "starts_jst": "2027-02-11T18:00:00+09:00",
+      "icex_dates": [
+        "2027-02-11",
+        "2027-02-12",
+        "2027-03-26",
+        "2027-03-27",
+        "2027-04-18",
+        "2027-04-19",
+        "2027-04-29"
+      ],
+      "event_type": "concert",
+      "other_artists": [],
+      "seats": [
+        {
+          "name": "全席指定席",
+          "price": 9800
+        },
+        {
+          "name": "注釈付指定席",
+          "price": 9800
+        },
+        {
+          "name": "立ち位置指定",
+          "price": 9300
+        },
+        {
+          "name": "立見",
+          "price": 9300
+        }
+      ],
+      "platforms": [
+        "ローソンチケット（Lawson Ticket）",
+        "キョードー",
+        "EBiDAN OFFICIAL APP（电子票）",
+        "ICEx COOLer BOX（FC）"
+      ],
+      "stages": [
+        {
+          "name": "『ICEx COOLer BOX』会員2次先行〈抽選〉【会員＋非会員】",
+          "type": "lottery",
+          "apply_start": "2026-10-30T19:00:00+09:00",
+          "apply_end": "2026-11-08T23:59:00+09:00",
+          "result_at": "2026-11-13T14:00:00+09:00",
+          "payment_deadline": "2026-11-16T23:59:00+09:00",
+          "ticket_claim_at": null,
+          "url": null,
+          "notes": "官网原文为「当落・入金期間」，结果公布与付款为同一时段，见原文。"
+        },
+        {
+          "name": "ICEx『＋KIRARI』会員先行〈抽選〉【会員＋非会員】",
+          "type": "lottery",
+          "apply_start": "2026-11-13T19:00:00+09:00",
+          "apply_end": "2026-11-23T23:59:00+09:00",
+          "result_at": "2026-11-28T14:00:00+09:00",
+          "payment_deadline": "2026-12-01T23:59:00+09:00",
+          "ticket_claim_at": null,
+          "url": null,
+          "notes": "官网原文为「当落・入金期間」，结果公布与付款为同一时段，见原文。"
+        },
+        {
+          "name": "ローソンチケット プレリクエスト先行受付〈抽選〉",
+          "type": "lottery",
+          "apply_start": "2026-11-28T14:00:00+09:00",
+          "apply_end": "2026-12-06T23:59:00+09:00",
+          "result_at": "2026-12-11T14:00:00+09:00",
+          "payment_deadline": "2026-12-14T23:59:00+09:00",
+          "ticket_claim_at": null,
+          "url": "https://l-tike.com/icex",
+          "notes": "官网原文为「当落・入金期間」，结果公布与付款为同一时段，见原文。"
+        }
+      ],
+      "requirements": {
+        "membership": "※今回の受付は、お申込代表者様がオフィシャルファンクラブ『ICEx COOLer BOX』会員であることが条件です。",
+        "phone_jp": null,
+        "id_check": null,
+        "overseas": null,
+        "companion": "※2枚以上お申込みの場合、同行者の方が非会員でもお申込み可能です。",
+        "max_per_person": 2
+      },
+      "url": "https://icex.jp/contents/1139793?tag=all",
+      "notes_ja": "「ICEx Fifth Concert Tour 2027 ''NICOx LAND''」のチケットが好評につき完売いたしました！\nたくさんのお申込みありがとうございました。\n『ICEx Fifth Concert Tour 2027 ''NICOx LAND''』 THANK YOU SOLD OUT!!!!!!!!\n【愛知】一宮市民会館\n2027年2月11日(木祝) 開場17:00／開演18:00\n2027年2月12日(金)\n≪1部≫開場12:30／開演13:30\n≪2部≫開場16:30／開演17:30\n【宮城】仙台サンプラザ\n2027年3月26日(金) 開場17:00／開演18:00\n2027年3月27日(土)\n≪1部≫開場12:30／開演13:30\n≪2部≫開場16:30／開演17:30\n【兵庫】神戸国際会館\n2027年4月18日(日) 開場17:00／開演18:00\n2027年4",
+      "source": "icex_news"
+    },
+    {
+      "id": "ticket-icex-1120915",
+      "title_ja": "『聖剣伝説3 TRIALS of MANA THE STAGE 再演』ICEx COOLer BOX阿久根温世抽選先行、ICEx COOLer BOX山本龍人抽選先行受付が決定！",
+      "title_zh": "『聖剣伝説3 TRIALS of MANA THE STAGE 再演』ICEx COOLer BOX阿久根温世抽选优先、ICEx COOLer BOX山本龍人抽选优先申请が决定！",
+      "event_date": "2027-02-26",
+      "event_dates": [
+        "2027-02-26",
+        "2027-02-27",
+        "2027-02-28",
+        "2027-03-01",
+        "2027-03-02",
+        "2027-03-03",
+        "2027-03-04",
+        "2027-03-06",
+        "2027-03-07",
+        "2027-03-12",
+        "2027-03-13",
+        "2027-03-14"
+      ],
+      "city": null,
+      "venue": null,
+      "doors_jst": null,
+      "starts_jst": null,
+      "icex_dates": [],
+      "event_type": "event",
+      "other_artists": [],
+      "seats": [],
+      "platforms": [
+        "キョードー",
+        "ICEx COOLer BOX（FC）"
+      ],
+      "stages": [
+        {
+          "name": "受付詳細",
+          "type": "other",
+          "apply_start": "2026-10-26T12:00:00+09:00",
+          "apply_end": "2026-11-02T18:00:00+09:00",
+          "result_at": null,
+          "payment_deadline": null,
+          "ticket_claim_at": null,
+          "url": null,
+          "notes": null
+        },
+        {
+          "name": "【一般発売日】 2026年12月20日（日）10:00〜",
+          "type": "general",
+          "apply_start": "2026-12-20T10:00:00+09:00",
+          "apply_end": null,
+          "result_at": null,
+          "payment_deadline": null,
+          "ticket_claim_at": null,
+          "url": null,
+          "notes": null
+        }
+      ],
+      "requirements": {
+        "membership": null,
+        "phone_jp": null,
+        "id_check": null,
+        "overseas": null,
+        "companion": null,
+        "max_per_person": 4
+      },
+      "url": "https://icex.jp/contents/1120915?tag=all",
+      "notes_ja": "2025年3月・4月に東京・大阪で上演し、話題を呼んだ『聖剣伝説3 TRIALS of MANA THE STAGE』の再演が決定！\nそして前回に引き続き、阿久根温世・山本龍人の出演も決定しました！\n「聖剣伝説」シリーズの3作目として1995年に発売されたアクションRPG『聖剣伝説3』。\n『聖剣伝説3 TRIALS of MANA（トライアルズ オブ マナ）』は、グラフィックの向上、キャラクターのボイス対応、アレンジ楽曲の収録に加え、\n新要素が加わった成長システム、エンディング後に体験できる追加エピソードなど、『聖剣伝説3』を現代向けにフルリメイクされた。\nマナの力を利用し世界征服をたくらむ勢力の争いに巻き込まれながら、必死に運命に抗う若者たちの旅立と試練の物語が、鮮やかに生まれ変わる。\n世界累計出荷・DL販売本数100万本を突破した超人気作！\nそれぞれの運命、それぞれの選択。運命に翻弄さ",
+      "source": "icex_news"
+    },
+    {
+      "id": "ticket-icex-1126860",
+      "title_ja": "『聖剣伝説3 TRIALS of MANA THE STAGE 再演』ICEx COOLer BOX阿久根温世・山本龍人2次先行受付が決定！",
+      "title_zh": "『聖剣伝説3 TRIALS of MANA THE STAGE 再演』ICEx COOLer BOX阿久根温世・山本龍人2次优先申请が决定！",
+      "event_date": "2027-02-26",
+      "event_dates": [
+        "2027-02-26",
+        "2027-02-27",
+        "2027-02-28",
+        "2027-03-01",
+        "2027-03-02",
+        "2027-03-03",
+        "2027-03-04",
+        "2027-03-06",
+        "2027-03-07",
+        "2027-03-12",
+        "2027-03-13",
+        "2027-03-14"
+      ],
+      "city": null,
+      "venue": null,
+      "doors_jst": null,
+      "starts_jst": null,
+      "icex_dates": [],
+      "event_type": "event",
+      "other_artists": [],
+      "seats": [],
+      "platforms": [
+        "キョードー",
+        "ICEx COOLer BOX（FC）"
+      ],
+      "stages": [
+        {
+          "name": "受付詳細",
+          "type": "other",
+          "apply_start": "2026-11-13T12:00:00+09:00",
+          "apply_end": "2026-11-17T18:00:00+09:00",
+          "result_at": null,
+          "payment_deadline": null,
+          "ticket_claim_at": null,
+          "url": null,
+          "notes": null
+        },
+        {
+          "name": "【一般発売日】 2026年12月20日（日）10:00〜",
+          "type": "general",
+          "apply_start": "2026-12-20T10:00:00+09:00",
+          "apply_end": null,
+          "result_at": null,
+          "payment_deadline": null,
+          "ticket_claim_at": null,
+          "url": null,
+          "notes": null
+        }
+      ],
+      "requirements": {
+        "membership": null,
+        "phone_jp": null,
+        "id_check": null,
+        "overseas": null,
+        "companion": null,
+        "max_per_person": 4
+      },
+      "url": "https://icex.jp/contents/1126860?tag=all",
+      "notes_ja": "『聖剣伝説3 TRIALS of MANA THE STAGE 再演』 ソロビジュアル情報解禁！\nそして、阿久根温世・山本龍人のICEx COOLer BOX2次抽選先行が決定！\n「聖剣伝説」シリーズの3作目として1995年に発売されたアクションRPG『聖剣伝説3』。\n『聖剣伝説3 TRIALS of MANA（トライアルズ オブ マナ）』は、グラフィックの向上、キャラクターのボイス対応、アレンジ楽曲の収録に加え、\n新要素が加わった成長システム、エンディング後に体験できる追加エピソードなど、『聖剣伝説3』を現代向けにフルリメイクされた。\nマナの力を利用し世界征服をたくらむ勢力の争いに巻き込まれながら、必死に運命に抗う若者たちの旅立と試練の物語が、鮮やかに生まれ変わる。\n世界累計出荷・DL販売本数100万本を突破した超人気作！\nそれぞれの運命、それぞれの選択。運命に翻弄される6人の、マナの剣",
+      "source": "icex_news"
+    },
+    {
+      "id": "ticket-watch-dunk-showcase-2027",
+      "title_ja": "D.U.N.K. Showcase in Ariake Arena 2027",
+      "title_zh": "D.U.N.K. Showcase in Ariake Arena 2027（重点关注）",
+      "event_date": "2027-03-20",
+      "event_dates": [
+        "2027-03-20",
+        "2027-03-21",
+        "2027-03-22"
+      ],
+      "city": "東京",
+      "venue": "有明アリーナ",
+      "doors_jst": null,
+      "starts_jst": null,
+      "icex_dates": [],
+      "event_type": "festival",
+      "other_artists": [
+        ".ENDRECHERI.",
+        "Aile The Shota",
+        "Ayumu Imazu",
+        "BE:FIRST",
+        "DXTEEN",
+        "KO1KEYZ",
+        "MAZZEL",
+        "ONE N' ONLY",
+        "ONE OR EIGHT",
+        "s**t kingz",
+        "ShowMinorSavage",
+        "SKY-HI",
+        "STARGLOW",
+        "SUPER★DRAGON",
+        "WATWING",
+        "龍宮城"
+      ],
+      "seats": [],
+      "platforms": [],
+      "stages": [],
+      "requirements": {
+        "membership": null,
+        "phone_jp": null,
+        "id_check": null,
+        "overseas": null,
+        "companion": null,
+        "max_per_person": null
+      },
+      "url": "https://dunk.dance/",
+      "notes_ja": "D.U.N.K. Showcase in Ariake Arena 2027 | 2027.3.20-22\n出演者第3弾発表！！\nダンス＆ボーカルプロジェクト\nDance Universe Never Killed\nD.U.N.K.は\n2027年、ついに第5章 へ！\n「D.U.N.K. Showcase 2027」\n2027年3月20日（土）〜22日（月・祝）\n有明アリーナにて3DAYS開催が決定！！\nARTIST\n©UNIVERSAL SIGMA _ LAPONE ENTERTAINMENT\n©LAPONE ENTERTAINMENT\nand more...\n@dunk_dance\n@dunk_dance\n× D.U.N.K.\n主催 ： 「D.U.N.K. Showcase」製作委員会",
+      "source": "watch_dunk-showcase-2027"
+    },
+    {
+      "id": "ticket-icex-1137619",
+      "title_ja": "ICEx 4th Anniversary Concert 2027 \"FUN FUN COOLer\" 開催決定！",
+      "title_zh": "ICEx 4th Anniversary Concert 2027 \"FUN FUN COOLer\" 举办决定！",
+      "event_date": "2027-03-31",
+      "event_dates": [
+        "2027-03-31"
+      ],
+      "city": "東京",
+      "venue": "Kanadevia Hall",
+      "doors_jst": "2027-03-31T13:30:00+09:00",
+      "starts_jst": "2027-03-31T14:30:00+09:00",
+      "icex_dates": [
+        "2027-03-31"
+      ],
+      "event_type": "concert",
+      "other_artists": [],
+      "seats": [
+        {
+          "name": "全席指定席",
+          "price": 8000
+        },
+        {
+          "name": "着席指定席",
+          "price": 8000
+        }
+      ],
+      "platforms": [
+        "ローソンチケット（Lawson Ticket）",
+        "EBiDAN OFFICIAL APP（电子票）",
+        "ICEx COOLer BOX（FC）"
+      ],
+      "stages": [
+        {
+          "name": "『ICEx COOLer BOX』会員限定先行〈抽選〉【会員＋会員】",
+          "type": "lottery",
+          "apply_start": "2026-12-12T17:00:00+09:00",
+          "apply_end": "2026-12-21T23:59:00+09:00",
+          "result_at": "2026-12-26T14:00:00+09:00",
+          "payment_deadline": "2026-12-29T23:59:00+09:00",
+          "ticket_claim_at": null,
+          "url": null,
+          "notes": "官网原文为「当落・入金期間」，结果公布与付款为同一时段，见原文。"
+        }
+      ],
+      "requirements": {
+        "membership": "本日12月12日(土)より『ICEx COOLer BOX』会員限定先行受付開始！",
+        "phone_jp": null,
+        "id_check": null,
+        "overseas": null,
+        "companion": "今回の受付は、お申込代表者様、同行様ともにオフィシャルファンクラブ『ICEx COOLer BOX』会員であることが条件です。",
+        "max_per_person": 4
+      },
+      "url": "https://icex.jp/contents/1137619?tag=all",
+      "notes_ja": "ICEx 4th Anniversary Concert 2027 \"FUN FUN COOLer\"の開催が決定しました！\n本日12月12日(土)より『ICEx COOLer BOX』会員限定先行受付開始！\n会場で皆さんとお会いできることを楽しみにしております!!!!!!!!\n※重要：お申込み前に必ずご確認ください。\n▼▼▼▼▼▼▼▼\n【チケットの販売に伴うお願いと注意事項】\n『ICEx 4th Anniversary Concert 2027 \"FUN FUN COOLer\"』\n【東京】Kanadevia Hall\n2027年3月31日(水)\n≪1部≫開場13:30／開演14:30\n≪2部≫開場17:30／開演18:30\n＜席種・料金・年齢制限＞\n全席指定席 ￥8,000 (税込・入場時別途ドリンク代)\n着席指定席 ￥8,000 (税込・入場時別途ドリンク代)\n※3歳以上はチケットが必要",
+      "source": "icex_news"
+    },
+    {
+      "id": "ticket-icex-1121338",
+      "title_ja": "舞台『手紙』中村旺太郎 初主演＆ICEx COOLer BOX中村旺太郎抽選先行受付が決定！",
+      "title_zh": "舞台『手紙』中村旺太郎 初主演＆ICEx COOLer BOX中村旺太郎抽选优先申请が决定！",
+      "event_date": "2027-07-02",
+      "event_dates": [
+        "2027-07-02",
+        "2027-07-03",
+        "2027-07-04",
+        "2027-07-05",
+        "2027-07-06",
+        "2027-07-07",
+        "2027-07-08",
+        "2027-07-09",
+        "2027-07-10",
+        "2027-07-11"
+      ],
+      "city": null,
+      "venue": null,
+      "doors_jst": null,
+      "starts_jst": null,
+      "icex_dates": [],
+      "event_type": "stage",
+      "other_artists": [],
+      "seats": [
+        {
+          "name": "全席指定席",
+          "price": 11000
+        },
+        {
+          "name": "U-22チケット",
+          "price": 6600
+        }
+      ],
+      "platforms": [
+        "ICEx COOLer BOX（FC）"
+      ],
+      "stages": [
+        {
+          "name": "【ICEx COOLer BOX中村旺太郎抽選先行】",
+          "type": "lottery",
+          "apply_start": "2026-10-23T19:00:00+09:00",
+          "apply_end": "2026-11-03T23:59:00+09:00",
+          "result_at": null,
+          "payment_deadline": null,
+          "ticket_claim_at": null,
+          "url": null,
+          "notes": null
+        },
+        {
+          "name": "＜オフィシャル最速先行（抽選）＞",
+          "type": "lottery",
+          "apply_start": "2026-10-23T19:00:00+09:00",
+          "apply_end": "2026-11-03T23:59:00+09:00",
+          "result_at": "2026-11-10T00:00:00+09:00",
+          "payment_deadline": null,
+          "ticket_claim_at": null,
+          "url": null,
+          "notes": null
+        }
+      ],
+      "requirements": {
+        "membership": null,
+        "phone_jp": null,
+        "id_check": null,
+        "overseas": null,
+        "companion": null,
+        "max_per_person": 4
+      },
+      "url": "https://icex.jp/contents/1121338?tag=all",
+      "notes_ja": "東野圭吾の傑作小説『手紙』が舞台化！\nICEx 中村旺太郎が初主演を務め、杉本琢弥さんとのW主演が決定しました！\n強盗殺人事件を起こした兄と、その罪によって人生を翻弄される弟の姿を通して、犯罪加害者の家族が背負う苦悩や、社会に根深く残る差別と偏見、そして家族の絆を描いた傑作小説。\n罪を犯したのは兄。しかし、その罪は何の罪もない弟の進学、恋愛、就職、結婚にまで影を落としていくーー。\n「罪を償うとは何か」「加害者の家族は、どこまで責任を負わなければならないのか」。\n人間の善意と残酷さを鋭く描く東野圭吾の代表作の一つが、新たな舞台作品として上演されます。\nぜひ、ご注目ください！\n【公演概要】\n・公 演 名 ：舞台「手紙」\n・開 催 期 間 ：2027年7月2日(金)～7月11日(日)\n・劇 場 ：KAAT 神奈川芸術劇場〈大スタジオ〉\n（〒231-0023 神奈川県横浜市中区山下町281）\n・原",
+      "source": "icex_news"
+    },
+    {
+      "id": "ticket-icex-1126394",
+      "title_ja": "『ICEx オフィシャルカレンダー2027.4-2028.3』発売記念イベント",
+      "title_zh": "『ICEx オフィシャルカレンダー2027.4-2028.3』发行纪念イベント",
+      "event_date": null,
+      "event_dates": [],
+      "city": null,
+      "venue": null,
+      "doors_jst": null,
+      "starts_jst": null,
+      "icex_dates": [],
+      "event_type": "event",
+      "other_artists": [],
+      "seats": [
+        {
+          "name": "■1冊券：全員お見送り会／",
+          "price": 3000
+        },
+        {
+          "name": "■2冊券：個別じゃんけん大会／",
+          "price": 6000
+        }
+      ],
+      "platforms": [
+        "ローソンチケット（Lawson Ticket）",
+        "ICEx COOLer BOX（FC）"
+      ],
+      "stages": [
+        {
+          "name": "販売方法：抽選販売",
+          "type": "lottery",
+          "apply_start": "2026-11-12T19:00:00+09:00",
+          "apply_end": "2026-11-19T23:59:00+09:00",
+          "result_at": null,
+          "payment_deadline": null,
+          "ticket_claim_at": null,
+          "url": null,
+          "notes": null
+        }
+      ],
+      "requirements": {
+        "membership": null,
+        "phone_jp": null,
+        "id_check": true,
+        "overseas": "※海外からは購入できません。日本国内のみの販売になります。",
+        "companion": null,
+        "max_per_person": 2
+      },
+      "url": "https://icex.jp/contents/1126394?tag=all",
+      "notes_ja": "「ICEx オフィシャルカレンダー2027.4-2028.3」の発売記念イベントの開催が決定！\n本日11月12日(木)19:00より、受付スタート！\n開催日時\n2027年1月4日（月）\n［１部］2冊券 個別じゃんけん大会A 13:00開始（集合時間12:30）\n［２部］1冊券 全員お見送り会 15:00開始（集合時間14:30）\n［３部］1冊券 全員お見送り会 15:40開始（集合時間15:10）\n［４部］2冊券 個別じゃんけん大会B 16:30開始（集合時間16:00）\n〈個別じゃんけん大会 参加メンバー〉\n個別じゃんけん大会A：中村旺太郎 千田波空斗 筒井俊旭 山本龍人\n個別じゃんけん大会B：志賀李玖 阿久根温世 竹野世梛 八神遼介\n場所\nベルサール渋谷ガーデン1F HALL\n東京都渋谷区南平台町16-17 住友不動産渋谷ガーデンタワー1F\nイベント参加対象商品\n『ICEx オフィシャ",
+      "source": "icex_news"
+    }
+  ]
+}

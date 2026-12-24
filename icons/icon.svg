@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#eef6fb"/>
+  <circle cx="392" cy="104" r="120" fill="#dceef7"/>
+  <circle cx="84" cy="436" r="96" fill="#e6e4f0"/>
+  <g fill="none" stroke="#4a86ad" stroke-width="17" stroke-linecap="round">
+    <path d="M256 92v328M114 174l284 164M398 174L114 338"/>
+    <path d="M256 92l-42 46M256 92l42 46M256 420l-42-46M256 420l42-46"/>
+    <path d="M114 174l61 7M114 174l12 60M398 338l-61-7M398 338l-12-60"/>
+    <path d="M398 174l-61 7M398 174l-12 60M114 338l61-7M114 338l12-60"/>
+  </g>
+  <circle cx="256" cy="256" r="26" fill="#7fb8d8"/>
+  <text x="256" y="486" text-anchor="middle" font-family="Georgia, serif" font-size="44" font-style="italic" fill="#4a86ad">ICEx Days</text>
+</svg>

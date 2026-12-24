@@ -1,0 +1,26 @@
+# 密钥与本地环境（密钥只走 GitHub Secrets，绝不提交）
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 抓取/部署中间产物
+_site/
+*.tmp
+*.log
+
+# 操作系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 本项目无构建、无 Node 依赖；留作保险
+node_modules/
