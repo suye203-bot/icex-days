@@ -1,5 +1,5 @@
 /* きょうのICEx service worker: static shell cache-first, data/*.json network-first. */
-var CACHE = 'icex-days-v4';
+var CACHE = 'icex-days-v5';
 var SHELL = [
   './',
   'index.html',
@@ -54,17 +54,15 @@ self.addEventListener('fetch', function (event) {
     );
     return;
   }
-  /* static shell: cache-first, refresh in background */
+  /* static shell: network-first so new deploys show immediately,
+     cache is only the offline fallback */
   event.respondWith(
-    caches.match(req).then(function (hit) {
-      var network = fetch(req).then(function (res) {
-        if (res.ok) {
-          var copy = res.clone();
-          caches.open(CACHE).then(function (cache) { cache.put(req, copy); });
-        }
-        return res;
-      }).catch(function () { return hit; });
-      return hit || network;
-    })
+    fetch(req).then(function (res) {
+      if (res.ok) {
+        var copy = res.clone();
+        caches.open(CACHE).then(function (cache) { cache.put(req, copy); });
+      }
+      return res;
+    }).catch(function () { return caches.match(req); })
   );
 });
