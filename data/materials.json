@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "id": "yt-icex-official-YjkQk7pES08",
+      "title_ja": "ICEx(八神遼介) 猫/DISH// 歌ってみた",
+      "title_zh": "ICEx(八神遼介) 猫/DISH// 歌ってみた",
+      "published_at": "2026-12-25T14:15:30+00:00",
+      "members": [
+        "八神遼介"
+      ],
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=YjkQk7pES08",
+      "thumbnail": "https://i2.ytimg.com/vi/YjkQk7pES08/hqdefault.jpg",
+      "category": "video"
+    },
+    {
       "id": "yt-icex-official-ZZLHnY8mgX4",
       "title_ja": "ICEx(千田波空斗・八神遼介) クリスマスソング/back number 歌ってみた",
       "title_zh": "ICEx(千田波空斗・八神遼介) クリスマスソング/back number 歌ってみた",
@@ -324,26 +337,6 @@
       "platform": "YouTube",
       "url": "https://www.youtube.com/shorts/d3EY8iwuEvc",
       "thumbnail": "https://i1.ytimg.com/vi/d3EY8iwuEvc/hqdefault.jpg",
-      "category": "video"
-    },
-    {
-      "id": "yt-icex-official-8MD5JBpRkuY",
-      "title_ja": "#19 ICExの全力ゲームを楽しみ隊🎮 協力ゲームや対戦ゲームで大盛り上がり‼️【ICEx Road】",
-      "title_zh": "#19 ICExの全力ゲームを楽しみ隊🎮 協力ゲームや対戦ゲームで大盛り上がり‼️【ICEx Road】",
-      "published_at": "2026-11-18T10:38:29+00:00",
-      "members": [
-        "志賀李玖",
-        "中村旺太郎",
-        "阿久根温世",
-        "千田波空斗",
-        "筒井俊旭",
-        "山本龍人",
-        "竹野世梛",
-        "八神遼介"
-      ],
-      "platform": "YouTube",
-      "url": "https://www.youtube.com/watch?v=8MD5JBpRkuY",
-      "thumbnail": "https://i1.ytimg.com/vi/8MD5JBpRkuY/hqdefault.jpg",
       "category": "video"
     },
     {
