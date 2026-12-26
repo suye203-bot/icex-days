@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "id": "yt-icextube-IwQDfBVV6Ms",
+      "title_ja": "【EBiDAN】かるたで遊ぼう！歌詞の続きの札を取れ！【ICEx】",
+      "title_zh": "【EBiDAN】かるたで遊ぼう！歌詞の続きの札を取れ！【ICEx】",
+      "published_at": "2026-12-26T11:00:38+00:00",
+      "members": [
+        "志賀李玖",
+        "中村旺太郎",
+        "阿久根温世",
+        "千田波空斗",
+        "筒井俊旭",
+        "山本龍人",
+        "竹野世梛",
+        "八神遼介"
+      ],
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=IwQDfBVV6Ms",
+      "thumbnail": "https://i2.ytimg.com/vi/IwQDfBVV6Ms/hqdefault.jpg",
+      "category": "video"
+    },
+    {
       "id": "yt-icex-official-YjkQk7pES08",
       "title_ja": "ICEx(八神遼介) 猫/DISH// 歌ってみた",
       "title_zh": "ICEx(八神遼介) 猫/DISH// 歌ってみた",
@@ -501,26 +521,6 @@
       "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=lmcbMyBejrA",
       "thumbnail": "https://i1.ytimg.com/vi/lmcbMyBejrA/hqdefault.jpg",
-      "category": "video"
-    },
-    {
-      "id": "yt-icextube-f_z8i4wEwvk",
-      "title_ja": "【EBiDAN】エビライ2026一斉調査！ICExでこれなら1番ランキング！",
-      "title_zh": "【EBiDAN】エビライ2026一斉調査！ICExでこれなら1番ランキング！",
-      "published_at": "2026-09-12T11:00:18+00:00",
-      "members": [
-        "志賀李玖",
-        "中村旺太郎",
-        "阿久根温世",
-        "千田波空斗",
-        "筒井俊旭",
-        "山本龍人",
-        "竹野世梛",
-        "八神遼介"
-      ],
-      "platform": "YouTube",
-      "url": "https://www.youtube.com/watch?v=f_z8i4wEwvk",
-      "thumbnail": "https://i3.ytimg.com/vi/f_z8i4wEwvk/hqdefault.jpg",
       "category": "video"
     }
   ]
