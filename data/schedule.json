@@ -3124,6 +3124,30 @@
       "links": []
     },
     {
+      "id": "sched-1143845-2027-01-05",
+      "title_ja": "【千田波空斗・八神遼介】フジテレビ系「ミュージックジェネレーション」",
+      "title_zh": "【千田波空斗・八神遼介】フジテレビ系「ミュージックジェネレーション」",
+      "date": "2027-01-05",
+      "start_jst": "2027-01-05T19:00:00+09:00",
+      "end_jst": "2027-01-05T21:54:00+09:00",
+      "time_tbd": false,
+      "venue": null,
+      "members": [
+        "千田波空斗",
+        "八神遼介"
+      ],
+      "category": "tv_radio",
+      "type_zh": "电视/广播",
+      "description_ja": "フジテレビ系「ミュージックジェネレーション」\n2027年1月5日(火)19時00分〜21時54分放送※一部地域を除く\nhttps://www.fujitv.co.jp/musicgenera",
+      "url": "https://icex.jp/contents/1143845",
+      "links": [
+        {
+          "text": "https://www.fujitv.co.jp/musicgenera",
+          "url": "https://www.fujitv.co.jp/musicgenera"
+        }
+      ]
+    },
+    {
       "id": "sched-1122009-2027-01-06",
       "title_ja": "【東京】「ICEx COOLer WORLD Vol.3」",
       "title_zh": "【東京】「ICEx COOLer WORLD Vol.3」",
