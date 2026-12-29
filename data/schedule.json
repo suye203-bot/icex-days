@@ -2979,6 +2979,30 @@
       ]
     },
     {
+      "id": "sched-1143847-2026-12-31",
+      "title_ja": "【志賀李玖・阿久根温世】NHK総合「まもなく紅白！今年もすごいぞスペシャル2026」",
+      "title_zh": "【志賀李玖・阿久根温世】NHK総合「まもなく紅白！今年もすごいぞスペシャル2026」",
+      "date": "2026-12-31",
+      "start_jst": "2026-12-31T17:00:00+09:00",
+      "end_jst": "2026-12-31T18:00:00+09:00",
+      "time_tbd": false,
+      "venue": null,
+      "members": [
+        "志賀李玖",
+        "阿久根温世"
+      ],
+      "category": "tv_radio",
+      "type_zh": "电视/广播",
+      "description_ja": "NHK総合「まもなく紅白！今年もすごいぞスペシャル2026」\n2026年12月31日(木)17時00分〜18時00分放送\nhttps://www.web.nhk/tv/pl/series-t",
+      "url": "https://icex.jp/contents/1143847",
+      "links": [
+        {
+          "text": "https://www.web.nhk/tv/pl/series-t",
+          "url": "https://www.web.nhk/tv/pl/series-t"
+        }
+      ]
+    },
+    {
       "id": "sched-1135602-2026-12-31",
       "title_ja": "NHK「第77回NHK紅白歌合戦」",
       "title_zh": "NHK「第77回NHK紅白歌合戦」",
