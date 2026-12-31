@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "id": "yt-icex-official-MeZtR-Gpk3k",
+      "title_ja": "1分でわかるICExの歴史",
+      "title_zh": "1分でわかるICExの歴史",
+      "published_at": "2026-12-31T09:30:04+00:00",
+      "members": [
+        "志賀李玖",
+        "中村旺太郎",
+        "阿久根温世",
+        "千田波空斗",
+        "筒井俊旭",
+        "山本龍人",
+        "竹野世梛",
+        "八神遼介"
+      ],
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=MeZtR-Gpk3k",
+      "thumbnail": "https://i2.ytimg.com/vi/MeZtR-Gpk3k/hqdefault.jpg",
+      "category": "video"
+    },
+    {
       "id": "yt-icextube-IwQDfBVV6Ms",
       "title_ja": "【EBiDAN】かるたで遊ぼう！歌詞の続きの札を取れ！【ICEx】",
       "title_zh": "【EBiDAN】かるたで遊ぼう！歌詞の続きの札を取れ！【ICEx】",
@@ -344,19 +364,6 @@
       "platform": "YouTube",
       "url": "https://www.youtube.com/shorts/0z-yDf7LDSI",
       "thumbnail": "https://i1.ytimg.com/vi/0z-yDf7LDSI/hqdefault.jpg",
-      "category": "video"
-    },
-    {
-      "id": "yt-icex-official-d3EY8iwuEvc",
-      "title_ja": "#EBiDAN 所属 #ICEx の #山本龍人 です！🩷EBiDANイチの目力！👀メンバーカラーはピンク！あだ名：りゅうちゃん\"すべて愛を愛す\"をコンセプトに活動中🧊🫶🏻",
-      "title_zh": "#EBiDAN 所属 #ICEx の #山本龍人 です！🩷EBiDANイチの目力！👀成员カラーはピンク！あだ名：りゅうちゃん\"すべて愛を愛す\"をコンセプトに活動中🧊🫶🏻",
-      "published_at": "2026-11-18T12:22:44+00:00",
-      "members": [
-        "山本龍人"
-      ],
-      "platform": "YouTube",
-      "url": "https://www.youtube.com/shorts/d3EY8iwuEvc",
-      "thumbnail": "https://i1.ytimg.com/vi/d3EY8iwuEvc/hqdefault.jpg",
       "category": "video"
     },
     {
