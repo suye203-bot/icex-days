@@ -1,51 +1,6 @@
 {
   "items": [
     {
-      "id": "ticket-icex-1115542",
-      "title_ja": "第6回EBiDAN大運動会『スポーツマンヒップ！』追加出演者のお知らせ/チケットトレード情報",
-      "title_zh": "第6回EBiDAN大運動会『スポーツマンヒップ！』追加出演者の通知/门票转票信息",
-      "event_date": "2026-10-12",
-      "event_dates": [
-        "2026-10-12"
-      ],
-      "city": "千葉",
-      "venue": "LaLa arena TOKYO-BAY",
-      "doors_jst": "2026-10-12T16:30:00+09:00",
-      "starts_jst": "2026-10-12T17:30:00+09:00",
-      "icex_dates": [],
-      "event_type": "event",
-      "other_artists": [],
-      "seats": [],
-      "platforms": [
-        "EBiDAN OFFICIAL APP（电子票）",
-        "ICEx COOLer BOX（FC）"
-      ],
-      "stages": [
-        {
-          "name": "実施方法:チケプラTrade（毎日抽選型）",
-          "type": "lottery",
-          "apply_start": "2026-10-07T18:00:00+09:00",
-          "apply_end": null,
-          "result_at": null,
-          "payment_deadline": null,
-          "ticket_claim_at": null,
-          "url": null,
-          "notes": null
-        }
-      ],
-      "requirements": {
-        "membership": "・各ファンクラブ会員/スターダストチャンネル会員限定先行",
-        "phone_jp": null,
-        "id_check": true,
-        "overseas": null,
-        "companion": null,
-        "max_per_person": null
-      },
-      "url": "https://icex.jp/contents/1115542?tag=all",
-      "notes_ja": "第6回EBiDAN大運動会『スポーツマンヒップ！』につきまして、ICEx志賀李玖・阿久根温世の追加出演が決定いたしました！\nまた、10月7日(水) 18:00よりチケットトレードの実施が決定いたしました。\nチケットをお持ちでご来場ができなくなってしまった方、またチケット購入をご希望の方はこちらをご利用ください。\nトレードへの出品、お申込みの際は必ず下記詳細をご確認のうえ、お申込みください。\n<チケットトレード詳細>\n実施方法:チケプラTrade（毎日抽選型）\n受付期間:2026年10月7日(水)18:00～公演日前日11:59まで\n▼チケットトレード対象先行\n以下の先行受付でご購入されたチケットが対象となります。\nその他の受付でご購入されたチケットは対象外となりますので、あらかじめご了承ください。\n・各ファンクラブ会員/スターダストチャンネル会員限定先行\n・EBiDAN先行\n★各ファンクラ",
-      "source": "icex_news"
-    },
-    {
       "id": "ticket-icex-1139275",
       "title_ja": "【大阪】12月20日(日)開催『ICEx COOLer WORLD Vol.3』会場限定抽選会実施のお知らせ",
       "title_zh": "【大阪】12月20日(日)举办『ICEx COOLer WORLD Vol.3』会场限定抽选会实施の通知",

@@ -1,648 +1,6 @@
 {
   "items": [
     {
-      "id": "sched-1121840-2026-09-01",
-      "title_ja": "【阿久根温世】MBS/TBSドラマイズム「恋をするなら二度目が上等 season2」",
-      "title_zh": "【阿久根温世】MBS/TBSドラマイズム「恋をするなら二度目が上等 season2」",
-      "date": "2026-09-01",
-      "start_jst": "2026-09-02T00:59:00+09:00",
-      "end_jst": null,
-      "time_tbd": false,
-      "venue": null,
-      "members": [
-        "阿久根温世"
-      ],
-      "category": "tv_radio",
-      "type_zh": "电视/广播",
-      "description_ja": "MBS/TBSドラマイズム「恋をするなら二度目が上等season2\nMBS：9月1日(火)より毎週火曜24:59〜\nCBC：9月1日(火)より毎週火曜25:20〜\nRKB：9月1日(火)より毎",
-      "url": "https://icex.jp/contents/1121840",
-      "links": []
-    },
-    {
-      "id": "sched-1121834-2026-09-03",
-      "title_ja": "【阿久根温世】ドラマ「夫に不倫をお願いされました」",
-      "title_zh": "【阿久根温世】ドラマ「夫に不倫をお願いされました」",
-      "date": "2026-09-03",
-      "start_jst": "2026-09-04T00:00:00+09:00",
-      "end_jst": null,
-      "time_tbd": false,
-      "venue": null,
-      "members": [
-        "阿久根温世"
-      ],
-      "category": "tv_radio",
-      "type_zh": "电视/广播",
-      "description_ja": "ドラマ「夫に不倫をお願いされました」\nテレビ大阪：7月9日(木)スタート\n毎週木曜深夜24時00分〜\nテレビ愛知：2026年7月14日(火)スタート\n毎週火曜深夜1時30分〜\nテレビ",
-      "url": "https://icex.jp/contents/1121834",
-      "links": []
-    },
-    {
-      "id": "sched-1002305-2026-09-03",
-      "title_ja": "テレビ東京「DAN! DAN! EBiDAN」",
-      "title_zh": "テレビ東京「DAN! DAN! EBiDAN」",
-      "date": "2026-09-03",
-      "start_jst": "2026-09-04T01:00:00+09:00",
-      "end_jst": "2026-09-04T01:30:00+09:00",
-      "time_tbd": false,
-      "venue": null,
-      "members": [
-        "志賀李玖",
-        "中村旺太郎",
-        "阿久根温世",
-        "千田波空斗",
-        "筒井俊旭",
-        "山本龍人",
-        "竹野世梛",
-        "八神遼介"
-      ],
-      "category": "tv_radio",
-      "type_zh": "电视/广播",
-      "description_ja": "テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/",
-      "url": "https://icex.jp/contents/1002305",
-      "links": [
-        {
-          "text": "https://www.tv-tokyo.co.jp/dandanebidan/",
-          "url": "https://www.tv-tokyo.co.jp/dandanebidan/"
-        }
-      ]
-    },
-    {
-      "id": "sched-1135594-2026-09-05",
-      "title_ja": "【筒井俊旭】読売新聞社主催 「未来のマネーフェス2026」",
-      "title_zh": "【筒井俊旭】読売新聞社主催 「未来のマネーフェス2026」",
-      "date": "2026-09-05",
-      "start_jst": "2026-09-05T13:00:00+09:00",
-      "end_jst": "2026-09-05T16:00:00+09:00",
-      "time_tbd": false,
-      "venue": "大手町三井ホール",
-      "members": [
-        "筒井俊旭"
-      ],
-      "category": "tv_radio",
-      "type_zh": "电视/广播",
-      "description_ja": "読売新聞社主催「未来のマネーフェス2026」\n9月5日(土)13時00分〜16時00分\n【東京】大手町三井ホール\n司会：森圭介（日本テレビアナウンサー）\n出演：土佐兄弟、ひまひま、筒井俊旭",
-      "url": "https://icex.jp/contents/1135594",
-      "links": []
-    },
-    {
-      "id": "sched-1033293-2026-09-06",
-      "title_ja": "【志賀李玖】NHK総合大河ドラマ 「豊臣兄弟！」",
-      "title_zh": "【志賀李玖】NHK総合大河ドラマ 「豊臣兄弟！」",
-      "date": "2026-09-06",
-      "start_jst": "2026-09-06T20:00:00+09:00",
-      "end_jst": "2026-09-06T21:00:00+09:00",
-      "time_tbd": false,
-      "venue": null,
-      "members": [
-        "志賀李玖"
-      ],
-      "category": "tv_radio",
-      "type_zh": "电视/广播",
-      "description_ja": "NHK総合大河ドラマ「豊臣兄弟！」\n毎週日曜日20時00分～21時00分放送\n織田信長姓小役として出演！\n【番組公式サイト】\nhttps://www.nhk.jp/g/ts/P52L",
-      "url": "https://icex.jp/contents/1033293",
-      "links": [
-        {
-          "text": "https://www.nhk.jp/g/ts/P52L",
-          "url": "https://www.nhk.jp/g/ts/P52L"
-        }
-      ]
-    },
-    {
-      "id": "sched-1135554-2026-09-07",
-      "title_ja": "TBS系「CDTVライブ！ライブ！」",
-      "title_zh": "TBS系「CDTVライブ！ライブ！」",
-      "date": "2026-09-07",
-      "start_jst": "2026-09-07T19:00:00+09:00",
-      "end_jst": "2026-09-07T20:55:00+09:00",
-      "time_tbd": false,
-      "venue": null,
-      "members": [
-        "志賀李玖",
-        "中村旺太郎",
-        "阿久根温世",
-        "千田波空斗",
-        "筒井俊旭",
-        "山本龍人",
-        "竹野世梛",
-        "八神遼介"
-      ],
-      "category": "tv_radio",
-      "type_zh": "电视/广播",
-      "description_ja": "TBS系「CDTVライブ！ライブ！」\n2026年9月7日(月)19時00分〜20時55分放送\nhttps://www.tbs.co.jp/cdtv_livelive/\nEBiDAN選抜メン",
-      "url": "https://icex.jp/contents/1135554",
-      "links": [
-        {
-          "text": "https://www.tbs.co.jp/cdtv_livelive/",
-          "url": "https://www.tbs.co.jp/cdtv_livelive/"
-        }
-      ]
-    },
-    {
-      "id": "sched-1135558-2026-09-07",
-      "title_ja": "【阿久根温世・千田波空斗】STARDUSTWEB 『怪談師 島田秀平＆呪物コレクター 田中俊行と味わう恐怖の生配信 SP「ホラー☆ダスト」第二夜』",
-      "title_zh": "【阿久根温世・千田波空斗】STARDUSTWEB 『怪談師 島田秀平＆呪物コレクター 田中俊行と味わう恐怖の直播 SP「ホラー☆ダスト」第二夜』",
-      "date": "2026-09-07",
-      "start_jst": "2026-09-07T21:00:00+09:00",
-      "end_jst": null,
-      "time_tbd": false,
-      "venue": null,
-      "members": [
-        "阿久根温世",
-        "千田波空斗"
-      ],
-      "category": "video",
-      "type_zh": "视频",
-      "description_ja": "STARDUSTWEB『怪談師島田秀平＆呪物コレクター田中俊行と味わう恐怖の生配信SP「ホラー☆ダスト」第二夜』\n2026年9月7日(月)21時00分～独占生配信\nhttps://stard",
-      "url": "https://icex.jp/contents/1135558",
-      "links": [
-        {
-          "text": "https://stard",
-          "url": "https://stard"
-        }
-      ]
-    },
-    {
-      "id": "sched-1121840-2026-09-08",
-      "title_ja": "【阿久根温世】MBS/TBSドラマイズム「恋をするなら二度目が上等 season2」",
-      "title_zh": "【阿久根温世】MBS/TBSドラマイズム「恋をするなら二度目が上等 season2」",
-      "date": "2026-09-08",
-      "start_jst": "2026-09-09T00:59:00+09:00",
-      "end_jst": null,
-      "time_tbd": false,
-      "venue": null,
-      "members": [
-        "阿久根温世"
-      ],
-      "category": "tv_radio",
-      "type_zh": "电视/广播",
-      "description_ja": "MBS/TBSドラマイズム「恋をするなら二度目が上等season2\nMBS：9月1日(火)より毎週火曜24:59〜\nCBC：9月1日(火)より毎週火曜25:20〜\nRKB：9月1日(火)より毎",
-      "url": "https://icex.jp/contents/1121840",
-      "links": []
-    },
-    {
-      "id": "sched-1121834-2026-09-10",
-      "title_ja": "【阿久根温世】ドラマ「夫に不倫をお願いされました」",
-      "title_zh": "【阿久根温世】ドラマ「夫に不倫をお願いされました」",
-      "date": "2026-09-10",
-      "start_jst": "2026-09-11T00:00:00+09:00",
-      "end_jst": null,
-      "time_tbd": false,
-      "venue": null,
-      "members": [
-        "阿久根温世"
-      ],
-      "category": "tv_radio",
-      "type_zh": "电视/广播",
-      "description_ja": "ドラマ「夫に不倫をお願いされました」\nテレビ大阪：7月9日(木)スタート\n毎週木曜深夜24時00分〜\nテレビ愛知：2026年7月14日(火)スタート\n毎週火曜深夜1時30分〜\nテレビ",
-      "url": "https://icex.jp/contents/1121834",
-      "links": []
-    },
-    {
-      "id": "sched-1002305-2026-09-10",
-      "title_ja": "テレビ東京「DAN! DAN! EBiDAN」",
-      "title_zh": "テレビ東京「DAN! DAN! EBiDAN」",
-      "date": "2026-09-10",
-      "start_jst": "2026-09-11T01:00:00+09:00",
-      "end_jst": "2026-09-11T01:30:00+09:00",
-      "time_tbd": false,
-      "venue": null,
-      "members": [
-        "志賀李玖",
-        "中村旺太郎",
-        "阿久根温世",
-        "千田波空斗",
-        "筒井俊旭",
-        "山本龍人",
-        "竹野世梛",
-        "八神遼介"
-      ],
-      "category": "tv_radio",
-      "type_zh": "电视/广播",
-      "description_ja": "テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/",
-      "url": "https://icex.jp/contents/1002305",
-      "links": [
-        {
-          "text": "https://www.tv-tokyo.co.jp/dandanebidan/",
-          "url": "https://www.tv-tokyo.co.jp/dandanebidan/"
-        }
-      ]
-    },
-    {
-      "id": "sched-1135547-2026-09-13",
-      "title_ja": "【中村旺太郎・千田波空斗・筒井俊旭】TOKYO FM サンデースペシャル 「We are ICEx!」",
-      "title_zh": "【中村旺太郎・千田波空斗・筒井俊旭】TOKYO FM サンデースペシャル 「We are ICEx!」",
-      "date": "2026-09-13",
-      "start_jst": "2026-09-13T19:00:00+09:00",
-      "end_jst": "2026-09-13T19:55:00+09:00",
-      "time_tbd": false,
-      "venue": null,
-      "members": [
-        "中村旺太郎",
-        "千田波空斗",
-        "筒井俊旭"
-      ],
-      "category": "tv_radio",
-      "type_zh": "电视/广播",
-      "description_ja": "TOKYOFMサンデースペシャル「WeareICEx!」\n9月13日(日)19時00分〜19時55分放送\nhttps://radiko.jp/#!/ts/FMT/20260913190000",
-      "url": "https://icex.jp/contents/1135547",
-      "links": [
-        {
-          "text": "https://radiko.jp/#!/ts/FMT/20260913190000",
-          "url": "https://radiko.jp/#!/ts/FMT/20260913190000"
-        }
-      ]
-    },
-    {
-      "id": "sched-1033293-2026-09-13",
-      "title_ja": "【志賀李玖】NHK総合大河ドラマ 「豊臣兄弟！」",
-      "title_zh": "【志賀李玖】NHK総合大河ドラマ 「豊臣兄弟！」",
-      "date": "2026-09-13",
-      "start_jst": "2026-09-13T20:00:00+09:00",
-      "end_jst": "2026-09-13T21:00:00+09:00",
-      "time_tbd": false,
-      "venue": null,
-      "members": [
-        "志賀李玖"
-      ],
-      "category": "tv_radio",
-      "type_zh": "电视/广播",
-      "description_ja": "NHK総合大河ドラマ「豊臣兄弟！」\n毎週日曜日20時00分～21時00分放送\n織田信長姓小役として出演！\n【番組公式サイト】\nhttps://www.nhk.jp/g/ts/P52L",
-      "url": "https://icex.jp/contents/1033293",
-      "links": [
-        {
-          "text": "https://www.nhk.jp/g/ts/P52L",
-          "url": "https://www.nhk.jp/g/ts/P52L"
-        }
-      ]
-    },
-    {
-      "id": "sched-1121840-2026-09-15",
-      "title_ja": "【阿久根温世】MBS/TBSドラマイズム「恋をするなら二度目が上等 season2」",
-      "title_zh": "【阿久根温世】MBS/TBSドラマイズム「恋をするなら二度目が上等 season2」",
-      "date": "2026-09-15",
-      "start_jst": "2026-09-16T00:59:00+09:00",
-      "end_jst": null,
-      "time_tbd": false,
-      "venue": null,
-      "members": [
-        "阿久根温世"
-      ],
-      "category": "tv_radio",
-      "type_zh": "电视/广播",
-      "description_ja": "MBS/TBSドラマイズム「恋をするなら二度目が上等season2\nMBS：9月1日(火)より毎週火曜24:59〜\nCBC：9月1日(火)より毎週火曜25:20〜\nRKB：9月1日(火)より毎",
-      "url": "https://icex.jp/contents/1121840",
-      "links": []
-    },
-    {
-      "id": "sched-1002305-2026-09-17",
-      "title_ja": "テレビ東京「DAN! DAN! EBiDAN」",
-      "title_zh": "テレビ東京「DAN! DAN! EBiDAN」",
-      "date": "2026-09-17",
-      "start_jst": "2026-09-18T01:00:00+09:00",
-      "end_jst": "2026-09-18T01:30:00+09:00",
-      "time_tbd": false,
-      "venue": null,
-      "members": [
-        "志賀李玖",
-        "中村旺太郎",
-        "阿久根温世",
-        "千田波空斗",
-        "筒井俊旭",
-        "山本龍人",
-        "竹野世梛",
-        "八神遼介"
-      ],
-      "category": "tv_radio",
-      "type_zh": "电视/广播",
-      "description_ja": "テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/",
-      "url": "https://icex.jp/contents/1002305",
-      "links": [
-        {
-          "text": "https://www.tv-tokyo.co.jp/dandanebidan/",
-          "url": "https://www.tv-tokyo.co.jp/dandanebidan/"
-        }
-      ]
-    },
-    {
-      "id": "sched-1058679-2026-09-18",
-      "title_ja": "【大阪】「ICEx Fourth Concert Tour 2026 ''FRESHest!!''」",
-      "title_zh": "【大阪】「ICEx Fourth Concert Tour 2026 ''FRESHest!!''」",
-      "date": "2026-09-18",
-      "start_jst": "2026-09-18T17:30:00+09:00",
-      "end_jst": null,
-      "time_tbd": false,
-      "venue": "NHK大阪ホール",
-      "members": [
-        "志賀李玖",
-        "中村旺太郎",
-        "阿久根温世",
-        "千田波空斗",
-        "筒井俊旭",
-        "山本龍人",
-        "竹野世梛",
-        "八神遼介"
-      ],
-      "category": "concert",
-      "type_zh": "演唱会",
-      "description_ja": "『ICExFourthConcertTour2026''FRESHest!!''』\n【大阪】NHK大阪ホール\n2026年9月18日(金)開場17:30／開演",
-      "url": "https://icex.jp/contents/1058679",
-      "links": []
-    },
-    {
-      "id": "sched-1058680-2026-09-19",
-      "title_ja": "【大阪】「ICEx Fourth Concert Tour 2026 ''FRESHest!!''」",
-      "title_zh": "【大阪】「ICEx Fourth Concert Tour 2026 ''FRESHest!!''」",
-      "date": "2026-09-19",
-      "start_jst": "2026-09-19T17:30:00+09:00",
-      "end_jst": null,
-      "time_tbd": false,
-      "venue": "NHK大阪ホール",
-      "members": [
-        "志賀李玖",
-        "中村旺太郎",
-        "阿久根温世",
-        "千田波空斗",
-        "筒井俊旭",
-        "山本龍人",
-        "竹野世梛",
-        "八神遼介"
-      ],
-      "category": "concert",
-      "type_zh": "演唱会",
-      "description_ja": "『ICExFourthConcertTour2026''FRESHest!!''』\n【大阪】NHK大阪ホール\n2026年9月18日(金)開場17:30／開演",
-      "url": "https://icex.jp/contents/1058680",
-      "links": []
-    },
-    {
-      "id": "sched-1135560-2026-09-20",
-      "title_ja": "「FEST. INAZUMA 2026」",
-      "title_zh": "「FEST. INAZUMA 2026」",
-      "date": "2026-09-20",
-      "start_jst": "2026-09-20T11:30:00+09:00",
-      "end_jst": null,
-      "time_tbd": false,
-      "venue": null,
-      "members": [
-        "志賀李玖",
-        "中村旺太郎",
-        "阿久根温世",
-        "千田波空斗",
-        "筒井俊旭",
-        "山本龍人",
-        "竹野世梛",
-        "八神遼介"
-      ],
-      "category": "event",
-      "type_zh": "活动",
-      "description_ja": "「FEST.INAZUMA2026」\n【滋賀】烏丸半島芝生広場\n2026年9月20日(日)\nLIVEAREA開場10:00/開演11:30/終演19:15予定\nFREEAREA開場9:00",
-      "url": "https://icex.jp/contents/1135560",
-      "links": []
-    },
-    {
-      "id": "sched-1033293-2026-09-20",
-      "title_ja": "【志賀李玖】NHK総合大河ドラマ 「豊臣兄弟！」",
-      "title_zh": "【志賀李玖】NHK総合大河ドラマ 「豊臣兄弟！」",
-      "date": "2026-09-20",
-      "start_jst": "2026-09-20T20:00:00+09:00",
-      "end_jst": "2026-09-20T21:00:00+09:00",
-      "time_tbd": false,
-      "venue": null,
-      "members": [
-        "志賀李玖"
-      ],
-      "category": "tv_radio",
-      "type_zh": "电视/广播",
-      "description_ja": "NHK総合大河ドラマ「豊臣兄弟！」\n毎週日曜日20時00分～21時00分放送\n織田信長姓小役として出演！\n【番組公式サイト】\nhttps://www.nhk.jp/g/ts/P52L",
-      "url": "https://icex.jp/contents/1033293",
-      "links": [
-        {
-          "text": "https://www.nhk.jp/g/ts/P52L",
-          "url": "https://www.nhk.jp/g/ts/P52L"
-        }
-      ]
-    },
-    {
-      "id": "sched-1121840-2026-09-22",
-      "title_ja": "【阿久根温世】MBS/TBSドラマイズム「恋をするなら二度目が上等 season2」",
-      "title_zh": "【阿久根温世】MBS/TBSドラマイズム「恋をするなら二度目が上等 season2」",
-      "date": "2026-09-22",
-      "start_jst": "2026-09-23T00:59:00+09:00",
-      "end_jst": null,
-      "time_tbd": false,
-      "venue": null,
-      "members": [
-        "阿久根温世"
-      ],
-      "category": "tv_radio",
-      "type_zh": "电视/广播",
-      "description_ja": "MBS/TBSドラマイズム「恋をするなら二度目が上等season2\nMBS：9月1日(火)より毎週火曜24:59〜\nCBC：9月1日(火)より毎週火曜25:20〜\nRKB：9月1日(火)より毎",
-      "url": "https://icex.jp/contents/1121840",
-      "links": []
-    },
-    {
-      "id": "sched-1058681-2026-09-23",
-      "title_ja": "【東京】「ICEx Fourth Concert Tour 2026 ''FRESHest!!''」",
-      "title_zh": "【東京】「ICEx Fourth Concert Tour 2026 ''FRESHest!!''」",
-      "date": "2026-09-23",
-      "start_jst": null,
-      "end_jst": null,
-      "time_tbd": true,
-      "venue": "東京国際フォーラムホールA",
-      "members": [
-        "志賀李玖",
-        "中村旺太郎",
-        "阿久根温世",
-        "千田波空斗",
-        "筒井俊旭",
-        "山本龍人",
-        "竹野世梛",
-        "八神遼介"
-      ],
-      "category": "concert",
-      "type_zh": "演唱会",
-      "description_ja": "『ICExFourthConcertTour2026''FRESHest!!''』\n【東京】東京国際フォーラムホールA\n2026年9月23日(水祝)開場16",
-      "url": "https://icex.jp/contents/1058681",
-      "links": []
-    },
-    {
-      "id": "sched-1112910-2026-09-24",
-      "title_ja": "NATSLIVE「ICEx flavour Party」#24",
-      "title_zh": "NATSLIVE「ICEx flavour Party」#24",
-      "date": "2026-09-24",
-      "start_jst": "2026-09-24T19:00:00+09:00",
-      "end_jst": "2026-09-24T20:00:00+09:00",
-      "time_tbd": false,
-      "venue": null,
-      "members": [
-        "志賀李玖",
-        "中村旺太郎",
-        "阿久根温世",
-        "千田波空斗",
-        "筒井俊旭",
-        "山本龍人",
-        "竹野世梛",
-        "八神遼介"
-      ],
-      "category": "tv_radio",
-      "type_zh": "电视/广播",
-      "description_ja": "NATSLIVE「ICExflavourParty」#24\n2026年9月24日(木)19時00分～20時00分配信\nhttps://natslive.jp/episodes/18123",
-      "url": "https://icex.jp/contents/1112910",
-      "links": [
-        {
-          "text": "https://natslive.jp/episodes/18123",
-          "url": "https://natslive.jp/episodes/18123"
-        }
-      ]
-    },
-    {
-      "id": "sched-1121819-2026-09-24",
-      "title_ja": "NATSLIVE「ICEx flavour Party」#25",
-      "title_zh": "NATSLIVE「ICEx flavour Party」#25",
-      "date": "2026-09-24",
-      "start_jst": "2026-09-24T19:00:00+09:00",
-      "end_jst": "2026-09-24T20:00:00+09:00",
-      "time_tbd": false,
-      "venue": null,
-      "members": [
-        "志賀李玖",
-        "中村旺太郎",
-        "阿久根温世",
-        "千田波空斗",
-        "筒井俊旭",
-        "山本龍人",
-        "竹野世梛",
-        "八神遼介"
-      ],
-      "category": "tv_radio",
-      "type_zh": "电视/广播",
-      "description_ja": "NATSLIVE「ICExflavourParty」#25\n2026年10月13日(火)19時00分～20時00分配信\nhttps://natslive.jp/episodes/18192",
-      "url": "https://icex.jp/contents/1121819",
-      "links": [
-        {
-          "text": "https://natslive.jp/episodes/18192",
-          "url": "https://natslive.jp/episodes/18192"
-        }
-      ]
-    },
-    {
-      "id": "sched-1135542-2026-09-24",
-      "title_ja": "【中村旺太郎・山本龍人】文化放送「M!LK 吉田仁人のレコメン！」",
-      "title_zh": "【中村旺太郎・山本龍人】文化放送「M!LK 吉田仁人のレコメン！」",
-      "date": "2026-09-24",
-      "start_jst": "2026-09-24T22:00:00+09:00",
-      "end_jst": null,
-      "time_tbd": false,
-      "venue": null,
-      "members": [
-        "中村旺太郎",
-        "山本龍人"
-      ],
-      "category": "tv_radio",
-      "type_zh": "电视/广播",
-      "description_ja": "文化放送「M!LK吉田仁人のレコメン！」\n9月24日(木)22時00分～深夜01時00分放送\nhttps://joqr.co.jp/qr/program/reco/\n※23:00頃出演予定",
-      "url": "https://icex.jp/contents/1135542",
-      "links": [
-        {
-          "text": "https://joqr.co.jp/qr/program/reco/",
-          "url": "https://joqr.co.jp/qr/program/reco/"
-        }
-      ]
-    },
-    {
-      "id": "sched-1002305-2026-09-24",
-      "title_ja": "テレビ東京「DAN! DAN! EBiDAN」",
-      "title_zh": "テレビ東京「DAN! DAN! EBiDAN」",
-      "date": "2026-09-24",
-      "start_jst": "2026-09-25T01:00:00+09:00",
-      "end_jst": "2026-09-25T01:30:00+09:00",
-      "time_tbd": false,
-      "venue": null,
-      "members": [
-        "志賀李玖",
-        "中村旺太郎",
-        "阿久根温世",
-        "千田波空斗",
-        "筒井俊旭",
-        "山本龍人",
-        "竹野世梛",
-        "八神遼介"
-      ],
-      "category": "tv_radio",
-      "type_zh": "电视/广播",
-      "description_ja": "テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/",
-      "url": "https://icex.jp/contents/1002305",
-      "links": [
-        {
-          "text": "https://www.tv-tokyo.co.jp/dandanebidan/",
-          "url": "https://www.tv-tokyo.co.jp/dandanebidan/"
-        }
-      ]
-    },
-    {
-      "id": "sched-1112917-2026-09-25",
-      "title_ja": "【竹野世梛】NATSLIVE「せなポップアートラボ」#31",
-      "title_zh": "【竹野世梛】NATSLIVE「せなポップアートラボ」#31",
-      "date": "2026-09-25",
-      "start_jst": "2026-09-25T19:00:00+09:00",
-      "end_jst": "2026-09-25T20:00:00+09:00",
-      "time_tbd": false,
-      "venue": null,
-      "members": [
-        "竹野世梛"
-      ],
-      "category": "tv_radio",
-      "type_zh": "电视/广播",
-      "description_ja": "NATSLIVE「せなポップアートラボ」\n2026年9月25日(金)19時00分～20時00分配信\nhttps://natslive.jp/episodes/18126",
-      "url": "https://icex.jp/contents/1112917",
-      "links": [
-        {
-          "text": "https://natslive.jp/episodes/18126",
-          "url": "https://natslive.jp/episodes/18126"
-        }
-      ]
-    },
-    {
-      "id": "sched-1033293-2026-09-27",
-      "title_ja": "【志賀李玖】NHK総合大河ドラマ 「豊臣兄弟！」",
-      "title_zh": "【志賀李玖】NHK総合大河ドラマ 「豊臣兄弟！」",
-      "date": "2026-09-27",
-      "start_jst": "2026-09-27T20:00:00+09:00",
-      "end_jst": "2026-09-27T21:00:00+09:00",
-      "time_tbd": false,
-      "venue": null,
-      "members": [
-        "志賀李玖"
-      ],
-      "category": "tv_radio",
-      "type_zh": "电视/广播",
-      "description_ja": "NHK総合大河ドラマ「豊臣兄弟！」\n毎週日曜日20時00分～21時00分放送\n織田信長姓小役として出演！\n【番組公式サイト】\nhttps://www.nhk.jp/g/ts/P52L",
-      "url": "https://icex.jp/contents/1033293",
-      "links": [
-        {
-          "text": "https://www.nhk.jp/g/ts/P52L",
-          "url": "https://www.nhk.jp/g/ts/P52L"
-        }
-      ]
-    },
-    {
-      "id": "sched-1121840-2026-09-29",
-      "title_ja": "【阿久根温世】MBS/TBSドラマイズム「恋をするなら二度目が上等 season2」",
-      "title_zh": "【阿久根温世】MBS/TBSドラマイズム「恋をするなら二度目が上等 season2」",
-      "date": "2026-09-29",
-      "start_jst": "2026-09-30T00:59:00+09:00",
-      "end_jst": null,
-      "time_tbd": false,
-      "venue": null,
-      "members": [
-        "阿久根温世"
-      ],
-      "category": "tv_radio",
-      "type_zh": "电视/广播",
-      "description_ja": "MBS/TBSドラマイズム「恋をするなら二度目が上等season2\nMBS：9月1日(火)より毎週火曜24:59〜\nCBC：9月1日(火)より毎週火曜25:20〜\nRKB：9月1日(火)より毎",
-      "url": "https://icex.jp/contents/1121840",
-      "links": []
-    },
-    {
       "id": "sched-1002305-2026-10-01",
       "title_ja": "テレビ東京「DAN! DAN! EBiDAN」",
       "title_zh": "テレビ東京「DAN! DAN! EBiDAN」",
@@ -5845,6 +5203,536 @@
       "date": "2027-06-24",
       "start_jst": "2027-06-25T01:30:00+09:00",
       "end_jst": "2027-06-25T02:00:00+09:00",
+      "time_tbd": false,
+      "venue": null,
+      "members": [
+        "志賀李玖",
+        "中村旺太郎",
+        "阿久根温世",
+        "千田波空斗",
+        "筒井俊旭",
+        "山本龍人",
+        "竹野世梛",
+        "八神遼介"
+      ],
+      "category": "tv_radio",
+      "type_zh": "电视/广播",
+      "description_ja": "文化放送「ICExの愛すべきラジオ」\n毎週木曜日25時30分〜26時00分放送\nhttps://www.joqr.co.jp/qr/program/icex/\n【公式SNS】\nX：ht",
+      "url": "https://icex.jp/contents/1137558",
+      "links": [
+        {
+          "text": "https://www.joqr.co.jp/qr/program/icex/",
+          "url": "https://www.joqr.co.jp/qr/program/icex/"
+        }
+      ]
+    },
+    {
+      "id": "sched-1002305-2027-07-01",
+      "title_ja": "テレビ東京「DAN! DAN! EBiDAN」",
+      "title_zh": "テレビ東京「DAN! DAN! EBiDAN」",
+      "date": "2027-07-01",
+      "start_jst": "2027-07-02T01:00:00+09:00",
+      "end_jst": "2027-07-02T01:30:00+09:00",
+      "time_tbd": false,
+      "venue": null,
+      "members": [
+        "志賀李玖",
+        "中村旺太郎",
+        "阿久根温世",
+        "千田波空斗",
+        "筒井俊旭",
+        "山本龍人",
+        "竹野世梛",
+        "八神遼介"
+      ],
+      "category": "tv_radio",
+      "type_zh": "电视/广播",
+      "description_ja": "テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/",
+      "url": "https://icex.jp/contents/1002305",
+      "links": [
+        {
+          "text": "https://www.tv-tokyo.co.jp/dandanebidan/",
+          "url": "https://www.tv-tokyo.co.jp/dandanebidan/"
+        }
+      ]
+    },
+    {
+      "id": "sched-1137558-2027-07-01",
+      "title_ja": "文化放送「ICExの愛すべきラジオ」",
+      "title_zh": "文化放送「ICExの愛すべきラジオ」",
+      "date": "2027-07-01",
+      "start_jst": "2027-07-02T01:30:00+09:00",
+      "end_jst": "2027-07-02T02:00:00+09:00",
+      "time_tbd": false,
+      "venue": null,
+      "members": [
+        "志賀李玖",
+        "中村旺太郎",
+        "阿久根温世",
+        "千田波空斗",
+        "筒井俊旭",
+        "山本龍人",
+        "竹野世梛",
+        "八神遼介"
+      ],
+      "category": "tv_radio",
+      "type_zh": "电视/广播",
+      "description_ja": "文化放送「ICExの愛すべきラジオ」\n毎週木曜日25時30分〜26時00分放送\nhttps://www.joqr.co.jp/qr/program/icex/\n【公式SNS】\nX：ht",
+      "url": "https://icex.jp/contents/1137558",
+      "links": [
+        {
+          "text": "https://www.joqr.co.jp/qr/program/icex/",
+          "url": "https://www.joqr.co.jp/qr/program/icex/"
+        }
+      ]
+    },
+    {
+      "id": "sched-1135408-2027-07-02",
+      "title_ja": "【中村旺太郎】舞台「手紙」",
+      "title_zh": "【中村旺太郎】舞台「手紙」",
+      "date": "2027-07-02",
+      "start_jst": "2027-07-02T18:30:00+09:00",
+      "end_jst": null,
+      "time_tbd": false,
+      "venue": null,
+      "members": [
+        "中村旺太郎"
+      ],
+      "category": "event",
+      "type_zh": "活动",
+      "description_ja": "舞台「手紙」\n2027年7月2日(金)18:30開演\n※ロビー開場は開演60分前、客席開場は30分前\nhttps://butai-tegami.com/\n【公演概要】\n・公 演 名 ：舞台「手紙」\n・開 催 期 間 ：2027年7月2日(金)～7月11日(日)\n・劇 場 ：KAAT 神奈川芸術劇場〈大スタジオ〉\n（〒231-0023 神奈川県横浜市中区山下町281）\n・原 作 ：東野圭吾『手紙』（文春文庫）\n・脚 本・演 出 ：吉村卓也\n【公演日程】計14公演\n7月2日(金) 18:30 ★\n7月3日(土) 13:00/18:00\n7月4日(日) 13:00/18:00\n7月5日(月) 18:30 ★\n7月6日(火) 休演日\n7月7日(水) 18:30\n7月8日(木) 18:30\n7月9日(金) 13:00 ★/18:30 ★\n7月10日(土) 13:00/18:00\n7月11日(日) 12:00/16:00\n★…アフタートーク開催回\n【公演に関するお問い合わせ】\nTie Works\nMAIL：info@tieworks.jp\n©東野圭吾・文藝春秋／舞台『手紙』",
+      "url": "https://icex.jp/contents/1135408",
+      "links": [
+        {
+          "text": "https://butai-tegami.com/",
+          "url": "https://butai-tegami.com/"
+        }
+      ]
+    },
+    {
+      "id": "sched-1135410-2027-07-03",
+      "title_ja": "【中村旺太郎】舞台「手紙」",
+      "title_zh": "【中村旺太郎】舞台「手紙」",
+      "date": "2027-07-03",
+      "start_jst": "2027-07-03T13:00:00+09:00",
+      "end_jst": null,
+      "time_tbd": false,
+      "venue": null,
+      "members": [
+        "中村旺太郎"
+      ],
+      "category": "event",
+      "type_zh": "活动",
+      "description_ja": "舞台「手紙」\n2027年7月3日(土) <昼の部>13:00開演 / <夜の部>18:00開演\n※ロビー開場は開演60分前、客席開場は30分前\nhttps://butai-tegami.com/\n【公演概要】\n・公 演 名 ：舞台「手紙」\n・開 催 期 間 ：2027年7月2日(金)～7月11日(日)\n・劇 場 ：KAAT 神奈川芸術劇場〈大スタジオ〉\n（〒231-0023 神奈川県横浜市中区山下町281）\n・原 作 ：東野圭吾『手紙』（文春文庫）\n・脚 本・演 出 ：吉村卓也\n【公演日程】計14公演\n7月2日(金) 18:30 ★\n7月3日(土) 13:00/18:00\n7月4日(日) 13:00/18:00\n7月5日(月) 18:30 ★\n7月6日(火) 休演日\n7月7日(水) 18:30\n7月8日(木) 18:30\n7月9日(金) 13:00 ★/18:30 ★\n7月10日(土) 13:00/18:00\n7月11日(日) 12:00/16:00\n★…アフタートーク開催回\n【公演に関するお問い合わせ】\nTie Works\nMAIL：info@tieworks.jp\n©東野圭吾・文藝春秋／舞台『手紙』",
+      "url": "https://icex.jp/contents/1135410",
+      "links": [
+        {
+          "text": "https://butai-tegami.com/",
+          "url": "https://butai-tegami.com/"
+        }
+      ]
+    },
+    {
+      "id": "sched-1135412-2027-07-04",
+      "title_ja": "【中村旺太郎】舞台「手紙」",
+      "title_zh": "【中村旺太郎】舞台「手紙」",
+      "date": "2027-07-04",
+      "start_jst": "2027-07-04T13:00:00+09:00",
+      "end_jst": null,
+      "time_tbd": false,
+      "venue": null,
+      "members": [
+        "中村旺太郎"
+      ],
+      "category": "event",
+      "type_zh": "活动",
+      "description_ja": "舞台「手紙」\n2027年7月4日(日) <昼の部>13:00開演 / <夜の部>18:00開演\n※ロビー開場は開演60分前、客席開場は30分前\nhttps://butai-tegami.com/\n【公演概要】\n・公 演 名 ：舞台「手紙」\n・開 催 期 間 ：2027年7月2日(金)～7月11日(日)\n・劇 場 ：KAAT 神奈川芸術劇場〈大スタジオ〉\n（〒231-0023 神奈川県横浜市中区山下町281）\n・原 作 ：東野圭吾『手紙』（文春文庫）\n・脚 本・演 出 ：吉村卓也\n【公演日程】計14公演\n7月2日(金) 18:30 ★\n7月3日(土) 13:00/18:00\n7月4日(日) 13:00/18:00\n7月5日(月) 18:30 ★\n7月6日(火) 休演日\n7月7日(水) 18:30\n7月8日(木) 18:30\n7月9日(金) 13:00 ★/18:30 ★\n7月10日(土) 13:00/18:00\n7月11日(日) 12:00/16:00\n★…アフタートーク開催回\n【公演に関するお問い合わせ】\nTie Works\nMAIL：info@tieworks.jp\n©東野圭吾・文藝春秋／舞台『手紙』",
+      "url": "https://icex.jp/contents/1135412",
+      "links": [
+        {
+          "text": "https://butai-tegami.com/",
+          "url": "https://butai-tegami.com/"
+        }
+      ]
+    },
+    {
+      "id": "sched-1135413-2027-07-04",
+      "title_ja": "【中村旺太郎】舞台「手紙」",
+      "title_zh": "【中村旺太郎】舞台「手紙」",
+      "date": "2027-07-04",
+      "start_jst": "2027-07-04T13:00:00+09:00",
+      "end_jst": null,
+      "time_tbd": false,
+      "venue": null,
+      "members": [
+        "中村旺太郎"
+      ],
+      "category": "event",
+      "type_zh": "活动",
+      "description_ja": "舞台「手紙」\n2027年7月4日(日) <昼の部>13:00開演 / <夜の部>18:00開演\n※ロビー開場は開演60分前、客席開場は30分前\nhttps://butai-tegami.com/\n【公演概要】\n・公 演 名 ：舞台「手紙」\n・開 催 期 間 ：2027年7月2日(金)～7月11日(日)\n・劇 場 ：KAAT 神奈川芸術劇場〈大スタジオ〉\n（〒231-0023 神奈川県横浜市中区山下町281）\n・原 作 ：東野圭吾『手紙』（文春文庫）\n・脚 本・演 出 ：吉村卓也\n【公演日程】計14公演\n7月2日(金) 18:30 ★\n7月3日(土) 13:00/18:00\n7月4日(日) 13:00/18:00\n7月5日(月) 18:30 ★\n7月6日(火) 休演日\n7月7日(水) 18:30\n7月8日(木) 18:30\n7月9日(金) 13:00 ★/18:30 ★\n7月10日(土) 13:00/18:00\n7月11日(日) 12:00/16:00\n★…アフタートーク開催回\n【公演に関するお問い合わせ】\nTie Works\nMAIL：info@tieworks.jp\n©東野圭吾・文藝春秋／舞台『手紙』",
+      "url": "https://icex.jp/contents/1135413",
+      "links": [
+        {
+          "text": "https://butai-tegami.com/",
+          "url": "https://butai-tegami.com/"
+        }
+      ]
+    },
+    {
+      "id": "sched-1135414-2027-07-05",
+      "title_ja": "【中村旺太郎】舞台「手紙」",
+      "title_zh": "【中村旺太郎】舞台「手紙」",
+      "date": "2027-07-05",
+      "start_jst": "2027-07-05T18:30:00+09:00",
+      "end_jst": null,
+      "time_tbd": false,
+      "venue": null,
+      "members": [
+        "中村旺太郎"
+      ],
+      "category": "event",
+      "type_zh": "活动",
+      "description_ja": "舞台「手紙」\n2027年7月5日(月)18:30開演\n※ロビー開場は開演60分前、客席開場は30分前\nhttps://butai-tegami.com/\n【公演概要】\n・公 演 名 ：舞台「手紙」\n・開 催 期 間 ：2027年7月2日(金)～7月11日(日)\n・劇 場 ：KAAT 神奈川芸術劇場〈大スタジオ〉\n（〒231-0023 神奈川県横浜市中区山下町281）\n・原 作 ：東野圭吾『手紙』（文春文庫）\n・脚 本・演 出 ：吉村卓也\n【公演日程】計14公演\n7月2日(金) 18:30 ★\n7月3日(土) 13:00/18:00\n7月4日(日) 13:00/18:00\n7月5日(月) 18:30 ★\n7月6日(火) 休演日\n7月7日(水) 18:30\n7月8日(木) 18:30\n7月9日(金) 13:00 ★/18:30 ★\n7月10日(土) 13:00/18:00\n7月11日(日) 12:00/16:00\n★…アフタートーク開催回\n【公演に関するお問い合わせ】\nTie Works\nMAIL：info@tieworks.jp\n©東野圭吾・文藝春秋／舞台『手紙』",
+      "url": "https://icex.jp/contents/1135414",
+      "links": [
+        {
+          "text": "https://butai-tegami.com/",
+          "url": "https://butai-tegami.com/"
+        }
+      ]
+    },
+    {
+      "id": "sched-1135415-2027-07-07",
+      "title_ja": "【中村旺太郎】舞台「手紙」",
+      "title_zh": "【中村旺太郎】舞台「手紙」",
+      "date": "2027-07-07",
+      "start_jst": "2027-07-07T18:30:00+09:00",
+      "end_jst": null,
+      "time_tbd": false,
+      "venue": null,
+      "members": [
+        "中村旺太郎"
+      ],
+      "category": "event",
+      "type_zh": "活动",
+      "description_ja": "舞台「手紙」\n2027年7月7日(水)18:30開演\n※ロビー開場は開演60分前、客席開場は30分前\nhttps://butai-tegami.com/\n【公演概要】\n・公 演 名 ：舞台「手紙」\n・開 催 期 間 ：2027年7月2日(金)～7月11日(日)\n・劇 場 ：KAAT 神奈川芸術劇場〈大スタジオ〉\n（〒231-0023 神奈川県横浜市中区山下町281）\n・原 作 ：東野圭吾『手紙』（文春文庫）\n・脚 本・演 出 ：吉村卓也\n【公演日程】計14公演\n7月2日(金) 18:30 ★\n7月3日(土) 13:00/18:00\n7月4日(日) 13:00/18:00\n7月5日(月) 18:30 ★\n7月6日(火) 休演日\n7月7日(水) 18:30\n7月8日(木) 18:30\n7月9日(金) 13:00 ★/18:30 ★\n7月10日(土) 13:00/18:00\n7月11日(日) 12:00/16:00\n★…アフタートーク開催回\n【公演に関するお問い合わせ】\nTie Works\nMAIL：info@tieworks.jp\n©東野圭吾・文藝春秋／舞台『手紙』",
+      "url": "https://icex.jp/contents/1135415",
+      "links": [
+        {
+          "text": "https://butai-tegami.com/",
+          "url": "https://butai-tegami.com/"
+        }
+      ]
+    },
+    {
+      "id": "sched-1135417-2027-07-08",
+      "title_ja": "【中村旺太郎】舞台「手紙」",
+      "title_zh": "【中村旺太郎】舞台「手紙」",
+      "date": "2027-07-08",
+      "start_jst": "2027-07-08T18:30:00+09:00",
+      "end_jst": null,
+      "time_tbd": false,
+      "venue": null,
+      "members": [
+        "中村旺太郎"
+      ],
+      "category": "event",
+      "type_zh": "活动",
+      "description_ja": "舞台「手紙」\n2027年7月8日(木)18:30開演\n※ロビー開場は開演60分前、客席開場は30分前\nhttps://butai-tegami.com/\n【公演概要】\n・公 演 名 ：舞台「手紙」\n・開 催 期 間 ：2027年7月2日(金)～7月11日(日)\n・劇 場 ：KAAT 神奈川芸術劇場〈大スタジオ〉\n（〒231-0023 神奈川県横浜市中区山下町281）\n・原 作 ：東野圭吾『手紙』（文春文庫）\n・脚 本・演 出 ：吉村卓也\n【公演日程】計14公演\n7月2日(金) 18:30 ★\n7月3日(土) 13:00/18:00\n7月4日(日) 13:00/18:00\n7月5日(月) 18:30 ★\n7月6日(火) 休演日\n7月7日(水) 18:30\n7月8日(木) 18:30\n7月9日(金) 13:00 ★/18:30 ★\n7月10日(土) 13:00/18:00\n7月11日(日) 12:00/16:00\n★…アフタートーク開催回\n【公演に関するお問い合わせ】\nTie Works\nMAIL：info@tieworks.jp\n©東野圭吾・文藝春秋／舞台『手紙』",
+      "url": "https://icex.jp/contents/1135417",
+      "links": [
+        {
+          "text": "https://butai-tegami.com/",
+          "url": "https://butai-tegami.com/"
+        }
+      ]
+    },
+    {
+      "id": "sched-1002305-2027-07-08",
+      "title_ja": "テレビ東京「DAN! DAN! EBiDAN」",
+      "title_zh": "テレビ東京「DAN! DAN! EBiDAN」",
+      "date": "2027-07-08",
+      "start_jst": "2027-07-09T01:00:00+09:00",
+      "end_jst": "2027-07-09T01:30:00+09:00",
+      "time_tbd": false,
+      "venue": null,
+      "members": [
+        "志賀李玖",
+        "中村旺太郎",
+        "阿久根温世",
+        "千田波空斗",
+        "筒井俊旭",
+        "山本龍人",
+        "竹野世梛",
+        "八神遼介"
+      ],
+      "category": "tv_radio",
+      "type_zh": "电视/广播",
+      "description_ja": "テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/",
+      "url": "https://icex.jp/contents/1002305",
+      "links": [
+        {
+          "text": "https://www.tv-tokyo.co.jp/dandanebidan/",
+          "url": "https://www.tv-tokyo.co.jp/dandanebidan/"
+        }
+      ]
+    },
+    {
+      "id": "sched-1137558-2027-07-08",
+      "title_ja": "文化放送「ICExの愛すべきラジオ」",
+      "title_zh": "文化放送「ICExの愛すべきラジオ」",
+      "date": "2027-07-08",
+      "start_jst": "2027-07-09T01:30:00+09:00",
+      "end_jst": "2027-07-09T02:00:00+09:00",
+      "time_tbd": false,
+      "venue": null,
+      "members": [
+        "志賀李玖",
+        "中村旺太郎",
+        "阿久根温世",
+        "千田波空斗",
+        "筒井俊旭",
+        "山本龍人",
+        "竹野世梛",
+        "八神遼介"
+      ],
+      "category": "tv_radio",
+      "type_zh": "电视/广播",
+      "description_ja": "文化放送「ICExの愛すべきラジオ」\n毎週木曜日25時30分〜26時00分放送\nhttps://www.joqr.co.jp/qr/program/icex/\n【公式SNS】\nX：ht",
+      "url": "https://icex.jp/contents/1137558",
+      "links": [
+        {
+          "text": "https://www.joqr.co.jp/qr/program/icex/",
+          "url": "https://www.joqr.co.jp/qr/program/icex/"
+        }
+      ]
+    },
+    {
+      "id": "sched-1135418-2027-07-09",
+      "title_ja": "【中村旺太郎】舞台「手紙」",
+      "title_zh": "【中村旺太郎】舞台「手紙」",
+      "date": "2027-07-09",
+      "start_jst": "2027-07-09T13:00:00+09:00",
+      "end_jst": null,
+      "time_tbd": false,
+      "venue": null,
+      "members": [
+        "中村旺太郎"
+      ],
+      "category": "event",
+      "type_zh": "活动",
+      "description_ja": "舞台「手紙」\n2027年7月9日(金) <昼の部>13:00開演 / <夜の部>18:30開演\n※ロビー開場は開演60分前、客席開場は30分前\nhttps://butai-tegami.com/\n【公演概要】\n・公 演 名 ：舞台「手紙」\n・開 催 期 間 ：2027年7月2日(金)～7月11日(日)\n・劇 場 ：KAAT 神奈川芸術劇場〈大スタジオ〉\n（〒231-0023 神奈川県横浜市中区山下町281）\n・原 作 ：東野圭吾『手紙』（文春文庫）\n・脚 本・演 出 ：吉村卓也\n【公演日程】計14公演\n7月2日(金) 18:30 ★\n7月3日(土) 13:00/18:00\n7月4日(日) 13:00/18:00\n7月5日(月) 18:30 ★\n7月6日(火) 休演日\n7月7日(水) 18:30\n7月8日(木) 18:30\n7月9日(金) 13:00 ★/18:30 ★\n7月10日(土) 13:00/18:00\n7月11日(日) 12:00/16:00\n★…アフタートーク開催回\n【公演に関するお問い合わせ】\nTie Works\nMAIL：info@tieworks.jp\n©東野圭吾・文藝春秋／舞台『手紙』",
+      "url": "https://icex.jp/contents/1135418",
+      "links": [
+        {
+          "text": "https://butai-tegami.com/",
+          "url": "https://butai-tegami.com/"
+        }
+      ]
+    },
+    {
+      "id": "sched-1135419-2027-07-10",
+      "title_ja": "【中村旺太郎】舞台「手紙」",
+      "title_zh": "【中村旺太郎】舞台「手紙」",
+      "date": "2027-07-10",
+      "start_jst": "2027-07-10T13:00:00+09:00",
+      "end_jst": null,
+      "time_tbd": false,
+      "venue": null,
+      "members": [
+        "中村旺太郎"
+      ],
+      "category": "event",
+      "type_zh": "活动",
+      "description_ja": "舞台「手紙」\n2027年7月10日(土) <昼の部>13:00開演 / <夜の部>18:00開演\n※ロビー開場は開演60分前、客席開場は30分前\nhttps://butai-tegami.com/\n【公演概要】\n・公 演 名 ：舞台「手紙」\n・開 催 期 間 ：2027年7月2日(金)～7月11日(日)\n・劇 場 ：KAAT 神奈川芸術劇場〈大スタジオ〉\n（〒231-0023 神奈川県横浜市中区山下町281）\n・原 作 ：東野圭吾『手紙』（文春文庫）\n・脚 本・演 出 ：吉村卓也\n【公演日程】計14公演\n7月2日(金) 18:30 ★\n7月3日(土) 13:00/18:00\n7月4日(日) 13:00/18:00\n7月5日(月) 18:30 ★\n7月6日(火) 休演日\n7月7日(水) 18:30\n7月8日(木) 18:30\n7月9日(金) 13:00 ★/18:30 ★\n7月10日(土) 13:00/18:00\n7月11日(日) 12:00/16:00\n★…アフタートーク開催回\n【公演に関するお問い合わせ】\nTie Works\nMAIL：info@tieworks.jp\n©東野圭吾・文藝春秋／舞台『手紙』",
+      "url": "https://icex.jp/contents/1135419",
+      "links": [
+        {
+          "text": "https://butai-tegami.com/",
+          "url": "https://butai-tegami.com/"
+        }
+      ]
+    },
+    {
+      "id": "sched-1135420-2027-07-11",
+      "title_ja": "【中村旺太郎】舞台「手紙」",
+      "title_zh": "【中村旺太郎】舞台「手紙」",
+      "date": "2027-07-11",
+      "start_jst": "2027-07-11T12:00:00+09:00",
+      "end_jst": null,
+      "time_tbd": false,
+      "venue": null,
+      "members": [
+        "中村旺太郎"
+      ],
+      "category": "event",
+      "type_zh": "活动",
+      "description_ja": "舞台「手紙」\n2027年7月11日(日) <昼の部>12:00開演 / <夜の部>16:00開演\n※ロビー開場は開演60分前、客席開場は30分前\nhttps://butai-tegami.com/\n【公演概要】\n・公 演 名 ：舞台「手紙」\n・開 催 期 間 ：2027年7月2日(金)～7月11日(日)\n・劇 場 ：KAAT 神奈川芸術劇場〈大スタジオ〉\n（〒231-0023 神奈川県横浜市中区山下町281）\n・原 作 ：東野圭吾『手紙』（文春文庫）\n・脚 本・演 出 ：吉村卓也\n【公演日程】計14公演\n7月2日(金) 18:30 ★\n7月3日(土) 13:00/18:00\n7月4日(日) 13:00/18:00\n7月5日(月) 18:30 ★\n7月6日(火) 休演日\n7月7日(水) 18:30\n7月8日(木) 18:30\n7月9日(金) 13:00 ★/18:30 ★\n7月10日(土) 13:00/18:00\n7月11日(日) 12:00/16:00\n★…アフタートーク開催回\n【公演に関するお問い合わせ】\nTie Works\nMAIL：info@tieworks.jp\n©東野圭吾・文藝春秋／舞台『手紙』",
+      "url": "https://icex.jp/contents/1135420",
+      "links": [
+        {
+          "text": "https://butai-tegami.com/",
+          "url": "https://butai-tegami.com/"
+        }
+      ]
+    },
+    {
+      "id": "sched-1002305-2027-07-15",
+      "title_ja": "テレビ東京「DAN! DAN! EBiDAN」",
+      "title_zh": "テレビ東京「DAN! DAN! EBiDAN」",
+      "date": "2027-07-15",
+      "start_jst": "2027-07-16T01:00:00+09:00",
+      "end_jst": "2027-07-16T01:30:00+09:00",
+      "time_tbd": false,
+      "venue": null,
+      "members": [
+        "志賀李玖",
+        "中村旺太郎",
+        "阿久根温世",
+        "千田波空斗",
+        "筒井俊旭",
+        "山本龍人",
+        "竹野世梛",
+        "八神遼介"
+      ],
+      "category": "tv_radio",
+      "type_zh": "电视/广播",
+      "description_ja": "テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/",
+      "url": "https://icex.jp/contents/1002305",
+      "links": [
+        {
+          "text": "https://www.tv-tokyo.co.jp/dandanebidan/",
+          "url": "https://www.tv-tokyo.co.jp/dandanebidan/"
+        }
+      ]
+    },
+    {
+      "id": "sched-1137558-2027-07-15",
+      "title_ja": "文化放送「ICExの愛すべきラジオ」",
+      "title_zh": "文化放送「ICExの愛すべきラジオ」",
+      "date": "2027-07-15",
+      "start_jst": "2027-07-16T01:30:00+09:00",
+      "end_jst": "2027-07-16T02:00:00+09:00",
+      "time_tbd": false,
+      "venue": null,
+      "members": [
+        "志賀李玖",
+        "中村旺太郎",
+        "阿久根温世",
+        "千田波空斗",
+        "筒井俊旭",
+        "山本龍人",
+        "竹野世梛",
+        "八神遼介"
+      ],
+      "category": "tv_radio",
+      "type_zh": "电视/广播",
+      "description_ja": "文化放送「ICExの愛すべきラジオ」\n毎週木曜日25時30分〜26時00分放送\nhttps://www.joqr.co.jp/qr/program/icex/\n【公式SNS】\nX：ht",
+      "url": "https://icex.jp/contents/1137558",
+      "links": [
+        {
+          "text": "https://www.joqr.co.jp/qr/program/icex/",
+          "url": "https://www.joqr.co.jp/qr/program/icex/"
+        }
+      ]
+    },
+    {
+      "id": "sched-1002305-2027-07-22",
+      "title_ja": "テレビ東京「DAN! DAN! EBiDAN」",
+      "title_zh": "テレビ東京「DAN! DAN! EBiDAN」",
+      "date": "2027-07-22",
+      "start_jst": "2027-07-23T01:00:00+09:00",
+      "end_jst": "2027-07-23T01:30:00+09:00",
+      "time_tbd": false,
+      "venue": null,
+      "members": [
+        "志賀李玖",
+        "中村旺太郎",
+        "阿久根温世",
+        "千田波空斗",
+        "筒井俊旭",
+        "山本龍人",
+        "竹野世梛",
+        "八神遼介"
+      ],
+      "category": "tv_radio",
+      "type_zh": "电视/广播",
+      "description_ja": "テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/",
+      "url": "https://icex.jp/contents/1002305",
+      "links": [
+        {
+          "text": "https://www.tv-tokyo.co.jp/dandanebidan/",
+          "url": "https://www.tv-tokyo.co.jp/dandanebidan/"
+        }
+      ]
+    },
+    {
+      "id": "sched-1137558-2027-07-22",
+      "title_ja": "文化放送「ICExの愛すべきラジオ」",
+      "title_zh": "文化放送「ICExの愛すべきラジオ」",
+      "date": "2027-07-22",
+      "start_jst": "2027-07-23T01:30:00+09:00",
+      "end_jst": "2027-07-23T02:00:00+09:00",
+      "time_tbd": false,
+      "venue": null,
+      "members": [
+        "志賀李玖",
+        "中村旺太郎",
+        "阿久根温世",
+        "千田波空斗",
+        "筒井俊旭",
+        "山本龍人",
+        "竹野世梛",
+        "八神遼介"
+      ],
+      "category": "tv_radio",
+      "type_zh": "电视/广播",
+      "description_ja": "文化放送「ICExの愛すべきラジオ」\n毎週木曜日25時30分〜26時00分放送\nhttps://www.joqr.co.jp/qr/program/icex/\n【公式SNS】\nX：ht",
+      "url": "https://icex.jp/contents/1137558",
+      "links": [
+        {
+          "text": "https://www.joqr.co.jp/qr/program/icex/",
+          "url": "https://www.joqr.co.jp/qr/program/icex/"
+        }
+      ]
+    },
+    {
+      "id": "sched-1002305-2027-07-29",
+      "title_ja": "テレビ東京「DAN! DAN! EBiDAN」",
+      "title_zh": "テレビ東京「DAN! DAN! EBiDAN」",
+      "date": "2027-07-29",
+      "start_jst": "2027-07-30T01:00:00+09:00",
+      "end_jst": "2027-07-30T01:30:00+09:00",
+      "time_tbd": false,
+      "venue": null,
+      "members": [
+        "志賀李玖",
+        "中村旺太郎",
+        "阿久根温世",
+        "千田波空斗",
+        "筒井俊旭",
+        "山本龍人",
+        "竹野世梛",
+        "八神遼介"
+      ],
+      "category": "tv_radio",
+      "type_zh": "电视/广播",
+      "description_ja": "テレビ東京「DAN!DAN!EBiDAN」\n毎週木曜日25時00分～25時30分放送\nhttps://www.tv-tokyo.co.jp/dandanebidan/",
+      "url": "https://icex.jp/contents/1002305",
+      "links": [
+        {
+          "text": "https://www.tv-tokyo.co.jp/dandanebidan/",
+          "url": "https://www.tv-tokyo.co.jp/dandanebidan/"
+        }
+      ]
+    },
+    {
+      "id": "sched-1137558-2027-07-29",
+      "title_ja": "文化放送「ICExの愛すべきラジオ」",
+      "title_zh": "文化放送「ICExの愛すべきラジオ」",
+      "date": "2027-07-29",
+      "start_jst": "2027-07-30T01:30:00+09:00",
+      "end_jst": "2027-07-30T02:00:00+09:00",
       "time_tbd": false,
       "venue": null,
       "members": [
