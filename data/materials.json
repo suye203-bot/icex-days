@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "id": "yt-icex-official-ay2KmrEjLvI",
+      "title_ja": "【期間限定公開】ICEx Fourth Concert Tour 2026 “FRESHest!!” At 東京国際フォーラム ホールA【1/3(日)23:59まで】",
+      "title_zh": "【期間限定公开】ICEx Fourth Concert Tour 2026 “FRESHest!!” At 東京国際フォーラム ホールA【1/3(日)23:59まで】",
+      "published_at": "2027-01-01T11:00:09+00:00",
+      "members": [
+        "志賀李玖",
+        "中村旺太郎",
+        "阿久根温世",
+        "千田波空斗",
+        "筒井俊旭",
+        "山本龍人",
+        "竹野世梛",
+        "八神遼介"
+      ],
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=ay2KmrEjLvI",
+      "thumbnail": "https://i2.ytimg.com/vi/ay2KmrEjLvI/hqdefault.jpg",
+      "category": "video"
+    },
+    {
       "id": "yt-icex-official-3xPWF1VROps",
       "title_ja": "【期間限定公開】History of ICEx【1/3(日)23:59まで】",
       "title_zh": "【期間限定公开】History of ICEx【1/3(日)23:59まで】",
@@ -58,26 +78,6 @@
       "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=TVksFICddcg",
       "thumbnail": "https://i1.ytimg.com/vi/TVksFICddcg/hqdefault.jpg",
-      "category": "video"
-    },
-    {
-      "id": "yt-icex-official-ay2KmrEjLvI",
-      "title_ja": "【期間限定公開】ICEx Fourth Concert Tour 2026 “FRESHest!!” At 東京国際フォーラム ホールA【1/3(日)23:59まで】",
-      "title_zh": "【期間限定公开】ICEx Fourth Concert Tour 2026 “FRESHest!!” At 東京国際フォーラム ホールA【1/3(日)23:59まで】",
-      "published_at": "2026-12-28T07:26:29+00:00",
-      "members": [
-        "志賀李玖",
-        "中村旺太郎",
-        "阿久根温世",
-        "千田波空斗",
-        "筒井俊旭",
-        "山本龍人",
-        "竹野世梛",
-        "八神遼介"
-      ],
-      "platform": "YouTube",
-      "url": "https://www.youtube.com/watch?v=ay2KmrEjLvI",
-      "thumbnail": "https://i2.ytimg.com/vi/ay2KmrEjLvI/hqdefault.jpg",
       "category": "video"
     },
     {
