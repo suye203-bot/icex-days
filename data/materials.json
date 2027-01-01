@@ -41,6 +41,26 @@
       "category": "video"
     },
     {
+      "id": "yt-icex-official-TVksFICddcg",
+      "title_ja": "ICEx Station",
+      "title_zh": "ICEx Station",
+      "published_at": "2026-12-31T05:20:17+00:00",
+      "members": [
+        "志賀李玖",
+        "中村旺太郎",
+        "阿久根温世",
+        "千田波空斗",
+        "筒井俊旭",
+        "山本龍人",
+        "竹野世梛",
+        "八神遼介"
+      ],
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=TVksFICddcg",
+      "thumbnail": "https://i1.ytimg.com/vi/TVksFICddcg/hqdefault.jpg",
+      "category": "video"
+    },
+    {
       "id": "yt-icex-official-ay2KmrEjLvI",
       "title_ja": "【期間限定公開】ICEx Fourth Concert Tour 2026 “FRESHest!!” At 東京国際フォーラム ホールA【1/3(日)23:59まで】",
       "title_zh": "【期間限定公开】ICEx Fourth Concert Tour 2026 “FRESHest!!” At 東京国際フォーラム ホールA【1/3(日)23:59まで】",
@@ -345,19 +365,6 @@
       "platform": "YouTube",
       "url": "https://www.youtube.com/shorts/aFRd7C83nrU",
       "thumbnail": "https://i2.ytimg.com/vi/aFRd7C83nrU/hqdefault.jpg",
-      "category": "video"
-    },
-    {
-      "id": "yt-icex-official-EJB4KCEJt7E",
-      "title_ja": "#こっちのけんと さんと！✨\"LOVEだね\"コラボ❣️ありがとうございました！「Amazon Music Presents オトバズ」 # 4 #オトバズ#ICEx #EBiDAN #中村旺太郎",
-      "title_zh": "#こっちのけんと さんと！✨\"LOVEだね\"コラボ❣️ありがとうございました！「Amazon Music Presents オトバズ」 # 4 #オトバズ#ICEx #EBiDAN #中村旺太郎",
-      "published_at": "2026-11-23T05:38:34+00:00",
-      "members": [
-        "中村旺太郎"
-      ],
-      "platform": "YouTube",
-      "url": "https://www.youtube.com/shorts/EJB4KCEJt7E",
-      "thumbnail": "https://i2.ytimg.com/vi/EJB4KCEJt7E/hqdefault.jpg",
       "category": "video"
     },
     {
